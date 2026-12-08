@@ -27,7 +27,12 @@ NAMESPACES = {
     6: "File", 7: "File talk", 8: "MediaWiki", 10: "Template",
     12: "Help", 14: "Category",
 }
-PREVIEW = {0, 6, 12, 14}
+DISCUSSION_SUBJECTS = {1: 0, 3: 2, 7: 6}
+SUBJECT_DISCUSSIONS = {subject: talk for talk, subject in DISCUSSION_SUBJECTS.items()}
+PREVIEW = {0, 6, 12, 14} | DISCUSSION_SUBJECTS.keys()
+DISCUSSION_REDACTIONS = {
+    ("eotiv", 431): re.compile(r"\badd me on skype\s*@\s*[\w.-]+", re.I),
+}
 PREFIXES = {name.lower(): ns for ns, name in NAMESPACES.items() if ns}
 PREFIXES.update({"image": 6, "image talk": 7})
 REDIRECT = re.compile(r"^\s*#redirect\s*:?\s*\[\[([^\]]+)\]\]", re.I)
@@ -43,6 +48,27 @@ INTERWIKI = {
 SECTION_ALIASES = {
     ("eotiv", 81, "Unanian_Humans"): ("Unani_Humans", "Unanian_Human"),
     ("eotiv", 81, "Union_of_Kurgan_Humans"): ("Kurgan_Humans",),
+    ("eotiv", 107, "Unatro_Mana"): ("Mana",),
+    ("eotiv", 170, "Personal_AI's"): ("Personal_AI",),
+}
+TITLE_LINK_FALLBACKS = {
+    "eotiv": {
+        "ADW/BDW": "The Kingdom of Edolas (T.K.O.E)#History",
+        "BDW/ADW": "The Kingdom of Edolas (T.K.O.E)#History",
+        "Daimao War": "The Kingdom of Edolas (T.K.O.E)#The Great Daimao War",
+        "Great Daimao War": "The Kingdom of Edolas (T.K.O.E)#The Great Daimao War",
+        "Air Treck": "Air Trecks",
+        "DeathWalker": "Death Walker",
+        "Galactic Threats": "Category:Galactic Threats",
+        "Hollow Beam Laser": "Hollow Beam laser",
+    },
+}
+PAGE_LINK_OVERRIDES = {
+    ("eotiv", 759, "Unanian Empire (U.E)", "The_Great_Human_War"):
+        "The Great Unanian War#The Great Human War",
+}
+SUPERSEDED_EMPTY_PAGES = {
+    ("eotiv", 608): "Kaveni Empire Navy",
 }
 
 
@@ -125,9 +151,11 @@ class Archive:
         self.root = root
         self.pages = {}
         self.uploads = {}
-        self.members = defaultdict(list)
+        self.members = defaultdict(set)
+        self.page_categories = defaultdict(set)
         self.sources = {}
         self.redirects = {}
+        self.empty_discussions = set()
         self.issues = defaultdict(list)
         self.anchors = defaultdict(set)
         self.fragment_links = []
@@ -135,6 +163,7 @@ class Archive:
         self.review = []
         for wiki in WIKIS:
             self.load(wiki)
+        self.collect_categories()
 
     def read_manifest(self, wiki, name):
         return json.loads((self.root / wiki / name).read_text(encoding="utf-8"))
@@ -163,6 +192,11 @@ class Archive:
             if page.model != "wikitext":
                 continue
             body = source.read_text(encoding="utf-8")
+            if page.namespace in DISCUSSION_SUBJECTS:
+                if not page.redirect and body.strip() in {"", "."}:
+                    self.empty_discussions.add(page)
+                if pattern := DISCUSSION_REDACTIONS.get((wiki, page.id)):
+                    body = pattern.sub("[contact detail removed]", body)
             self.sources[page] = body
             if page.redirect:
                 match = REDIRECT.match(body)
@@ -170,6 +204,8 @@ class Archive:
                     self.redirects[page] = match[1].split("|", 1)[0]
                 else:
                     self.issue("unparsed_redirect", page, body.strip()[:160])
+            elif not body.strip() and (target := SUPERSEDED_EMPTY_PAGES.get((wiki, page.id))):
+                self.redirects[page] = target
         for row in uploads:
             origin = source_path(self.root / wiki, row["source"]) if row["source"] else None
             key = title_key(row["name"])
@@ -178,15 +214,32 @@ class Archive:
                 self.issue("missing_or_incomplete_upload", page, row["name"])
                 continue
             self.uploads[wiki, key] = (origin, PurePosixPath(wiki, "assets", row["source"]))
-        for page in [p for p in self.pages.values() if p.wiki == wiki and self.visible(p)]:
+    def collect_categories(self):
+        members = [page for page in self.pages.values() if page.categories and self.included(page)]
+        categories = {(page.wiki, title_key(name)) for page in members for name in page.categories}
+        for wiki, key in sorted(categories):
+            self.pages.setdefault((wiki, 14, key), Page(wiki, 14, key, None, None))
+        for page in members:
             for category in page.categories:
-                key = title_key(category)
-                cat = self.pages.setdefault((wiki, 14, key), Page(wiki, 14, key, None, None))
-                self.members[cat].append(page)
+                destination, _, problem = self.resolve(page, f"Category:{category}")
+                if destination is None or destination.namespace != 14:
+                    self.issue(problem or "invalid_category_redirect", page, category)
+                    continue
+                self.members[destination].add(page)
+                self.page_categories[page].add(destination)
 
     @staticmethod
     def visible(page):
         return page.namespace in PREVIEW and page.model == "wikitext"
+
+    def included(self, page):
+        return (self.visible(page) and not page.redirect and page not in self.redirects
+                and page not in self.empty_discussions)
+
+    def discussion_counterpart(self, page):
+        namespace = DISCUSSION_SUBJECTS.get(page.namespace, SUBJECT_DISCUSSIONS.get(page.namespace))
+        counterpart = self.pages.get((page.wiki, namespace, title_key(page.title)))
+        return counterpart if counterpart and self.included(counterpart) else None
 
     def issue(self, kind, page, target):
         self.issues[kind].append(page.reference() | {"target": target})
@@ -217,11 +270,25 @@ class Archive:
             return None, section, "unresolved_link"
         if not self.visible(destination):
             return None, section, "review_namespace_link"
+        if destination in self.empty_discussions:
+            return None, section, "empty_discussion_link"
+        if destination.redirect:
+            return None, section, "unresolved_redirect"
         return destination, section, None
 
     def lookup_reference(self, page, target):
         title, _, section = target.strip().partition("#")
-        return (self.lookup(page.wiki, title) if title else page), anchor(section)
+        correction = PAGE_LINK_OVERRIDES.get((page.wiki, page.id, title_key(title), anchor(section)))
+        if correction:
+            title, _, section = correction.partition("#")
+        destination = self.lookup(page.wiki, title) if title else page
+        if destination is None:
+            fallback = TITLE_LINK_FALLBACKS.get(page.wiki, {}).get(title_key(title))
+            if fallback:
+                fallback_title, _, fallback_section = fallback.partition("#")
+                destination = self.lookup(page.wiki, fallback_title)
+                section = section or fallback_section
+        return destination, anchor(section)
 
     def url(self, page, target):
         destination, section, problem = self.resolve(page, target)
@@ -374,6 +441,10 @@ class Renderer:
         text = self.render(node.text).strip() if node.text is not None else label(
             normalized(target.lstrip(":"))
         )
+        if ns in {2, 3} and self.page.namespace in DISCUSSION_SUBJECTS:
+            profile = self.archive.lookup(self.page.wiki, target)
+            if profile is None or not self.archive.included(profile):
+                return text  # Preserve author signatures without linking private or absent profiles.
         if prefix.lower() in INTERWIKI and colon:
             url = INTERWIKI[prefix.lower()] + quote(value.replace(" ", "_"), safe="/#")
         else:
@@ -580,24 +651,16 @@ def page_list(path, pages):
 def render_page(archive, page):
     renderer = Renderer(archive, page)
     source = archive.sources.get(page, "")
-    if page.redirect:
-        target = archive.redirects.get(page)
-        destination, _, problem = archive.resolve(page, target) if target else (None, "", None)
-        if destination:
-            url = archive.url(page, target)
-            body = "Redirects to " + link(label(destination.display), url) + "."
-        else:
-            if problem:
-                archive.issue(problem, page, target)
-            archive.issue("unresolved_redirect", page, target or "")
-            body = "Redirect target unavailable" + (f" — {label(target)}." if target else ".")
-    else:
-        body = list_markup(renderer.render(source)).strip()
-        if page.id is not None and page.namespace == 0 and not body:
-            archive.issue("empty_article", page, "")
-            body = "The exported revision contains no rendered article text."
+    body = list_markup(renderer.render(source)).strip()
+    if page.id is not None and page.namespace == 0 and not body:
+        archive.issue("empty_article", page, "")
+        body = "The exported revision contains no rendered article text."
     parts = ["# " + label(page.display)]
-    if page.namespace == 6 and not page.redirect:
+    counterpart = archive.discussion_counterpart(page)
+    if counterpart:
+        title = {0: "Article", 6: "File"}.get(counterpart.namespace, "Discussion")
+        parts.append(link(title, relative(page.path, counterpart.path)))
+    if page.namespace == 6:
         key = (page.wiki, title_key(page.title))
         upload = archive.uploads.get(key)
         if upload:
@@ -615,9 +678,8 @@ def render_page(archive, page):
         )])
     if archive.members[page]:
         parts.extend(["## Pages in this category", page_list(page.path, archive.members[page])])
-    if page.categories:
-        categories = [archive.lookup(page.wiki, f"Category:{name}") for name in page.categories]
-        parts.extend(["## Categories", page_list(page.path, [cat for cat in categories if cat])])
+    if archive.page_categories[page]:
+        parts.extend(["## Categories", page_list(page.path, archive.page_categories[page])])
     return "\n\n".join(parts) + "\n"
 
 
@@ -629,11 +691,16 @@ def indexes(archive, pages):
         main = archive.lookup(wiki, "Main Page")
         sections = [f"# {title}"]
         if main:
-            sections.append(link("Archived main page", relative(path, main.path)))
+            main, section, _ = archive.resolve(main, "Main Page")
+            if main:
+                sections.append(link("Archived main page", relative(path, main.path, section)))
         for ns, heading in [(0, "Articles"), (14, "Categories"), (6, "Files"), (12, "Help")]:
             items = [page for page in pages if page.wiki == wiki and page.namespace == ns and page != main]
             if items:
                 sections.extend([f"## {heading}", page_list(path, items)])
+        discussions = [page for page in pages if page.wiki == wiki and page.namespace in DISCUSSION_SUBJECTS]
+        if discussions:
+            sections.extend(["## Discussions", page_list(path, discussions)])
         yield path, "\n\n".join(sections) + "\n"
 
 
@@ -641,13 +708,33 @@ def build_report(archive, pages):
     for page, destination, section, target in archive.fragment_links:
         if section not in archive.anchors[destination]:
             archive.issue("unresolved_section", page, target)
+    aliases = []
+    for page in archive.pages.values():
+        if not archive.visible(page) or not (page.redirect or page in archive.redirects):
+            continue
+        target = archive.redirects.get(page)
+        destination, section, issue = archive.resolve(page, target) if target else (None, "", "unresolved_redirect")
+        aliases.append(page.reference() | {
+            "reason": "redirect" if page.redirect else "superseded_empty_page",
+            "target": target, "destination": destination.reference() if destination else None,
+            "section": section, "issue": issue,
+        })
+        if issue:
+            archive.issue(issue, page, target or "")
+    alias_counts = Counter(row["wiki"] for row in aliases)
+    empty_discussions = [page.reference() for page in sorted(
+        archive.empty_discussions, key=lambda page: (page.wiki, page.id)
+    )]
+    empty_counts = Counter(row["wiki"] for row in empty_discussions)
     totals = {}
     for wiki, counts in archive.counts.items():
         selected = [page for page in pages if page.wiki == wiki]
         totals[wiki] = counts | {
             "preview_exported_pages": sum(p.id is not None for p in selected),
             "generated_index_entries": sum(p.id is None for p in selected),
-            "preview_redirects": sum(p.redirect for p in selected),
+            "omitted_aliases": alias_counts[wiki],
+            "empty_discussions": empty_counts[wiki],
+            "included_discussions": sum(p.namespace in DISCUSSION_SUBJECTS for p in selected),
             "copied_uploads": sum(key[0] == wiki for key in archive.uploads),
         }
     issues = {
@@ -655,17 +742,22 @@ def build_report(archive, pages):
         for kind, items in sorted(archive.issues.items())
     }
     review_counts = Counter(page["namespace"] for page in archive.review)
-    report = {"wikis": totals, "review_pages": archive.review, "issues": issues}
+    report = {
+        "wikis": totals, "review_pages": archive.review, "omitted_aliases": aliases,
+        "empty_discussions": empty_discussions, "issues": issues,
+    }
     summary = [
         "# Conversion report", "",
-        "| Wiki | Exported pages in preview | Generated file/category pages | Redirect pages | Uploads | Review pages |",
-        "| --- | ---: | ---: | ---: | ---: | ---: |",
+        "| Wiki | Exported pages in preview | Discussions included | Generated file/category pages | Aliases omitted | Empty discussions omitted | Uploads | Review pages |",
+        "| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |",
     ]
     for wiki, stats in totals.items():
         included = stats["preview_exported_pages"]
+        omitted = stats["omitted_aliases"]
+        empty = stats["empty_discussions"]
         summary.append(
-            f"| {WIKIS[wiki]} | {included} | {stats['generated_index_entries']} | "
-            f"{stats['preview_redirects']} | {stats['copied_uploads']} | {stats['exported_pages'] - included} |"
+            f"| {WIKIS[wiki]} | {included} | {stats['included_discussions']} | {stats['generated_index_entries']} | "
+            f"{omitted} | {empty} | {stats['copied_uploads']} | {stats['exported_pages'] - included - omitted - empty} |"
         )
     summary += ["", "## Namespaces held for review", ""]
     summary.extend(f"- {NAMESPACES.get(ns, ns)} ({ns}) — {count}" for ns, count in sorted(review_counts.items()))
@@ -685,7 +777,7 @@ def build_report(archive, pages):
 
 def convert(root, output):
     archive = Archive(root)
-    pages = [page for page in archive.pages.values() if archive.visible(page)]
+    pages = [page for page in archive.pages.values() if archive.included(page)]
     docs = output / "docs"
     marker = docs / ".game-iv-generated"
     if docs.exists() and (docs.is_symlink() or not marker.is_file()):

@@ -34,9 +34,50 @@ class ArchiveConversionTests(unittest.TestCase):
         self.assertIn("UnaniFlag.png", markup)
         self.assertIn("#Unani_Humans", markup)
 
-    def test_redirect_retains_a_local_destination(self):
-        markup = self.page("eotiv/pages/1029.md")
-        self.assertIn("[Unanian Empire (U.E)](3.md)", markup)
+    def test_renamed_titles_resolve_without_standalone_pages(self):
+        self.page("index.md")
+        for alias in ("1029", "512", "607", "608"):
+            self.assertFalse((OUTPUT / f"docs/eotiv/pages/{alias}.md").exists())
+        report = json.loads((OUTPUT / "report.json").read_text(encoding="utf-8"))
+        expected = {1029: 3, 512: 72, 607: 578, 608: 578}
+        aliases = {entry["id"]: entry["destination"]["id"] for entry in report["omitted_aliases"]
+                   if entry["wiki"] == "eotiv" and entry["id"] in expected}
+        self.assertEqual(aliases, expected)
+
+    def test_reviewed_edolas_links_use_existing_articles_and_sections(self):
+        markup = self.page("eotiv/pages/229.md")
+        self.assertIn("[BDW](30.md#History)", markup)
+        self.assertIn("[ADW](30.md#History)", markup)
+        markup = self.page("eotiv/pages/30.md")
+        self.assertIn("[Air Trecks](78.md)", markup)
+        self.assertIn("[Galactic Threats](88.md)", markup)
+
+    def test_reviewed_section_links_target_existing_content(self):
+        self.assertIn('id="Mana"', self.page("eotiv/pages/107.md"))
+        self.assertIn('id="Personal_AI"', self.page("eotiv/pages/170.md"))
+        self.assertIn(
+            "[Great Human War](856.md#The_Great_Human_War)",
+            self.page("eotiv/pages/759.md"),
+        )
+        report = json.loads((OUTPUT / "report.json").read_text(encoding="utf-8"))
+        self.assertEqual(
+            [entry["target"] for entry in report["issues"]["unresolved_section"]],
+            ["Galactic Network#Private Network"],
+        )
+
+    def test_discussions_are_linked_from_their_subjects(self):
+        self.assertIn("[Discussion](476.md)", self.page("eotiv/pages/274.md"))
+        self.assertIn("[Article](274.md)", self.page("eotiv/pages/476.md"))
+        self.assertIn("small retcon", self.page("eotiv/pages/476.md"))
+        self.assertIn("[File](795.md)", self.page("eotiv/pages/798.md"))
+
+    def test_public_discussions_omit_contact_details_and_empty_pages(self):
+        markup = self.page("eotiv/pages/431.md")
+        self.assertIn("July 2013 Outage", markup)
+        self.assertIn("[contact detail removed]", markup)
+        self.assertFalse("add me on skype" in markup.lower())
+        self.assertFalse((OUTPUT / "docs/eotiv/pages/430.md").exists())
+        self.assertFalse((OUTPUT / "docs/eotiv/pages/513.md").exists())
 
     def test_preview_omits_review_namespaces_and_inventories_them(self):
         self.page("index.md")

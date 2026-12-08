@@ -32,12 +32,15 @@ Run `.\.venv\Scripts\python.exe -m unittest discover -s tests` to regenerate the
 
 ## Conversion coverage
 
-- The preview includes Main, File, Help, and Category pages. Category membership comes from the manifests, including categories that had members but no stored page. The wiki indexes also list file descriptions and redirect aliases.
-- Links resolve within their source wiki by default. Links through the three old wiki domains resolve locally when the destination is known. Redirect chains lead to their final target and the alias pages retain a destination link. Old MediaWiki URL routes would need routing rules if the archive is hosted later.
+- The preview uses the latest exported revisions of Main, File, Help, and Category pages and nonempty discussions. Category membership comes from the manifests, including categories that had members but no stored page.
+- Links resolve within their source wiki by default. Links through the three old wiki domains resolve locally when the destination is known. Redirect and superseded titles resolve to the current destination and are omitted from the generated pages, indexes, and search. The conversion report inventories those aliases. Old MediaWiki URL routes would need routing rules if the archive is hosted later.
+- Discussions are listed on the wiki index and linked to their articles or files where available. The generated EotW Main Page discussion redacts one direct contact detail. Contributor names and timestamps are preserved.
 - Infoboxes retain headings, fields, images, and nested links. The converter handles the EotW calendar, age, and empire templates observed in the export. It also converts the Home tables, basic wiki formatting, and galleries. MediaWiki template styling and the old site CSS are outside the rendering scope.
 - Unresolved wiki targets, section links, unavailable images, and conversion fallbacks are listed by source page in the JSON report. Its counts can include repeated targets on different pages. The report tracks links to the excluded template wiki and SMF forum. External URLs are retained where applicable and their destinations were not checked.
 
-Review Talk, User, User talk, File talk, Project, MediaWiki, and Template pages before any publication. Their source remains in the export. The preview leaves these pages out of the generated site and search index, and the JSON report inventories them with IDs, namespaces, and source paths. Review the included article text and uploaded images as part of any separate publication decision.
+User profiles, Project, MediaWiki, and Template pages remain outside the generated site and search. The conversion report inventories them and the omitted discussion placeholders by ID and source path. The raw export retains the original discussion text. Share the generated site directory as the public archive when hosting is approved.
+
+See [the archive triage](TRIAGE.md) for the reviewed link repairs and the remaining recovery priorities.
 
 ## Reproduce the extraction
 
