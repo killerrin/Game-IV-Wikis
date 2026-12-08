@@ -87,7 +87,7 @@ body > .container,
   isolation: isolate;
   display: grid;
   align-items: center;
-  min-height: clamp(23rem, 42vw, 32rem);
+  min-height: clamp(17rem, 30vw, 23rem);
   overflow: hidden;
   border: 1px solid var(--atlas-border);
   border-radius: 0.75rem;
@@ -115,13 +115,13 @@ body > .container,
 }
 
 .atlas-hero-copy {
-  padding: clamp(1.25rem, 5.5vw, 4.5rem);
+  padding: clamp(1.25rem, 4.5vw, 3.5rem);
 }
 
 .atlas-hero h1 {
   margin: 0;
   color: var(--atlas-ink);
-  font-size: clamp(2.25rem, 6.8vw, 5.75rem);
+  font-size: clamp(2.25rem, 5.4vw, 4.65rem);
   font-weight: 780;
   line-height: 0.99;
   letter-spacing: -0.055em;
@@ -129,7 +129,7 @@ body > .container,
 
 .atlas-hero p {
   max-width: 24ch;
-  margin: 1.4rem 0 0;
+  margin: 1rem 0 0;
   color: #c9d9e9;
   font-size: clamp(1rem, 1.75vw, 1.3rem);
 }
@@ -138,7 +138,7 @@ body > .container,
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: clamp(0.9rem, 2.4vw, 1.6rem);
-  margin-top: clamp(1rem, 2.8vw, 2rem);
+  margin-top: clamp(0.75rem, 2vw, 1.45rem);
 }
 
 .atlas-wiki {
@@ -160,7 +160,7 @@ body > .container,
 
 .atlas-wiki img {
   width: 100%;
-  height: clamp(8rem, 18vw, 14rem);
+  height: clamp(6rem, 12vw, 10rem);
   padding: 0.6rem;
   object-fit: contain;
   background-color: #091422;
@@ -205,6 +205,50 @@ body > .container,
 
 .atlas-reading {
   width: min(100%, 69rem);
+}
+
+.atlas-reading.atlas-index {
+  width: 100%;
+}
+
+.atlas-index .atlas-document {
+  margin-top: 0;
+}
+
+.atlas-index .atlas-document h1 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin-bottom: 0.55rem;
+}
+
+.atlas-index .atlas-index-nav p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.2rem;
+  max-width: none;
+  margin: 0;
+  padding-block: 0.45rem;
+  border-block: 1px solid var(--atlas-border);
+}
+
+.atlas-index-nav a {
+  padding-block: 0.25rem;
+  font-weight: 650;
+  text-underline-offset: 0.2em;
+}
+
+.atlas-index .atlas-document > ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr));
+  gap: 0 1.5rem;
+  max-width: none;
+  padding: 0;
+  list-style: none;
+}
+
+.atlas-index .atlas-document > ul a {
+  display: block;
+  padding: 0.2rem 0;
+  text-underline-offset: 0.18em;
 }
 
 .atlas-reading-nav {
@@ -396,7 +440,7 @@ body > .container,
 
 @media (max-width: 47.99rem) {
   .atlas-hero {
-    min-height: 19rem;
+    min-height: 15rem;
   }
 
   .atlas-hero img {
@@ -409,6 +453,21 @@ body > .container,
 
   .atlas-wikis {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .atlas-wiki {
+    display: grid;
+    grid-template-columns: clamp(5rem, 25vw, 8rem) minmax(0, 1fr);
+  }
+
+  .atlas-wiki img {
+    height: 100%;
+    min-height: 0;
+  }
+
+  .atlas-wiki-copy {
+    border-top: 0;
+    border-inline-start: 1px solid var(--atlas-border);
   }
 
   .atlas-document .archive-infobox {

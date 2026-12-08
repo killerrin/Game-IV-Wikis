@@ -88,6 +88,15 @@ class ArchiveConversionTests(unittest.TestCase):
             for page in report["review_pages"]
         ))
 
+    def test_wiki_indexes_link_to_their_available_sections(self):
+        eotiv = self.page("eotiv/index.md")
+        self.assertIn('[Archived main page](pages/1.md)', eotiv)
+        for heading in ("Articles", "Categories", "Files", "Help", "Discussions"):
+            self.assertIn(f"[{heading}](#{heading.lower()})", eotiv)
+            self.assertIn(f"## {heading} {{#{heading.lower()}}}", eotiv)
+        self.assertIn("(pages/476.md)", eotiv)
+        self.assertNotIn("[Discussions](#discussions)", self.page("fotv/index.md"))
+
 
 if __name__ == "__main__":
     unittest.main()

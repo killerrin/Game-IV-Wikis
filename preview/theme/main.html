@@ -1,6 +1,7 @@
 {% extends "base.html" %}
 
 {% set section = page.file.src_uri.split('/')[0] if page else '' %}
+{% set is_wiki_index = page and page.file.src_uri == section ~ '/index.md' %}
 
 {% block site_name %}
 <a class="atlas-skip" href="#archive-main">Skip to content</a>
@@ -59,10 +60,11 @@
   </nav>
 </main>
 {% else %}
-<main id="archive-main" class="atlas-reading{% if section == 'fotv' %} atlas-frontier{% endif %}">
+<main id="archive-main" class="atlas-reading{% if is_wiki_index %} atlas-index{% endif %}{% if section == 'fotv' %} atlas-frontier{% endif %}">
+  {% if not is_wiki_index %}
   <div class="atlas-reading-nav">
     {% for item in nav if item.file.src_uri == section ~ '/index.md' and item.file.src_uri != page.file.src_uri %}
-      <a class="atlas-crumb" href="{{ item.url|url }}">{{ item.title }}</a>
+      <a class="atlas-crumb" href="{{ item.url|url }}">{{ item.title }}{% if page.title == 'Main Page' %} index{% endif %}</a>
     {% endfor %}
     {% if page.toc.items and page.toc.items[0].children %}
     <details class="atlas-contents">
@@ -78,6 +80,7 @@
     </details>
     {% endif %}
   </div>
+  {% endif %}
   <div class="atlas-document">{% include "content.html" %}</div>
 </main>
 {% endif %}

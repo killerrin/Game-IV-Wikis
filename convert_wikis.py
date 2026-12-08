@@ -700,13 +700,25 @@ def indexes(archive, pages):
             main, section, _ = archive.resolve(main, "Main Page")
             if main:
                 sections.append(link("Archived main page", relative(path, main.path, section)))
-        for ns, heading in [(0, "Articles"), (14, "Categories"), (6, "Files"), (12, "Help")]:
-            items = [page for page in pages if page.wiki == wiki and page.namespace == ns and page != main]
+        wiki_pages = [page for page in pages if page.wiki == wiki and page != main]
+        groups = (
+            ("Articles", {0}), ("Categories", {14}), ("Files", {6}),
+            ("Help", {12}), ("Discussions", DISCUSSION_SUBJECTS),
+        )
+        jumps = []
+        entries = []
+        for heading, namespaces in groups:
+            items = [page for page in wiki_pages if page.namespace in namespaces]
             if items:
-                sections.extend([f"## {heading}", page_list(path, items)])
-        discussions = [page for page in pages if page.wiki == wiki and page.namespace in DISCUSSION_SUBJECTS]
-        if discussions:
-            sections.extend(["## Discussions", page_list(path, discussions)])
+                anchor = heading.lower()
+                jumps.append(link(heading, f"#{anchor}"))
+                entries.extend([f"## {heading} {{#{anchor}}}", page_list(path, items)])
+        if jumps:
+            sections.extend([
+                '<nav class="atlas-index-nav" aria-label="Wiki index sections" markdown="block">\n'
+                + " ".join(jumps) + "\n</nav>",
+                *entries,
+            ])
         yield path, "\n\n".join(sections) + "\n"
 
 
