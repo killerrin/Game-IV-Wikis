@@ -659,7 +659,13 @@ def render_page(archive, page):
     counterpart = archive.discussion_counterpart(page)
     if counterpart:
         title = {0: "Article", 6: "File"}.get(counterpart.namespace, "Discussion")
-        parts.append(link(title, relative(page.path, counterpart.path)))
+        other_tab = link(title, relative(page.path, counterpart.path))
+        current = {0: "Article", 6: "File"}.get(page.namespace, "Discussion")
+        if current == "Discussion":
+            tabs = f'{other_tab} <span aria-current="page">{current}</span>'
+        else:
+            tabs = f'<span aria-current="page">{current}</span> {other_tab}'
+        parts.append(f'<nav class="atlas-page-tabs" aria-label="Page views" markdown="block">\n{tabs}\n</nav>')
     if page.namespace == 6:
         key = (page.wiki, title_key(page.title))
         upload = archive.uploads.get(key)

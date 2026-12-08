@@ -1,4 +1,5 @@
 site_name: Game IV Wiki Archives
+site_description: A read-only archive of the Game IV wikis.
 site_url: !ENV [MKDOCS_SITE_URL, null]
 docs_dir: .wiki-preview/docs
 site_dir: .wiki-preview/site
@@ -6,6 +7,10 @@ dev_addr: 127.0.0.1:8000
 use_directory_urls: false
 theme:
   name: mkdocs
+  custom_dir: preview/theme
+  color_mode: dark
+  nav_style: dark
+  highlightjs: false
   navigation_depth: 1
 nav:
   - Archive: index.md

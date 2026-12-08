@@ -1,0 +1,91 @@
+{% extends "base.html" %}
+
+{% set section = page.file.src_uri.split('/')[0] if page else '' %}
+
+{% block site_name %}
+<a class="atlas-skip" href="#archive-main">Skip to content</a>
+<a class="navbar-brand" href="{{ nav.homepage.url|url }}" aria-label="Game IV Wiki Archives">Game IV</a>
+{% endblock %}
+
+{% block site_nav %}
+<ul class="nav navbar-nav">
+  {% for item in nav if item.file.src_uri in ['home/index.md', 'eotiv/index.md', 'fotv/index.md'] %}
+  <li class="nav-item">
+    <a class="nav-link{% if section == item.file.src_uri.split('/')[0] %} active{% endif %}"
+       href="{{ item.url|url }}"{% if item.active %} aria-current="page"{% endif %}>{{ item.title }}</a>
+  </li>
+  {% endfor %}
+</ul>
+{% endblock %}
+
+{% block search_button %}
+{% if 'search' in config.plugins %}
+<li class="nav-item">
+  <button type="button" class="nav-link atlas-search" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
+    <i class="fa fa-search" aria-hidden="true"></i> Search
+  </button>
+</li>
+{% endif %}
+{% endblock %}
+
+{% block next_prev %}{% endblock %}
+
+{% block content %}
+{% if page.is_homepage %}
+<main id="archive-main" class="atlas-landing">
+  <header class="atlas-hero">
+    <img src="{{ 'img/orbital-hero.png'|url }}" alt="" fetchpriority="high">
+    <div class="atlas-hero-copy">
+      <h1>Game IV<br>Wiki Archives</h1>
+      <p>A read-only archive of three science-fantasy wikis.</p>
+    </div>
+  </header>
+  <nav class="atlas-wikis" aria-label="Browse the Game IV wikis">
+    <a class="atlas-wiki" href="{{ 'eotiv/index.html'|url }}">
+      <img src="{{ 'eotiv/assets/uploads/f/f9/CivilizationMap.png'|url }}" alt="" loading="lazy">
+      <div class="atlas-wiki-copy">
+        <h2>Empires of the IV <span aria-hidden="true">→</span></h2>
+        <p>Browse empires, characters, and maps of the galaxy.</p>
+      </div>
+    </a>
+    <a class="atlas-wiki atlas-frontier" href="{{ 'fotv/index.html'|url }}">
+      <img src="{{ 'fotv/assets/uploads/0/06/StarMap.png'|url }}" alt="" loading="lazy">
+      <div class="atlas-wiki-copy">
+        <h2>Frontier – The Void <span aria-hidden="true">→</span></h2>
+        <p>Explore the frontier’s factions and star map.</p>
+      </div>
+    </a>
+    <a class="atlas-hub-link" href="{{ 'home/index.html'|url }}">Wiki Hub <span aria-hidden="true">→</span></a>
+  </nav>
+</main>
+{% else %}
+<main id="archive-main" class="atlas-reading{% if section == 'fotv' %} atlas-frontier{% endif %}">
+  <div class="atlas-reading-nav">
+    {% for item in nav if item.file.src_uri == section ~ '/index.md' and item.file.src_uri != page.file.src_uri %}
+      <a class="atlas-crumb" href="{{ item.url|url }}">{{ item.title }}</a>
+    {% endfor %}
+    {% if page.toc.items and page.toc.items[0].children %}
+    <details class="atlas-contents">
+      <summary>On this page</summary>
+      <ul>
+        {% for item in page.toc.items[0].children recursive %}
+        <li>
+          <a href="{{ item.url }}">{{ item.title }}</a>
+          {% if item.children %}<ul>{{ loop(item.children) }}</ul>{% endif %}
+        </li>
+        {% endfor %}
+      </ul>
+    </details>
+    {% endif %}
+  </div>
+  <div class="atlas-document">{% include "content.html" %}</div>
+</main>
+{% endif %}
+{% endblock %}
+
+{% block footer %}
+<div class="atlas-footer">
+  <a href="{{ nav.homepage.url|url }}">Game IV Wiki Archives</a>
+  <a href="{{ 'conversion-report.html'|url }}">Conversion report</a>
+</div>
+{% endblock %}
