@@ -151,6 +151,8 @@ class Archive:
         self.root = root
         self.pages = {}
         self.uploads = {}
+        self.upload_users = defaultdict(set)
+        self.backlinks = defaultdict(set)
         self.members = defaultdict(set)
         self.page_categories = defaultdict(set)
         self.sources = {}
@@ -295,6 +297,8 @@ class Archive:
         if problem:
             self.issue(problem, page, target)
             return None
+        if destination != page and destination.namespace != 6:
+            self.backlinks[destination].add(page)
         if section:
             self.fragment_links.append((page, destination, section, target))
         return relative(page.path, destination.path, section)
@@ -462,6 +466,8 @@ class Renderer:
         if upload is None:
             self.issue("missing_image", filename.strip())
             return f"**Image unavailable:** {label(normalized(filename))}"
+        if self.page.namespace == 0:
+            self.archive.upload_users[upload[1]].add(self.page)
         url = relative(self.page.path, upload[1])
         target_url = relative(self.page.path, destination.path) if destination else url
         caption = ""
@@ -643,8 +649,11 @@ def list_markup(body):
 
 def page_list(path, pages):
     return "\n".join(
-        "- " + link(label(page.display), relative(path, page.path))
-        for page in sorted(pages, key=lambda page: page.display.casefold())
+        "- " + link(
+            label(page.display if page.wiki == path.parts[0] else f"{WIKIS[page.wiki]} — {page.display}"),
+            relative(path, page.path),
+        )
+        for page in sorted(pages, key=lambda page: (page.display.casefold(), page.path))
     )
 
 
@@ -686,6 +695,12 @@ def render_page(archive, page):
         parts.extend(["## Pages in this category", page_list(page.path, archive.members[page])])
     if archive.page_categories[page]:
         parts.extend(["## Categories", page_list(page.path, archive.page_categories[page])])
+    if page.namespace == 6:
+        users = archive.upload_users.get(upload[1]) if upload else None
+        parts.extend([
+            "## Used in articles",
+            page_list(page.path, users) if users else "No archived articles embed this file.",
+        ])
     return "\n\n".join(parts) + "\n"
 
 
@@ -802,7 +817,14 @@ def convert(root, output):
         raise ValueError(f"Refusing to write to an unrecognized directory: {docs}")
     if docs.resolve().parent != output.resolve():
         raise ValueError(f"Generated docs must be inside {output}")
-    documents = {page.path: render_page(archive, page) for page in pages}
+    # Render file pages after the articles have recorded their image embeds.
+    documents = {page.path: render_page(archive, page)
+                 for page in sorted(pages, key=lambda page: page.namespace == 6)}
+    # All source links are known now. The generated backlinks do not add new relationships.
+    for page in pages:
+        if page.namespace != 6:
+            related = page_list(page.path, archive.backlinks[page])
+            documents[page.path] += f"\n## Related {{#archive-related}}\n\n{related or 'No archived pages link here.'}\n"
     documents.update(indexes(archive, pages))
     report, documents[PurePosixPath("conversion-report.md")] = build_report(archive, pages)
     documents[PurePosixPath("archive.css")] = (ROOT / "preview" / "archive.css").read_text(encoding="utf-8")

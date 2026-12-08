@@ -97,6 +97,29 @@ class ArchiveConversionTests(unittest.TestCase):
         self.assertIn("(pages/476.md)", eotiv)
         self.assertNotIn("[Discussions](#discussions)", self.page("fotv/index.md"))
 
+    def test_file_usage_lists_articles_that_embed_the_upload(self):
+        flag = self.page("eotiv/pages/269.md")
+        self.assertIn("## Used in articles\n\n- [Unanian Empire (U.E)](3.md)", flag)
+        gallery_image = self.page("eotiv/pages/150.md")
+        self.assertIn("## Used in articles\n\n- [Greatsword Battle Tank](142.md)", gallery_image)
+        self.assertIn(
+            "## Used in articles\n\nNo archived articles embed this file.",
+            self.page("eotiv/pages/877.md"),
+        )
+
+    def test_related_links_include_articles_categories_and_cross_wiki_sources(self):
+        heading = "## Related {#archive-related}"
+        council = self.page("eotiv/pages/878.md").split(heading, 1)
+        self.assertEqual(len(council), 2)
+        self.assertEqual(council[1].count("[Unanian Empire (U.E)](3.md)"), 1)
+        category = self.page("eotiv/pages/88.md").split(heading, 1)
+        self.assertEqual(len(category), 2)
+        self.assertIn("[The Kingdom of Edolas (T.K.O.E)](30.md)", category[1])
+        main_page = self.page("eotiv/pages/1.md").split(heading, 1)
+        self.assertEqual(len(main_page), 2)
+        self.assertIn("[Wiki Hub — Main Page](../../home/pages/1.md)", main_page[1])
+        self.assertNotIn(heading, self.page("eotiv/pages/269.md"))
+
 
 if __name__ == "__main__":
     unittest.main()
