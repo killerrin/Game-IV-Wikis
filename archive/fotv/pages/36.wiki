@@ -1,0 +1,51 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Kaveni flag.png|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Player
+|data1        = Wisekill1
+
+|label2       = Capital
+|data2        = [[Imperial Central District]]
+
+|label3       = Official languages
+|data3        = [[]] (Administrative language)
+
+
+|label4       = Species
+|data4        = [[Kaveni]]
+
+|label6       = Demonym
+|data6        = Kaveni, The Empire
+
+|label7       = Government
+|data7        = Constitutional Empire
+
+|label8       = Legistlature
+|data8        = [[Zalu Tau]] (Emperor)
+[[The elected council]]
+
+[[The appointed council]]
+
+|label9       = Population
+|data9        = 17,121,798,000
+
+|label10       = Currency
+|data10        = 
+
+|label11       = Home System
+|data11        = [[Tawe]]
+
+|label12       = Colonial systems
+|data12        = [[Azua]], [[Fayoe]], [[Kalha]]
+}}
+
+
+[[Category:Factions]] <!--Place Content Above This Line-->
+[[Category:Kaveni Empire Pages]]

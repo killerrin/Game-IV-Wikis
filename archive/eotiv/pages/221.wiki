@@ -1,0 +1,30 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Joshuan.jpg]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Allegiance
+|data1        = [[The Kings]]
+
+|label3       = Race
+|data3        = [[Croiz]]
+
+|label4       = Gender
+|data4        = Male
+
+|label5       = Born
+|data5        = 2838[[Galactic Calendar|G.C]]
+
+|label6       = Died
+|data6        = 2865[[Galactic Calendar|G.C]] (27)
+
+|label7       = Profession
+|data7        = [[The Kings]] leader (2859[[Galactic Calendar|G.C]]-2865 [[Galactic Calendar|G.C]])
+}}Joshuan Quarm was the former leader of the [[Scakazie]] street gang [[The Kings]]. He was murdered by his lieutenant [[Shuerdego Ojerto]] in 2865, who then took his place.
+
+[[Category:Crescanian Confederacy Characters]] <!--Place Content Above This Line-->

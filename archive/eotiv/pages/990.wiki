@@ -1,0 +1,60 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:RushikaCozach.png|300px]]
+|imagewidth   = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Allegiance
+|data1        = [[Unanian Empire (U.E)]]
+
+|label2       = Race
+|data2        = [[Artificial Intelligence#Personal AI's|Artificial Intelligence]]
+
+|label3       = Gender
+|data3        = Female
+
+|label4       = Born
+|data4        = 2843[[Galactic Calendar|G.C]] ({{Age|2843}})
+
+|label5       = Profession
+|data5        = 
+}}
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = Family
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Biological-Partner
+|data1        = [[Aurora Browne]] 2849{{GalacticCalendar}}-2863{{GalacticCalendar}}
+
+|label2       = Current Partner
+|data2        = [[Bryce Cozach]] 2863{{GalacticCalendar}}-Current
+}}
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = Stars Without Numbers Rollplay
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Character Sheet
+|data1        = [https://docs.google.com/spreadsheets/d/1OV4-zH6_0mRpSOcSLN_z_ItlTmXzGIj4iIpvgZLoXUU/edit#gid=170653722 Google Docs]
+}}
+
+==Backstory==
+Assigned to [[Aurora Browne]] at the age of 6, Rushika quickly became one of her only friends with the to of them growing up on the desolate backwater of [[Unanian Empire (U.E)|Unanian Civilization]], on the planet of [[Plade]]. While growing up, Rushika worked to help keep Aroura alive and be a much needed member of her family.
+
+During Auroras teen years, Rushika worked to hack into insurrection builds to allow Aurora and [[Bryce Cozach]], Auroras only other friend to sneak into insurrection complexes during the middle of the night, or when the opportunity was best, so they could gather intel, rescue victims whenever possible and steal supplies such as food, water and weapons so they could distribute them throughout the colony.
+
+==Seperation from Aurora==
+In 2863{{GalacticCalendar}}, Rushika was seperated from Aurora after Bryce and Aurora had fell into a trap set by the Insurrection. As part of this trap, Bryce's AI [[Shadow Cozach]] was captured and after retreating from a near death situation, Rushika immediately jumped into the nearest terminal back at home to try and track down Shadow. During this period, the bandits had followed the two to their home, captured Aurora, and tried to kill Bryce, who had quickly grabbed Rushika and barely escaped with his life.
+
+While Bryce isn't Aroura's biological partner, due to how long the two have known each other she still treats him as family 
+
+[[Category:Characters (Unanian)]] <!--Place Content Above This Line-->

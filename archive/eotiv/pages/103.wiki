@@ -1,0 +1,48 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Light Sentinel.JPG|200x250px]]
+
+
+}}
+The Sentinel is a small one man operated Walker, typically used as scouts, it has a few variants and is usually capable of fielding only one weapon, but makes up for it with mobility and support Capabilities. It usually can be fount supporting Recon Squads and on the battlefield it can scout ahead and even be specialized to have Anti-vehicular capabilities, making for a light mobile tank hunter or even close support unit depending on the load out.
+
+It can be equipped with the following:
+*Multi-Laser
+*Heavy Flamer
+*Heavy Lance
+*Laser Cannon
+*AutoCannon
+*Mutli-Fury
+*Plasma Cannon(Only while armored)
+* Missile Pods
+*Hunter Missile System
+The armored Variant simply has a better armored enclosed cabin.
+== Heavy Variant ==
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+
+|above        = {{{name|Heavy Sentinel}}}
+
+|image        = [[File:Heavy Sentinel With Laser Cannons.png|200x250px]]
+
+
+}}
+Its Heavier Variant can equip two of any of the Previous weapons along with having a Heavy Lance for infantry for a total of three weapons.
+
+== Experimental Variant ==
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+
+|above        = {{{name|Experimental Sentinel}}}
+
+|image        = [[File:Experimental Sentinel.JPG|200x250px]]
+
+
+}}
+There is an Experimental version of the Sentinel that acts as an exo-suit for the driver. It is a heavily modified variant that takes inspiration from the much larger and tougher [[Paladin]] [[Slayer Suit]]. This walker mimics the drivers movement and can be equiped with modified versions of Heavy Weapons, including an experimental larger Plasma Cannon that has added room for cooling systems, and its comparative size mimics a rifle for ease of use by the driver. Close Combat weapons can also be used, mostly just [[Chain Sword]] Bayonets, which helps in melee combat though the robotic arms themselves are effective, but the actual melee items help fighting monstrous creatures.

@@ -1,0 +1,21 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Scakazie.jpg|450px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = City Type
+|data1        = Capital City
+
+|label2       = Population
+|data2        = 62,490,000
+
+|label3       = Allegiance
+|data3        = [[Crescanian Confederacy (C.C) | Crescanian Confederacy]]
+}}
+
+[[Category:Crescania Pages]]

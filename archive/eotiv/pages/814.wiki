@@ -1,0 +1,9 @@
+Seriously, does anyone know what the hell is wrong with the image to this page? -[[User:Tobbs|Tobbs]] ([[User talk:Tobbs|talk]])
+
+no. [[User:SenHai|SenHai]] ([[User talk:SenHai|talk]])
+
+It says insufficient memory so maybe the image is too large, maybe a lower quality image will work? --[[User:Wisekill1|Wisekill1]] ([[User talk:Wisekill1|talk]]) 11:25, 30 October 2013 (MDT)
+
+Well I made the image in Photoshop - how do I make it smaller, then? Just crop it down? -[[User:Tobbs|Tobbs]] ([[User talk:Tobbs|talk]])
+
+You can re-size it. Lower the Pixel Count. [[User:SenHai|SenHai]] ([[User talk:SenHai|talk]])

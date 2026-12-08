@@ -1,0 +1,26 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Template logo.png|135px]]
+|imagewidth   = 135
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Name
+|data1        = Template
+
+|label2       = Link
+|data2        = [http://template.wiki.killerrin.com template.wiki.killerrin.com]
+
+|label3       = Founded
+|data3        = November 11, 2019
+
+|label4       = WikiId
+|data4        = wiki-template
+}}
+
+== Wiki Hub ==
+[[Category:Wikis]]
+[[Category:Developer Wikis]]

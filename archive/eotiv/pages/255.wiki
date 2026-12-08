@@ -1,0 +1,30 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:New Earth.jpg|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Planet Type
+|data1        = Terrestrial 
+
+|label2       = Allegiance
+|data2        = [[United Systems Commonwealth (U.S.C)|United Systems Commonwealth]]
+
+|label3       = Population
+|data3        = 12.1 billion
+
+|label4       = Capital
+|data4        = Winchester
+
+|label5       = Largest City
+|data5        = Winchester
+
+|label6       = Satellites
+|data6        = 1 (New Luna)
+
+
+}}

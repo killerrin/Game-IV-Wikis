@@ -1,0 +1,64 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Erfurt.jpg]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Player
+|data1        = PMorgan18
+
+|label2       = Leaders
+|data2        = [[Prime Minister Bleddyn]]
+
+|label3       = Species
+|data3        = [[Human]], [[Cyborg]], [[Android]]
+
+|label4       = Inclination
+|data4        = Darkness
+
+|label5       = Population
+|data5        = 55 Billion (18 Billion Humans and Cyborgs, 37 Androids)
+
+|label6       = Government
+|data6        = Techno-Fascist
+
+|label7       = Religion
+|data7        = Agnostic
+
+|label8       = Currency
+|data8        = Marks
+
+|label9       = Primary Languages
+|data9        = English, German
+
+|label10       = Home World
+|data10        = [[Erfurt]]
+
+|label11       = Core Planets
+|data11        = [[Erfurt]], [[Gotha]]
+
+|label12       = Organizational Alliance
+|data12        = [[Human Defence Coalition]]
+
+|label13       = Trade Agreements
+|data13        = [[Unani Empire (U.E)]], [[The Kingdom of Edolas (T.K.O.E)]]
+
+}}
+
+The Bridgend Commune is a Techno-Fascist Empire under the leadership of [[Prime Minister Bleddyn]].  The Commune is a [[Human]], [[Cyborg]], and [[Android]] based empire in the Arnsberg System with most of the population living on the two habitable planets in the system; [[Erfurt]] and [[Gotha]].  It sits approximately 280 degrees and 22500 light years off of the Galactic Center bordering only the [[Unani Empire]].
+
+Following the Unification Wars from 2643[[Galactic Calendar|G.C]] through 2714[[Galactic Calendar|G.C]] the Techno-Fascists took power under the ideals of advancing technology and humanity at any costs.  This includes removing population that cause damage to the well oil machine the Bidgend Commune is.  Their extensive levels of cybernetics have made some of the other Empires feel uncertain with dealing with the Bridgend Commune.  The Commune has the largest population of the Empires sitting at a total of 55 billion within one system and are able to field the largest ground base military force as well.  The Commune has been studying the war fighting tactics of all the Empires in case any of them interfere with their goals.
+
+==History==
+
+==Territory==
+
+==Technology==
+
+==Military==
+
+[[Category:Empires]] <!--Place Content Above This Line-->

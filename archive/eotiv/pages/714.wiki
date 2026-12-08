@@ -1,0 +1,23 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:UECCFirstContactWar.jpg]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Time Period
+|data1        = {{GalacticCalendar|Game Start}}-2864[[G.C]]
+
+|label2       = Powers
+|data2        = {{Empire|U.E}}, {{Empire|C.C}}
+
+|label3       = Outcome
+|data3        =De Jure White peace; later on formation of [[The Entente]]; De Facto Crescanian tactical failure
+}} The Unani-Crescanian First Contact War was a short military conflict between the [[Unani Empire (U.E)|Unani Empire]] and the [[Crescanian Confederacy (C.C)|Crescanian Confederacy]]. The war was one of Crescanian aggression, with the goal of the war being to conquer the Unani Empire. The war only had one known battle, which was the [[Hihnorac Incident]], which ended with Crescanian withdrawal due to the orders given to the [[Hano ki Kalatenu da Crescaniei|HKC]] marines conflicting with Crescanian regulations and code of honour. The war ended with [[The Kingdom of Edolas (T.K.O.E)|Edolasian]] interference, in which they persuaded both sides to sign a peace treaty, followed by a non-aggression pact, which after a time evolved into an alliance.
+[[Category:First Contact]] <!--Place Content Above This Line-->
+[[Category:Crescanian Confederacy Conflicts]] <!--Place Content Above This Line-->
+[[Category:Unanian Empire Conflicts]] <!--Place Content Above This Line-->
+[[Category:Military Conflicts]] <!--Place Content Above This Line-->

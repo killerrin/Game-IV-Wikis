@@ -1,0 +1,29 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Allegiance
+|data1        = [[Kaveni Empire (K.E.E) | Kaveni Empire]]
+
+|label3       = Race
+|data3        = [[Kaveni]]
+
+|label4       = Gender
+|data4        = Male
+
+|label5       = Born
+|data5        = 2680 [[Galactic Calendar|G.C]] (182)
+
+|label6       = Profession
+|data6        = High Councilor
+}}
+
+''"We are but sparks lost in a hostile universe. But together, our sheen may bath this world in glory!"''
+
+-Darya Mau
+
+
+[[Category:Kaveni Empire Characters]]

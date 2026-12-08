@@ -1,0 +1,20 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:August Heavy Tank.png|200x250px]]
+
+
+}}
+This heavy tank is used in place of the more effective [[Greatsword Battle Tank|Greatsword]], and was developed during the age of loss, where unnatural phenomenon caused a loss of contact with other parts of the empire, which lead to a loss of the knowledge and capacity to create the super tank. The August is named after the first Emperor Tiberius August. 
+
+This tank it heavily armored but lacks the advanced systems and weapons of the Greatsword, instead having twin linked Battle Cannons or other main weapons of the [[Tiber Battle Tank|Tiber tank]]. It is effective in tanking out vehicles under its class and over its class and still remains quite customizable.
+
+== Equipment ==
+* Twin Linked Battle Cannons
+* Two Sponson mounted Heavy Lances
+* Forward mounted Twin Linked Heavy Machinegun
+
+All items are interchangeable, meaning different weapons can be mounted, and the Turret can Mount double what a Normal Tiber Tank can mount.

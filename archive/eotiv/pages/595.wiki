@@ -1,0 +1,19 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:MIDAFAlpha.png|300px]]
+|imagewidth   = 300
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Base of Operations
+|data1        = [[Mie]]
+
+|label2       = Total Members
+|data2        = 28
+}}
+
+
+[[Category:MIDAF Squads|Alpha]] <!--Place Content Above This Line-->

@@ -1,0 +1,13 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Reaper ICBM Mobile Platform.jpg|200x250px]]
+
+
+}}
+This weapon is usually a last resort in any engagement as it is meant to kill everything on the battlefield. It can be loaded with different payloads but all are devastating. Its most common payload is a plasma charge that creates a super heated nova explosion on the battlefield.
+
+Due to its power it can be used effectively against large targets as well, but it is recommended the zone be clear of personnel.

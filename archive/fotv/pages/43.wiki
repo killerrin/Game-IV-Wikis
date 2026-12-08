@@ -1,0 +1,61 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|image        = [[]]
+|imagewidth = 100
+
+|label1       = Game Master
+|data1        = Grif101
+
+|label2       = Leaders
+|data2        = Coalition Security Council
+
+|label3       = Species
+|data3        = Human
+
+|label4       = Primary Languages
+|data4        = English, Russian, Chinese (Mandarin), French, German
+
+|label5       = Civilization Traits
+|data5        = .
+* Warmonger 
+* Imperialist (3% Naval Construction)
+* Capitalist (3% Military Research, -1% Civilian Colonial Development)
+
+|label6      = Population
+|data6       = 20,360,000,000
+
+|label7       = Government
+|data7        = Supranational Union
+
+|label8       = Economy
+|label8       = Free Market Capitalist
+
+|label9       = Currency
+|data9        = Global Credit
+
+|label10       = Religion
+|data10        = Varies
+
+|label11      = Homeworld:
+|data11       = [[Earth]]
+
+|label12       = Colonies:
+|data12        = Sol System: Luna, Mars, Phobos, Deimos, Titan, Ganymede, Io, Europa, Callisto, Asteroid Belt, Ceres, Kuiper Belt, L1/L2 lagrange points 
+
+Gliese 832: Terra Nova, Lexington and Concord, New Hengsha, New Vladivostok, Rus
+
+Epsilon Eridani: Victoria, The Rock, New Singapore, Harvard Belt
+}}
+
+The Coalition States of Earth is an authoritarian supranational union of Earth's most wealthy and powerful nations and power blocs, who together exercise complete economic, military and political hegemony over Earth and the colonies.
+
+== History ==
+
+The Coalition States of Earth came into being on January 15th, 2085. Six decades prior a war between Iran and Saudi Arabia and the invention of the world's first fusion reactor led to a significant restructuring in the global balance of power. The United States had entered into decline and had ceased being the sole superpower, with the resulting oil crisis from the Iran-Saudi War opening the door to China's entry into the Russian-led Eurasian Economic Union, renaming itself the Eurasian Union as the two great powers consolidated their new alliance. The new Eurasian Union and decline of the US as a global power subsequently led to the increasingly alarmed European Union to restructure itself significantly, subsuming the member-states under a new and more powerful EU Government; and consolidating Continental Europe's military forces under the new pan-European EuroForce. With the United States becoming increasingly isolationist and with the rebirth of a stronger EU, the nations of Canada, the UK, Australia, New Zealand and the Caribbean Federation came together under the New Commonwealth, an old idea made anew amidst a new global balance of power.
+
+During the Great Oil Crisis, the various national space agencies had been allowed to falter and decline, opening the way for private enterprises to take over the various space programs, investing heavily in aerospace design, fusion technology and the world's first automated Helium-3 mining facilities on the moon, later pioneering the construction of the first orbital elevators and orbital refineries.

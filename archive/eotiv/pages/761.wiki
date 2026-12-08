@@ -1,0 +1,46 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = 
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Race
+|data1        = Human
+
+|label2       = Age
+|data2        = 72 (700+ Warp Years)
+
+|label3       = Gender
+|data3        = Male
+
+|label4       = Profession
+|data4        = Explorator; Xeno-Tech Researcher
+
+|label5       = Class
+|data5        = Techno-Priest Executor
+}}
+Vekkers is an Explorator of the Technologis with many connections within the New Covenant Black market. He has many connections with the seedier parts of the Technologis, even being a member of a sect within the Technologis who actively study and learn from Xeno-tech or how to counter-act Xeno tech. He is often seen as cold and calculating, and this is mostly due to his body being mostly machine. He remains connections within the Black Market mostly to keep on the prowl for information that interests him, which is the recovery of Archeotech or Xeno tech that interests him. He is known for hiring teams to explore planets in search of rare tech, diving into ancient untouched places, often filled with danger.
+
+
+
+==Description==
+Orgat Vekkers is more machine than man, and unlike the Bridgend though this is not something done for the sake of becoming a machine. This is only done when the body is damaged beyond repair or healing, and so from the fact that he has nearly 82% of his body replaced, shows that he has seen much combat in his career path. He retains internal Organs though they have cybernetic enhancements, so he is still capable of eating and digesting, as well as breathing, though what he is capable of eating is more expansive than the typical Human, much like Crusaders.
+
+His body has natural armoring and its mechanical nature makes it rather difficult for him to take damage, and makes him rather durable. His head resembles a Mettallic skull except for the top right portion which has the last 25% of his head that is not Replaced, so his one almond brown eye is left, and his brown eye brow. He however has no hair on this portion, and so is bald.
+
+His right arm is modular in design, and can be refitted with different weapons. He also makes extensive use of Mechandrites, having Eight different ones, Six of them are fitted with Weapons and one is for manipulating and grabbing things, and the final one is a coiled whip for defensive purposes.
+=== Armor and Clothing Description ===
+
+
+=== Personality ===
+
+==History==
+
+
+
+[[Category:New Covenant pages]] <!--Place Content Above This Line-->
+[[Category:New Covenant Characters]] <!--Place Content Above This Line-->

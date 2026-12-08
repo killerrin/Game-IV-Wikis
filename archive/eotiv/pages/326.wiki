@@ -1,0 +1,3 @@
+To add to the category Unani Characters, insert the text: <nowiki>[[Category:Unani Races]] <!--Place Content Above This Line--></nowiki> at the bottom of your page
+
+[[Category:Unani Pages|Races]] <!--Place Content Above This Line-->

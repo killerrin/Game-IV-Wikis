@@ -1,0 +1,27 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Aloveria.jpg|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Allegiance
+|data1        = [[Unani Empire (U.E)]]
+
+|label2       = Planet
+|data2        = [[Tyril]]
+
+|label3       = Population
+|data3        = 1.2 Billion
+
+|label4       = Racial Percentile
+|data4        = 54% [[Human]]<br />46% [[Fe'Juk]]<br />0% [[Ventus]]<br />0% [[Saxcanae]]
+
+}}
+
+Aloveria is the Capital city of [[Tyril]] and home to all branches of the Unanian Government
+
+[[Category:Cities (Unanian)]]

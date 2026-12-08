@@ -1,0 +1,34 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Asha.png|300px]]
+|imagewidth = 300
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Planet Type
+|data1        = Terrestrial
+
+|label2       = Allegiance
+|data2        = {{Empire|U.E}}
+
+|label3       = Founded
+|data3        = 73{{GalacticCalendar}}
+
+|label4       = Population
+|data4        = 2 Billion
+
+|label5       = Racial Percentile
+|data5        = 51% [[Human]]<br />49% [[Fe'Juk]]<br />0% [[Ventus]]<br />0% [[Saxcanae]]
+
+|label6       = Capital City
+|data6        = [[]]
+
+|label7       = Major Cities
+|data7        = [[]]
+}}
+
+[[Category:Celestial Bodies (Unanian)]] <!--Place Content Above This Line-->
+[[Category:Celestial Bodies]] <!--Place Content Above This Line-->

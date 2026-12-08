@@ -1,0 +1,13 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:PlayerCharacters.png|200px]]
+|imagewidth   = 200
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = 
+|data1        = 
+}}

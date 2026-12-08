@@ -1,0 +1,54 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[UEGreatWar.jpg]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Time Period
+|data1        = -252[[G.C]] to -96[[G.C]]
+
+|label2       = Powers
+|data2        = [[Unani Empire (U.E)]]
+
+|label3       = Outcome
+|data3        = Formation of a United Tyrilian Government under Aloveria
+}}
+
+==The Great Human War==
+===Pre-War===
+Pre-Unanian war, the planet of [[Tyril]] was divided into 8 Large countries which spanned their respective continents of [[Aloveria]], [[Kalderon]], [[Kanic]], [[Utias]], [[Fraisia]], [[Lucentya]], [[Hyon]], [[Eurna]] and [[Engea]]. Each country taking the name of their respective continent. Pre-war the Humans were already advanced to the point of having the ability to do economical travel to their planets three atmospheric moons [[Hope(Tyril Moon)|Hope]], [[Lura(Tyril Moon)|Lura]], and [[Yol(Tyril Moon)|Yol]].
+
+In the years before the great war; tensions were high between all of the countries. Reports had been coming in from every country with information about the others creating weapons that would greatly succeed each others capabilities on the battlefield. To add to the stress, a domino effect had been occurring with each country continuing to increase their military strengths as result of the others increases. The tensions continued to raise until the unstable countries of Hyon, Eurna and Engea formed a secret alliance known as the H.E.E and started their declaration of war against the world at large.
+
+===Beginning War===
+The first site of attack was the Aloverian owned moon Hope by the H.E.E Alliance in an event which would cause huge casualties, killing millions of innocent lives, levelling thousands of buildings and damaging the local environment. In the attack, the H.E.E used weaponry disguised as Frasian in a plan to fool the Aloverians into thinking the country of Frasia was the culprit. Within the following hours, an attack was launched upon the Continent of Fraisia which caused them to enter war against the Aloverians.
+
+The H.E.E Continued their stunts until the entire world, every country was at war with each-other. Each one having a war on 7 fronts. The massive battle against each-other happened for 20 years, with the H.E.E getting away with their stunts until one day when the Aloverians discovered what had truly happened. Upon this discovery, they rushed to the other two close countries of Kanic and Kalderon in a meeting which would bring an end to the war between the three countries creating an alliance which would be called the K.A.K. Due to the pressure of the K.A.K, Lucentya, Fraisia, and Utias joined together under the L.F.U banner.
+
+In the creation of the K.A.K, specific roles were given to the three countries with Aloveria being the research epicentre, Kalderon being the military front and Kanic resolving to defence roles. It was at this time Aloveria began development of a Biological based weapon using Human DNA Research which had been conducted before the great war. The best scientists within the three countries had worked closely together with military leaders to modify the weapon as needed for it to work as intended. During this time, the L.F.U and H.E.E had begun working together going against the K.A.K causing increased damage and stress for the countries.
+
+=== The Turning Point ===
+The Major Turning point in the war happened at -184[[Galactic Calendar|G.C]] when the K.A.K Research projects had come to a conclusion, showcasing what they could be capable of when united together instead of seperated by arbitrary lines that divided them. This was when the K.A.K Had developed the Technologies known as the [[Holographic Personal Computer|HPC]], the Sapient [[Artificial Intelligence]] and the [[Unatro Val]]. From the instant they became available, the three militarises augmented their soldiers with the Unatro Val and the Holographic Personal Computer Unit as well as upgraded their vehicles systems with Sapient Artificial Intelligence Units.
+
+It was at this point where the K.A.K went on the offensive, taking down the H.E.E over the next thirty years, spending the next fifty taking down the L.F.U which had been entrenched within many landmasses and islands. When each country fell, the K.A.K offered two options; Takeover with a chance of living, or total destruction through any and all means necessary. Due to this, most countries chose to take the Takeover option, giving the K.A.K complete control of their territories, the assimilated countries split evenly between the K.A.K.
+
+When every country had fallen, The K.A.K had controlled every country and continent on Tyril. Knowing the war was complete, Aloveria, Kalderon and Kanic all willingly merged their assets and named their new planetary government, The Union of Humanity. With the new government, they had chosen the Capital City of Aloveria as the capital due to its massive help and position in The Great War.
+
+===Post-War===
+The Post-Wartime period which began at -97[[Galactic Calendar |C.C]] is known as one of the most influential time period in the History of the Unanian Empire. With the formation of the new Worldwide Government many policies and economic decisions had to be made to ensure the system would not collapse upon itself; as well as to create, protect and preserve Unani Rights. During this time period the new currency known as the [[Unanian Credit|Credit]] entered the mainstream as a Digital Currency which integrated into the [[Holographic Personal Computer|HPC]. Other known traditions and policies that had been created include, but are not limited to the Mandatory [[Holographic Personal Computer|HPC]] Implant, Mandatory [[Unatro Val]] Implant and the [[Artificial Intelligence|Personal A.I]] being given at the the Age of 6
+
+==The Great Fe'Juk War==
+===Pre-War===
+
+===Beginning War===
+
+===Turning Point===
+
+===Post-War===
+
+[[Category:Unanian Empire Conflicts|Great Unanian War]] <!--Place Content Above This Line-->
+[[Category:Military Conflicts]] <!--Place Content Above This Line-->

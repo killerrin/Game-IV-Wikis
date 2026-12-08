@@ -1,0 +1,7 @@
+One of the necessary components of the Phased Disassembler Array, this field is used to sort the constituent atoms of mined physical matter (after said atoms are separated) according to atomic weight. Stored resources are kept in containment cells. Needless to say that, in case of radioactive and/or similarly dangerous materials, the containment cells are appropriately reinforced.
+
+<em>Possible uses:</em>
+[[Phased Disassembler Array]]
+
+
+[[Category:Taurgit Technologies]]

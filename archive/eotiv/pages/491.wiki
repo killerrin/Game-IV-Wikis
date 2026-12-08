@@ -1,0 +1,22 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:KEF-Dagger.jpg|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Design
+|data1        = [[Kaveni Empire (K.E.E) | Kaveni Empire]]
+
+|label3       = Type
+|data3        = [[Fighter]]
+}}
+The KEF-Dagger is a multirole fighter used by the [[Kaveni Empire (K.E.E) | Kaveni Empire]]. The DEF-Dagger is the most advanced and most common fighter in the [[Kaveni Empire Air Force]].
+The fighter is remotely controlled by quantum entanglement communication.
+
+
+
+[[Category:Kaveni Military Pages]]

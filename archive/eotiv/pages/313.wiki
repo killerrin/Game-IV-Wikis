@@ -1,0 +1,33 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Saudia.png|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Planet Type
+|data1        = Terrestrial
+
+|label2       = Allegiance
+|data2        = [[The Kingdom of Edolas (T.K.O.E)]]
+
+|label3       = Population
+|data3        = 1 Billion
+
+|label4       = Racial Percentile
+|data4        = 78% [[Ventus]] <br /> 4% [[Human]]<br /> 5% [[Croiz]] <br /> 3% [[Fe'Juk]] <br /> 5% [[Saxcanae]] <br /> 3% [[Aascanan]] <br /> 2% [[Salchissan]]
+
+|label5       = Capital City
+|data5        = [[New Riyadh]]
+
+|label6       = Major Cities
+|data6        = [[New Dammam]], [[Ta'if]], [[Baha]]
+
+}}
+
+[[Category:Edolas Pages]]  <!--Place Content Above This Line-->
+[[Category:Edolas Celestial Bodies]] <!--Place Content Above This Line-->
+[[Category:Celestial Bodies]] <!--Place Content Above This Line-->

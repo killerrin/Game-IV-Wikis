@@ -1,0 +1,35 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Black Dagger.jpg|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Allegiance
+|data1        = [[The Black Daggers]]
+
+|label3       = Race
+|data3        = [[Salchissan]]
+
+|label4       = Gender
+|data4        = Female
+
+|label5       = Born
+|data5        = 2835[[Galactic Calendar|G.C]] (31)
+
+|label6       = Profession
+|data6        = Assassin (2852-Current)
+}} ''"If I wanted you dead, you would be lying on the floor right now, bleeding out of your mouth. I think people would go mad if they knew how easy it is to kill them with just a finger."'' -Eyram
+
+Eyram was born on [[Salchissa]] in 2835[[Galactic Calendar|G.C]], into the small [[Salchissan]] clan Femanti. At birth, it was noticed Eyram had a very slim and flexible body; she had features perfect for [[The Black Daggers]]. As having a clan member in the Black Daggers is very prestigious, and being part of the Black Daggers was a great honour, the Femanti clan chief soon contacted the order. The Black Daggers sent an agent to the Femanti, who managed to convince the child's parents to reluctantly hand over their daughter to the order, knowing they would never recognize her even if they were to ever see her again. Eyram was taken in by the order, where she was taken care of by the other members as if she was their own. The name Femanti was struck from her identity in all records, and all connections to the outside world were severed.
+
+Eyram had a very happy childhood, considering she was raised by an order of assassins. She was treated well and found many friends among the other children, and she soon came to see everyone in the order as her family. It was also early shown that Eyram was very gifted in the arts of stealth and agility, and was very quick to learn new skills. By the age of 12 she was best in class in swordsmanship, archery, firearms, agility, martial arts and mathematics, and was second in chemistry, with a special skill in making undetectable poisons. Eyram's success was never met with any jealousy from the others in the order, but rather, her family admired her for her skills. 
+
+Normally a member of the order did not get their first contract until after the age of 20 when they had officially taken the rank of assassin, but although Eyram could not yet be given this rank without breaking tradition, given her prodigal status, she was given her first assassination contract at the age of 17. She carried out the contract flawlessly, and was for the following years given more and more contracts, each more risky than the last. She completed almost all of them without flaw - there was only one contract she ever failed, and she corrected that by eliminating her target on a later occasion. By the time she was 20, when the others in her age were just getting sent out on their first contracts, she had a body count of 78. She found a special liking in using her sword to kill her targets, and often took frankly unnecessary risks so she could make the kill with her sword.
+
+Eyram can be described as a polite, professional, but quiet young woman, who only speaks to outsiders when she truly deems it necessary. She is always ready for any kind of attacks, and it is said it takes her between three and four seconds to think of twenty ways to kill anyone she meets. She is widely known as the best of all the Black Daggers, but since all agents of the order carry uniform suits, it is nigh impossible to identify her from any other of "The Big Family".
+
+[[Category:Crescanian Confederacy Characters]] <!--Place Content Above This Line-->

@@ -1,0 +1,27 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Asim.jpg]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Allegiance
+|data1        = [[Kingdom of Nh'Koseni (K.O.N) | Kingdom of Nh'Koseni]]
+
+|label3       = Race
+|data3        = [[Iko]]
+
+|label4       = Gender
+|data4        = Male
+
+|label5       = Born
+|data5        = 2855[[Galactic Calendar|G.C]] (10)
+
+|label6       = Profession
+|data6        = Crown Prince (2855[[Galactic Calendar|G.C]]-Current)
+}}
+
+[[Category:Kingdom of Nh'Koseni Characters]] <!--Place Content Above This Line-->

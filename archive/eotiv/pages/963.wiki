@@ -1,0 +1,38 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:EmilyWaveryn.png|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Allegiance
+|data1        = [[Unanian Empire (U.E)]]
+
+|label3       = Race
+|data3        = [[Human#Unani Humans|Human]]
+
+|label4       = Gender
+|data4        = Female
+
+|label5       = Born
+|data5        = 2847[[Galactic Calendar|G.C]] ({{Age|2847 }})
+
+|label6       = Profession
+|data6        = Student
+                
+}}
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = Family
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = AI
+|data1        = 
+}}
+
+[[Category:Characters (Unanian)]]

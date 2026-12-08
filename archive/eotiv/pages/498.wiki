@@ -1,0 +1,40 @@
+
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Part of
+|data1        = [[Heating wars]]
+
+|label2       = Attacker
+|data2        = [[Hoanian Union]]
+
+|label4       = Defender
+|data4        = [[United Federations of Chitra]]
+
+|label5       = Start date
+|data5        = 2418 [[Galactic Calendar|G.C]]
+
+|label6       = End date
+|data6        = 2504 [[Galactic Calendar|G.C]]
+
+|label7       = Losses
+|data7        = 24.1 Million
+
+|label8       = Result
+|data8        = Total victory of the [[Hoanian Union]]
+
+|label9       = Land gained
+|data9        = All territory on the continent of [[Chitra]]
+}}
+The Chitra unification war was the first major war of the [[Heating wars]], the [[Hoanian Union]] sought to capture the entire continent of [[Chitra]] on the [[Kaveni]] home planet of [[Hoa]].
+The war lasted 78 years, during the whole war the technologically advanced [[Hoanian Union]] had total control of all the airspace and blocked every attempt of the enemy to launch a spacecraft.
+
+After a long and hard guerrilla war the smaller states agreed to be annexed into the empire and their people became equal citizens.
+
+
+[[Category:Kaveni Empire Pages]]
+[[Category:Military Conflicts]] <!--Place Content Above This Line-->

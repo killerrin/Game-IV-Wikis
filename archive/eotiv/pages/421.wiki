@@ -1,0 +1,37 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Alina Watson.png|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Allegiance
+|data1        = [[Unanian Empire (U.E)]]
+
+|label4       = Race
+|data4        = [[Artificial Intelligence#Personal AI's|Artificial Intelligence]]
+
+|label5       = Gender
+|data5        = Female
+
+|label6       = Born
+|data6        = 2834[[Galactic Calendar|G.C]] ({{Age|2834}})
+
+|label7       = Profession
+|data7        = Architect (2858[[Galactic Calendar|G.C]]-Current)
+}}
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = Family
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Biological-Partner
+|data1        = [[Emma Watson]]
+}}
+
+[[Category:Characters (Unanian)]]

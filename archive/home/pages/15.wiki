@@ -1,0 +1,26 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Fotv logo.png|200px]]
+|imagewidth   = 200
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Name
+|data1        = Frontier - The Void
+
+|label2       = Link
+|data2        = [http://fotv.wiki.killerrin.com fotv.wiki.killerrin.com]
+
+|label3       = Founded
+|data3        = July 30, 2014
+
+|label4       = WikiId
+|data4        = fotv
+}}
+
+== Frontier - The Void ==
+[[Category:Wikis]]
+[[Category:Universe Wikis]]

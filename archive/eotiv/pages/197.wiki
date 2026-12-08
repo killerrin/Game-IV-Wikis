@@ -1,0 +1,3 @@
+To add to the category Caelum Characters, insert the text: <nowiki>[[Category:Caelum Characters]] <!--Place Content Above This Line--></nowiki> at the bottom of your page
+
+[[Category:Player Characters]] <!--Place Content Above This Line-->

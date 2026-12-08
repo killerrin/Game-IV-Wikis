@@ -1,0 +1,75 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:DeLilaVert.png|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Allegiance
+|data1        = [[Unanian Empire (U.E)]]
+
+|label3       = Race
+|data3        = [[Fe'Juk]]
+
+|label4       = Gender
+|data4        = Female
+
+|label5       = Born
+|data5        = 2842[[Galactic Calendar|G.C]] ({{Age|2842}})
+
+|label6       = Homeworld
+|data6        = [[Mie]]
+
+|label7       = Profession
+|data7        = [[MIDAF Xulu]] (2866[[Galactic Calendar|G.C]]-Current)
+
+|label8       = Unatro Classification
+|data8        = [[Unatro Common]]
+}}
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = Family
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = AI
+|data1        = [[Nori Vért]]
+}}
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = Stars Without Numbers Rollplay
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Character Sheet
+|data1        = [https://docs.google.com/spreadsheets/d/1OV4-zH6_0mRpSOcSLN_z_ItlTmXzGIj4iIpvgZLoXUU/edit#gid=740442000 Google Docs]
+}}
+
+==Backstory==
+De'Lila grew up on [[Mie]].   For as long as she could remember she was interested in spaceships.   at the age of six De'Lila met [[Nori Vért]] her ai companion who seemed to share her love of ships.   whenever De'Lila was board she would watch the transport ships, coming and going from port, with [[Nori Vért|Nori]].   At the age of 10 De'Lila and [[Nori Vért|Nori]] started researching about spaceships together whenever they had free time, quickly becoming very well versed in many aspects of common ships.   As soon as she became 15, De'Lila immediately went for her spacecraft piloting license and passed with flying colors.
+
+After acquiring her license De'Lila started working as a transport driver for the Shipping company [[Daybreak Corporation]].   In the early months De'Lila flew with [[Ae'Rion Ref]] who taught her the tools of the trade and assisted in teaching [[Nori Vért|Nori]] how to assist with navigation.   Having studied so long De'Lila and Nori quickly picked up on everything and were able to go out on their own runs after a year.   In the years to follow De'Lila often got together with [[Ae'Rion Ref|Ae'Rion]] whenever they were both on planet and shared stories of events that happened on their runs.
+
+When De'Lila was around the age of 19, the rival shipping company [[Frontier Corporation]] started scheming to put [[Daybreak Corporation]] out of business.   [[Frontier Corporation]] hired bandits to intercept [[Daybreak Corporation]] ships and steal their cargo so it would never make it to its destination.   Thanks to her powers of precognition and her piloting skill De'Lila could using avoid trouble with the bandits but many of her co-workers had a lot of problems.   When De'Lila was 20 she recived news that on a run to the planet [[Plade]], [[Ae'Rion Ref|Ae'Rion]] had been attacked by bandits and had not been heard from for days, many assumed the worst but De'Lila knew he was alive somewhere after seeing a vision.   Shortly after [[Daybreak Corporation]] was on its last legs and was bought out by [[Frontier Corporation]], De'Lila left shortly after because she could not stand the thought of working for them after all they had done.   De'Lila joined [[MIDAF]] as a pilot hoping to find lead and allies to help find [[Ae'Rion Ref|Ae'Rion]].
+
+==Appearance==
+green skin
+
+4'11'' tall
+
+Weighs roughly 45Kg.
+
+Medium length Jet black hair in a ponytail if she is driving otherwise it is free flowing, 
+
+hair naturally curls slightly upward near the bottom 
+
+Casual Wear: Black jacket over a light grey T-shirt with black pants
+
+jacket and pants have bright green detailing in several areas
+
+[[Category:Characters (Unanian)]]

@@ -1,0 +1,20 @@
+
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:.jpg]]
+|imagewidth   = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Origins
+|data1        = Ancient Edolas
+
+|label2       = Species
+|data2        = [[Ventus]], [[Croiz]], [[Human]], [[Solarisian]], [[Heartless]], [[Nobodies]].
+
+}}
+
+[[Category:Player Threats]] <!--Place Content Above This Line-->

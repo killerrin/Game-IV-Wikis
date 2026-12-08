@@ -1,0 +1,21 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Saxcanae.jpg]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Classification
+|data1        = Aves
+
+|label2       = Lifespan
+|data2        = 100+ Years
+}}
+
+==Mana Affinity==
+
+[[Category:Species (Unanian)]] 
+[[Category: Species]] <!--Place Content Above This Line-->

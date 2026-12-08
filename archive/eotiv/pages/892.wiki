@@ -1,0 +1,25 @@
+{{#switch: {{{1}}}|
+A.E = [[Arcadonian Empire (A.E)|Arcadonian Empire]]|
+A.U = [[Anarian Union (A.U)|Anarian Union]]|
+B.C = [[Bridgend Commune (B.C)|Bridgend Commune]]|
+C.C = [[Crescanian Confederacy (C.C)|Crescanian Confederacy]]|
+E.O.C = [[Empire of Caelum (E.O.C)|Empire of Caelum]]|
+G.L = [[Grim Legion (G.L)|Grim Legion]]|
+I.O.R = [[Imperium of Romulus(I.O.R)|Imperium of Romulus]]|
+J.R = [[Jinkou Republic (J.R)|Jinkou Republic]]|
+K.E.E = [[Kaveni Empire (K.E.E)|Kaveni Empire]]|
+K.O.N = [[Kingdom of Nh'Koseni (K.O.N)|Kingdom of Nh'Koseni]]|
+K.E = [[Kurgan Empire (K.E)|Kurgan Empire]]|
+N.E = [[Numeryan Encarpment (N.E)|Numeryan Encarpment]]|
+S.E = [[Serkonan Protectorate (S.P)|Serkonan Protectorate]]|
+T.C = [[Taurgit Collective (T.C)|Taurgit Collective]]|
+T.K.O.E = [[The Kingdom of Edolas (T.K.O.E)|The Kingdom of Edolas]]|
+T.N.C = [[The New Covenant (T.N.C)|The New Covenant]]|
+T.O.D = [[The Oraka Dominion (T.O.D)|The Oraka Dominion]]|
+U.E = [[Unanian Empire (U.E)|Unanian Empire]]|
+U.S.C = [[United Systems Commonwealth (U.S.C)|United Systems Commonwealth]]|
+V.H = [[Vindari Hierarchy (V.H)|Vindari Hierarchy]]|
+
+
+To use, simply insert the code <nowiki>{{Empire|EmpireCode}}</nowiki> and you will receive a link directly to your empire page
+Ex: <nowiki>{{Empire|U.E}}</nowiki>}}

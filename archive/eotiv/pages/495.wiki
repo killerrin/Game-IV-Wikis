@@ -1,0 +1,28 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:CUW]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Duration
+|data1        = March 1 2277 - June 3 2399[[Galactic Calendar | G.C]] (122yrs 4m 2d)
+
+|label2       = Participants
+|data2        = [[Crescanian Confederacy (C.C) | Crescanian Confederacy]], Kureshan Empire, Nihirakvian Dominion, Kingdom of Fah, as well as 112 other Cusorean nations
+
+|label3       = Position
+|data3        = [[Cusorea]]
+
+|label4       = Result
+|data4        = Total Crescanian victory, most nations on Cusorea absorbed by Crescanian annexation
+
+|label5       = Casualties
+|data5        = 150-180 million
+
+}}
+[[Category:Military Conflicts]] <!--Place Content Above This Line-->
+[[Category:Crescanian Confederacy Conflicts]] <!--Place Content Above This Line-->

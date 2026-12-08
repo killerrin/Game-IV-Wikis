@@ -1,0 +1,33 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Jin.jpg]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Allegiance
+|data1        = [[Requiem]]
+
+|label2       = Race
+|data2        = [[Angels|Fallen Angel]]
+
+|label4       = Gender
+|data4        = Male
+
+|label5       = Born
+|data5        = ~3000[[BDW/ADW|BDW]] (~5000)
+
+|label6       = Profession
+|data6        = The General (1[[ADW/BDW|ADW]]-Current)
+}}
+
+Jin, formerly Antares, was originally the silver-winged servant of [[Isira]]; the Deity of the [[Ventus]] [[Domain]]. He was born into existence five thousand years ago, as Isira's Angel of Destruction, and performed his tasks flawlessly and without question. Any who opposed Isira's judgement were dealt with by him, anything that threatened the fledging Ventus race was destroyed by him, and any [[Demons]] that attempted to breach the boundaries of the Realm of Light were subsequently annihilated by him. His power was without equal among Isira's servants, an Angel without peer; but one who stood alone and isolated from all others due to the violent nature of his tasks. This, along with Isira's constant impersonal and equal treatment of her Angels, gave him a cold heart; a soul without mercy who knew no emotions whatsoever.
+
+Eventually, once the Ventus started rising up and creating kingdoms, they began engaging in wars just as all other races did. Isira, in her impartial attempt to resolve these wars, ordered Antares to annihilate both armies of any conflict that grew too large and deadly. This was when Antares began relishing the finer details of combat, when he finally began gaining emotions of anger, pleasure, and sheer bloodlust as he slayed thousands and destroyed entire kingdoms; often commanding armies of mortal men into battle without Isira's permission to accomplish his tasks of ending wars alongside ripping into armies with his bare fists. He was soon known by many names to the Ventus people, who feared him and gave him titles such as the Slayer of Armies, the War Ender, and the Weapon of Mass Annihilation.
+
+Eventually, the wars died down due to Antares' efforts, and he was re-assigned to his task of destroying meteors and killing demons.
+
+'''In the process of being completed.'''

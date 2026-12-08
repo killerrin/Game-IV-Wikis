@@ -1,0 +1,25 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Satanail.jpg|400x176px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Origins
+|data1        = Extra-dimensional
+
+|label2       = Leader
+|data2        = Satanail
+
+|label3       = Population
+|data3        = Unknown
+}}
+
+"We are the darkness of your heart. You have given birth to us, and we shall be your end. You are nothing without us, but we are whole without you. Our darkness will spread across all universes, smothering out all flames of hope you have. We shall create a new world where all is one, and one is all. Everything shall be reset to zero as our crusade terrorizes your soldiers. No amount of weaponry can stop us. You will fight, you will struggle, you will wish, you will hope, but you shall fall. Now come, the ones who the Angels believe in, come fight! Come show us your resolve! Show us why we shouldn't reset the world back to zero!"
+
+-Satanail
+
+[[Category:Player Threats|Dark Serpents (T.D.S)]] <!--Place Content Above This Line-->

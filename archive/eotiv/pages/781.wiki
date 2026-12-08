@@ -1,0 +1,27 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:UnanianTravelGuide.jpg|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Current Travel Device
+|data1        = Unanian Visitors Pass
+
+}}
+
+==Travel Devices==
+===Unanian Travel Tablet===
+
+===Unanian Visitors Pass===
+Developed in 2865[[G.C]], the Unanian Visitors Pass was designed as the second edition of the Unanian Travel Guide. The Unani, seeing a need to both make the guides more portable, cheaper to manufacture and of a more durable quality, the Unanian Government contracted the job out to a small, relatively new tech firm, Ularian Tech, which resides within the [[Academian Islands]]. Designed with portability in mind, the Unanian Visitors Pass is the size of a small card and extremely light. 
+
+Built into the visitors pass includes all the features of the previous Unanian travel Tablet, on top of new features such as a Front Facing Camera, and access to a Visitors AI which is located on the Unanian Galactic Network. In addition to the above, the Holographic Projector has been upgraded to support basic Hardlight projection.
+
+The Unanian Visitors Pass entered a test trial exclusively under the Academian Islands during 2866[[G.C]] and was later implemented empire wide during 2868[[G.C]]
+
+====Design====
+The Unanian Visitors Pass is 70.8mm x 130.3mm x 2.2mm and weighs about 27.3g. The device is made out of a Proprietary Unanian Metallic Alloy which allows the device to bend in twist in all directions without fear of breaking or losing its natural curvature or shape. On the back of each device has both the Unanian Flag in addition to the crest of the place the person is visiting laser etched into the metal. In addition, the very top of the device is designed to allow one to loop in a rope to allow them to wear the device as a necklace of sorts. The device comes in two standard colors, Unanian Green and Carbon Black, although other colours can be requested given enough advanced notice.

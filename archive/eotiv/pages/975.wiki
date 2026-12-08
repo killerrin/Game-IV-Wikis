@@ -1,0 +1,4 @@
+To add to the category Independent Systems Characters, insert the text: <nowiki>[[Category:Characters (Independent Systems)]]</nowiki> <!--Place Content Above This Line--> at the bottom of your page
+
+[[Category:Player Characters|Independent Systems Characters]]
+[[Category:Independent Systems Pages]]

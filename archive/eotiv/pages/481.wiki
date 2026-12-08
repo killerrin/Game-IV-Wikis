@@ -1,0 +1,27 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Wea Toa.jpg]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Allegiance
+|data1        = [[Kaveni Empire (K.E.E) | Kaveni Empire]]
+
+|label3       = Race
+|data3        = [[Kaveni]]
+
+|label4       = Gender
+|data4        = Female
+
+|label5       = Born
+|data5        = 2745 [[Galactic Calendar|G.C]] (117)
+
+|label6       = Profession
+|data6        = Captain
+}}
+
+[[Category:Kaveni Empire Characters]]

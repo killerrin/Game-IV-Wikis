@@ -1,0 +1,27 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:1000px-MORGAN_Scan.jpg|200px]]
+
+|label1 = Vehicle Type
+|data1 = Aircraft
+
+|label2 = Empire
+|data2 = Caelum
+
+|label3 = Pilot
+|data3 = Isiah Luminae
+
+
+}}
+
+== The ADFX-02 MORGAN ==
+
+State-of-the-art fighter craft modified by Solarisians, this plane is both deadly in the air, space, and ground. The g-force the plane can withstand is second-to-none, and advanced maneuvers require someone who can handle the extreme g-force generated. Armed with a rotary cannon, standard missiles, and 3-sub weapons,  this beast is dangerous.
+
+== Armament ==
+
+The ADFX's standard armament consists of a twin rotary cannon system and radar guided missiles. However, the danger does not only lie in the conventional weapon system. There are three sub-systems aboard the craft: The TLS, Ballistic Burst Missiles, and a shielded ECMP unit. The TLS(Tactical Laser System) is a laser-pod mounted on top of the craft capable of shooting a high-powered direct energy stream in any area except below the plane. It is able to be moved by hydraulics. The beam is strong enough to cut through fighters and all but the heaviest armored groud vehicles. The Ballistic Burst Missile is capable of clearing a clump of enemies in one shot, be it air or ground. The missile homes in on a single target and when it explodes, it generates a shock-wave and explosion, encircling the area. Finally, the ECMP shields the plane. All but the strongest AA weaponry will bounce off, unless the plane is hit in the front engine intake.

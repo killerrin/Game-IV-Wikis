@@ -1,0 +1,63 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|image        = [[File:ArcadionianFlag.jpg|300px]]
+|imagewidth = 100
+
+|label1       = Player
+|data1        = Fruroar, Killer Rin
+
+|label2       = Leaders
+|data2        = [[Arcio Macello]]
+
+|label3       = Species
+|data3        = [[Ki'Jan]]
+
+|label4       = Inclination
+|data4        = Light
+
+|label5       = Population
+|data5        = 20 Billion
+
+|label6       = Government
+|data6        = Socialistic Democratic Republic
+
+|label7       = Religion
+|data7        = Various
+
+|label8       = Currency
+|data8        = [[Arcadonian Credit]]
+
+|label9       = Primary Languages
+|data9        = [[]]
+
+|label10       = Home World
+|data10        = [[Hydros]]
+
+|label11       = Core Planets
+|data11        = [[Hydros]], [[Vargas]], [[Macus]]
+
+|label12       = Organizational Alliance
+|data12        = *To Be Determined*
+
+|label13       = Trade Agreements
+|data13        = *To Be Determined*
+
+|label14       = Non-Aggression pacts
+|data14        = *To Be Determined*
+}}
+
+--introductory paragraph(s) here--
+
+==History==
+==Government==
+==Territory==
+==Society==
+
+
+[[Category:Empires]] <!--Place Content Above This Line-->
+[[Category:Arcadonian Empire Pages]]

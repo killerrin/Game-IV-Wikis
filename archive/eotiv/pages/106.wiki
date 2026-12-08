@@ -1,0 +1,27 @@
+The Holographic Personal Computer, or HPC is a technology of the {{Empire|U.E}} and is an implant which is given at birth. It allows to bridge the gap between Unanian citizens and computers.
+The HPC is made up of 5 different parts, the Brain Implant, the Hand Implants, and the Arm Implants. Each implant communicates with each other, but in the end they all communicate back to the Brain chip which controls the majority of the tasks. The Arms are mainly used for Inputs and display, while the hands are for mainly for interactivity.
+
+
+
+
+==Different Impanted Parts==
+===Brain===
+Connects into the brain and acts as a transmitter, and main chip for all the other chips. The brain chip reads brainwaves of the user as well as connects into the users senses, and memories. The brain chip stores the information from the users HPC in the users brain to recall later, in a similar fashion to how memories are stored. There is a wireless transmitter located on the chip which is used to connect into the [[Galactic Network]]. The Brain Chip hosts a Dreamlike State of mind, where it can do in mind calculations by simply having the user direct the HPC to do it. It allows them to manipulate DATA within the mind, and interact with any of the objects much like a full virtual reality
+
+===Arms===
+Both of the Arm Chips are comprised of a Holographic Display that activates when the user thinks a certain keyword. When the Holographic Display comes up the user controls it using their other available hand. The Holographic Display features a Holographic Keyboard right under it to allow for the user to type in things.
+
+===Hands===
+Both of the hand chips allow for manipulation of the HD, and HK (Holographic Display, and Holographic Keyboard) The chips can only access that Users displays unless another User gives them permission to manipulate their screen. Once the user is out of range, the connection breaks in further permission is needed. Whenever something needs to be typed, the person can turn on the Holographic Keypad which displays anywhere from a few centimeters, to an inch away from the palm. The Keypad is split up so that you have half of a normal keyboard on one hand and half on the other. The keys are arranged in a circular pattern which allows for speed, with ease of use, and less errors.
+
+==AI Systems==
+<small>''Main article: [[Artificial Intelligence]]''</small>
+
+-184[[Galactic Calendar|G.C]], a scientist by the name of [[Don Marian]] created the first ever AI system. The AI's can Interact with the body, controlling functions of the body, and helping to cure diseases, and improve the body's ability to function. AI's can also allow the user to think more clearly by accessing the memories of the user and bringing the required information to the front. Unanian Personal AI's are made specifically for the individual user, and can be stored in a variety of systems ranging from the H.P.C, a Standard Data Crystal or the [[Galactic Network]]. In addition to this, due to the process used to make Unanian AI's, they can also be stored directly inside of brain of the user it was directly made for.
+
+==Visibility==
+AIs are always seen inside of the persons head when they have their eyes closed. The HPC Brain Chip can create a Basic Dreamlike state inside of the brain that allows the User to try out ideas in real time, or play with the AI. The chip can be set how often they enter that state while asleep. Within a typical dream, Unani can mess with their Personal AIs or if they please, create their own fantasy world to dream in while their bodies are resting.
+
+If an AI wishes to be seen, or wants to say something to the room; Unani AIs can chose to access the Arm, or the Hand Holographic pads allowing them to show up as their avatar in the real world. This is mainly used when the AI wants to input something to the Conversation because their avatar has to be shown on the Holopad for them to speak to the room.
+
+[[Category:Technology (Unanian)]]

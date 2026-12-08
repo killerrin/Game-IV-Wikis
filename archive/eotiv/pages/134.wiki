@@ -1,0 +1,13 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Damnation Mobile Mortar.jpg|200x250px]]
+
+
+}}
+This Mortar is mounted on a Chimera APC Chassis, like many other vehicles. This easily produced vehicle and weapon make for powerful troop support, as the mortars can be used to hit enemies behind cover or out in the open, creating an effective no man's land when used in large numbers.
+
+The Mortar can use different shells for different situations.

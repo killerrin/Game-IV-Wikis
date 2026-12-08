@@ -1,0 +1,25 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Wiki Hub logo.png|135px]]
+|imagewidth   = 135
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Name
+|data1        = Wiki Hub
+
+|label2       = Link
+|data2        = [http://wiki.killerrin.com wiki.killerrin.com]
+
+|label3       = Founded
+|data3        = November 16, 2019
+
+|label4       = WikiId
+|data4        = home
+}}
+
+== Wiki Hub ==
+[[Category:Wikis]]

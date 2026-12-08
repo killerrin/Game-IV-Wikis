@@ -1,0 +1,15 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:God Hammer Bombard Cannon.jpg|200x250px]]
+
+
+}}
+As it is named, this Cannon is powerful for a weapon of its size. It is essentially a massive Mortar Cannon. Its rounds are so powerful that the shock waves from the explosions can sunder flesh and disintegrate bones, and the explosion is quite like a massive hammer smack.
+
+It uses a Tiber Tank Chassis that has been modified and reversed to give a more effective base for the weapon. It is usually accompanied by another armored vehicle carrying its ammo. It is an effective defense weapon, and inspires fear in those who know what it is capable of, and typically they become a priority target to the well informed. The not so lucky may write off as an over sized cannon until it hits, usually killing off and entire company of troops that are unfortunate enough to be close together when the mortar strikes.
+
+It is also an effective siege weapon, but requires a setup and loading a different round into the cannon.

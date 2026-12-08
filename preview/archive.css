@@ -1,0 +1,27 @@
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.archive-centered {
+  text-align: center;
+}
+
+.archive-infobox {
+  width: auto;
+  max-width: 100%;
+}
+
+.archive-infobox th,
+.archive-infobox td {
+  padding: 0.45rem 0.65rem;
+}
+
+.archive-infobox th[colspan] {
+  background: #e8edf3;
+}
+
+.archive-unavailable {
+  color: #665a50;
+  font-size: 0.85em;
+}

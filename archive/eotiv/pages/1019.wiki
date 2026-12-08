@@ -1,0 +1,22 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Xulu.png|300px]]
+|imagewidth   = 300
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Base of Operations
+|data1        = [[]]
+
+|label2       = Total Members
+|data2        = 3
+
+|label3       = Core Members
+|data3        = [[De'Lila Vért]], [[Bryce Cozach]], [[Kevin Ross]]
+}}
+
+
+[[Category:MIDAF Squads|Xulu]] <!--Place Content Above This Line-->

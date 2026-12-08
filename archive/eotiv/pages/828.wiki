@@ -1,0 +1,54 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[image:Charon Uzziel.jpg|thumb]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Race
+|data1        = Super Human (Crusader)
+
+|label2       = Age
+|data2        = 240
+
+|label3       = Gender
+|data3        = Male
+
+|label4       = Profession
+|data4        = Crusader Annihilator
+
+|label5       =Chapter
+|data5        = Dark Blades
+
+|label6       = Class
+|data6        = Ordained Psyker Beta Class
+}}
+Charon is a potent Psyker, Or Psion in the olde tongue, of Beta Class which is incredibly powerful and rare even among Crusaders. He is in line to become the Head Keeper Of Knowledge, the Head Psyker of a Chapter, in the Dark Blades. However his power and skill granted him notice by the [[Dread Wing]], and so now her serves with the Dread Wing squad until his time of service is over and he can return to his Chapter.
+
+==Description==
+Charon has Steel Grey Hair buzzed down to the scalp and Silver Eyes,, that frequently glow when exerting his power. He stands at 7'1" without his armor, and his head has many implants like many psykers do in order to keep their power and check and stimulate and focus their powers.
+
+===Armor Description===
+His armor is heavily modified and a dark green of his chapter, but he has Liber Canticum on his Pauldrons with his Chapter symbol beneath. He wears a tabard on top of his armor, which is common in his chapter and part of their subculture. His power pack, has two Eternal Torches attached as well, fueled by his psker power. His Dread Wing armor varies only in the fact that the power armor beneath has changed while everything that adorns it is the same.
+
+
+====Equipment====
+
+*Twin Force Maces - Customized Force Maces in the Shape of Spiked Skulls
+*Force Crucifix - A Psyker Artifact that enhances the users Focus to help reduce the chance of power backlash
+*Psychic Hood - To defend against enemy Psykers and mental assault
+*Incense Burner - The Incense Burner helps to bless the ground the Psyker Walks upon, Undoes Warp Corruption
+*Skull of the Punished - Sight of the Skull weakens the resolve of Heretics and unbelievers, Makes Mental Attacks easier.
+* Fury Pistol - His side arm of choice, which is used in combat sometimes.
+
+===Personality===
+He is wise and kind, and terrible sight to behold in battle. He developed a strong relationship with his squad, and his guidance has helped the squad multiple times, nearly as much as his own powers have. He especially befriended the mute Jerrod, who he can communicate with telepathically.
+
+==History==
+ In Progress
+
+[[Category:New Covenant pages]] <!--Place Content Above This Line-->
+[[Category:New Covenant Characters]] <!--Place Content Above This Line-->

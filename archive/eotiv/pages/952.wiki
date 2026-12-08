@@ -1,0 +1,44 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:KaidenYounge.png|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Allegiance
+|data1        = [[Unanian Empire (U.E)]]
+
+|label3       = Race
+|data3        = [[Human#Unani Humans|Human]]
+
+|label4       = Gender
+|data4        = Male
+
+|label5       = Born
+|data5        = 2840[[Galactic Calendar|G.C]] - 2852{{GalacticCalendar}} (12)
+
+|label6       = Profession
+|data6        = Student
+                
+}}
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = Family
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = AI
+|data1        = [[Art Younge]]
+
+|label2       = Father
+|data2        = [[Kaiden Younge]]
+
+|label3       = Son
+|data3        = [[Sophia Younge]]
+}}
+
+[[Category:Characters (Unanian)]]

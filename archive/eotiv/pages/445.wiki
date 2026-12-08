@@ -1,0 +1,71 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:MIDAFAlliance.jpg|300px]]
+|imagewidth   = 300
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Alliance Coordinator
+|data1        = [[Tory Houl]]
+
+|label2       = ---
+|data2        = ---
+
+|label3       = Top Rankings
+|data3        = ---
+
+|label4       = Rank One
+|data4        = [[MIDAF Delta|Delta]]
+
+|label5       = Rank Two
+|data5        = Alpha
+
+|label6       = Rank Three
+|data6        = Centauri
+
+|label7       = Rank Four
+|data7        = Oloni
+
+|label8       = Rank Five
+|data8        = Ruby
+
+|label9       = Rank Six
+|data9        = Main
+
+|label10       = Rank Seven
+|data10        = Sapphire
+
+|label11       = Rank Eight
+|data11        = Sierra
+
+|label12       = Rank Nine
+|data12        = Dake
+
+|label13       = Rank Ten
+|data13        = Maylu
+
+|label14       = 
+|data14        = 
+}}
+The MIDAF Alliance is the official governing board for the [[MIDAF|Unanian MIDAF]] separate of the main military chain of command. While in most circumstances the Alliance has no direct control over the various squads it governs, within cases of extreme importance they are able to take control of any and all MIDAF Squads. When not in times of importance, the Alliance handles administrative control over the MIDAF Store, Missions Database and Squad Score System.
+
+==Main Governing Roles==
+===MIDAF Store===
+The MIDAF Store is the place where MIDAF Squads may spend squad funds earned though missions. The store encompass everything from Weapons and equipment to star-ships and star-ship upgrades, although due to the high price of star ships, it ensures only squads which can handle a star ship are given one. Until then, squads must rely on MIDAF provided transportation to take them to their missions.
+
+Because of the MIDAF Nature, they always have access to the best of the best equipment including experimental weaponry should they chose to use it.
+
+===Missions Database===
+The Missions Database is a separate top secret hub of the [[Galactic Network#Military Galactic Network|Military Galactic Network]] only accessible to MIDAF Squads. The Database, which gets filled by the Standard Unanian Military, The Alliance and MIDAF Squads is run through the Alliance AI Network which scans the database and assigns each listing a value and skill point amount. As missions are completed by squads, the Mission will get checked off and the rewards (along with any bonus' for special objectives) are rewarded to the squad for usage within the store and ranking system.
+====Public Database====
+The Public Database is the same as the Private Missions Database, though operates on the public [[Galactic Network]] instead of the Military Galactic Network. The Public Database is used by citizens of the {{Empire|U.E}}, [[The Entente]] or their allies. It is used to allow Citizens or Corporations the ability to request escort, special protections or legal missions through payment. Missions on the Public Database are highly monitored by the MIDAF Alliance and while are eligible for input into the store and ranking systems, rewards are scaled down.
+
+===Squad Score System===
+The Squad Score System is used as a metric to assign squads based on value to the MIDAF and Squad Skill. The more missions that a squad successfully completes, the higher their rank. The higher the Rank, the more funds a squad is given to spend within the store. If a squad performs poorly, they drop in rank which causes the opposite to happen.
+
+The score is used to show which missions to display to squads. Low ranking squads are only able to accept low ranking missions while higher ranking squads are given more complex missions.
+
+[[Category:Military (Unanian)]] <!--Place Content Above This Line-->

@@ -1,0 +1,21 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Planet Type
+|data1        = Terrestrial
+
+|label2       = Allegiance
+|data2        = [[Kaveni Empire (K.E.E) | Kaveni Empire]]
+}}
+
+Hoa is the home planet of the [[Kaveni]] and the [[Kaveni Empire (K.E.E) | Kaveni Empire]], the planet is located in the [[Tawe system]]
+
+All liquid water has been vaporized but there are still 3 recognizable continents and a archipelago on the planet.
+The continents are: [[Chitra]]; [[Heani]]; and [[Tranea]], the archipelago is named [[Jutea]]
+
+[[Category:Kaveni Empire Locations]]
+[[Category:Celestial Bodies]]

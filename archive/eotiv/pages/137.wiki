@@ -1,0 +1,13 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Judgement Artillery.jpg |200x250px]]
+
+
+}}
+This Artillery piece named the "Judgement", is mounted on a chimera chassis, making it mobile, allowing ease of positioning. This artillery can be used for long range fire support, and can rain down fire on enemy positions at range. The Artillery is very powerful and can fire multiple round types besides a standard shell. It can also fire a Judge Heavy explosive shell that is quite effective in dealing heavy damage in an area of effect, and killing those outside the explosion by sheer force, which can include standard rounds as well, but the effect is larger with this powerful cannon shell.
+
+This is a common site in the back lines of the military where the artillery can be behind ground forces, and provide long range support across the battle field.

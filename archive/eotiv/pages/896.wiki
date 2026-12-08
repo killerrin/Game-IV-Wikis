@@ -1,0 +1,5 @@
+{{#switch: {{{1}}}|
+Game Start = 2862[[G.C]]|
+Current = {{CurrentYear}}[[G.C]]|
+[[G.C]]
+}}

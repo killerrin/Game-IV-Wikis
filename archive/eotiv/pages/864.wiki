@@ -1,0 +1,37 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Tharliah.jpg]]
+|imagewidth = 10
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Name
+|data1        = Tharliah
+
+|label2       = Race
+|data2        = Angelic
+
+|label3       = Age
+|data3        = ~24,000 years
+
+|label4       = Gender
+|data4        = Female
+
+|label5       = Inclination
+|data5        = Light
+
+|label6       = Personality
+|data6        = Fierce and fearless but merciful in battle; very kind, polite, playful and energetic outside of it.
+
+|label7       = Title
+|data7        = Hand of Mercy
+
+|label8       = Main Weapon
+|data8        = Bow of light
+
+|label9       = Secondary Weapon
+|data9        = Light Chakrams
+}}

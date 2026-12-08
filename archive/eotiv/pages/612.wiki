@@ -1,0 +1,34 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Augus.jpg]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Allegiance
+|data1        = [[The Kingdom of Edolas (T.K.O.E)]]
+
+|label2       = Race
+|data2        = [[Ventus]]
+
+|label4       = Gender
+|data4        = Male
+
+|label5       = Born
+|data5        = 1934[[BDW/ADW|ADW]] (66)
+
+|label6       = Profession
+|data6        = Former [[Brain Chargers|Brain Charger]], WIA. Currently serving as Edolas Ambassador to [[Crescanian Confederacy (C.C)|Crescania]]
+
+|label7       = Title
+|data7        = Greed Incarnate
+
+|label8       = Team
+|data8        = None
+
+}}
+
+[[Category:Edolas Characters]] [[Category:Edolas Pages]]

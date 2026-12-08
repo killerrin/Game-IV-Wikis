@@ -1,0 +1,49 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:NoriVért.png|300px]]
+|imagewidth   = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Allegiance
+|data1        = [[Unanian Empire (U.E)]]
+
+|label2       = Race
+|data2        = [[Artificial Intelligence#Personal AI's|Artificial Intelligence]]
+
+|label3       = Gender
+|data3        = Female
+
+|label4       = Born
+|data4        = 2842[[Galactic Calendar|G.C]] ({{Age|2842}})
+
+|label5       = Profession
+|data5        = 
+}}
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = Family
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Biological-Partner
+|data1        = [[De'Lila Vért]]
+}}
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = Stars Without Numbers Rollplay
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Character Sheet
+|data1        = [https://docs.google.com/spreadsheets/d/1OV4-zH6_0mRpSOcSLN_z_ItlTmXzGIj4iIpvgZLoXUU/edit#gid=610290377 Google Docs]
+}}
+
+==Backstory==
+Nori Vért is the ai companion of [[De'Lila Vért]].   the two share a love of spaceships and space travel.   Nori acts as a Navigator for [[De'Lila Vért|De'Lila]] while they travel the galaxy.   when [[De'Lila Vért|De'Lila]] was 18 the company gave Nori a Hover disk robot with arms as thanks for all the hard work the two of them had been doing for the company.
+[[Category:Characters (Unanian)]] <!--Place Content Above This Line-->

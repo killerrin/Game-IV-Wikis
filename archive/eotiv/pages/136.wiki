@@ -1,0 +1,13 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Wall Cracker Artillery.jpg |200x250px]]
+
+
+}}
+An older siege weapon that is easily produced, and is a good armor cracking weapon. It is usually used in destroying fortifications, such as blowing a hole in a bunker, making a breach in a wall or other building, giving access to the military.
+
+These can be loaded with other rounds, but are not as good on the battlefield mainly because of the light armored chassis compared to other siege weapons such as modified Tiber Tanks. However its numbers make it an effective defensive weapon by adding some short range artillery fire, and if a path is made it can be used in breaching a fortification. As a defensive weapon it is good at bogging down infantry forcing them into cover or hiding from heavy ordinance.

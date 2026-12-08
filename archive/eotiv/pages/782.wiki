@@ -1,0 +1,36 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:PieroLemary.png|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Allegiance
+|data1        = {{Empire|N.E}}
+[[Piero Insurrection]]
+
+|label2       = A.I
+|data2        = [[Vox]]
+
+|label3       = Race
+|data3        = [[Human#Unani Humans|Human]]
+
+|label4       = Gender
+|data4        = Male
+
+|label5       = Born
+|data5        = 2821[[Galactic Calendar|G.C]] (45)
+
+|label6       = Profession
+|data6        = [[Piero Insurrection|Head of Piero Insurrection]]
+[[Lietro Shipping Corporation]]
+}}
+
+==History==
+In 2852, Piero Lemary was behind the bombing of Unanian [[Elevator 15]] on the [[Academian Islands]]
+
+[[Category:Characters (Independent Systems)]] <!--Place Content Above This Line-->
+[[Category:Characters (Numeryan Encarpment)]]

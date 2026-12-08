@@ -1,0 +1,18 @@
+The English language was long thought to have been created by the British Empire. It is based off of the [[Latin]] language, both of which were thought of to be created by [[Human|Humans]] on the planet of [[Earth]]. As time progressed and the empires began to meet each other, they quickly learned that this was not the case due to the amounts of other species and factions which also speak the language.
+
+It is theorized that [[The Ancients]] are the ones responsible for both English and its base Latin
+
+== Unanian English ==
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = Unanian English
+
+|image        = [[File:UnaniEnglishScript.png|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+}}
+In the [[Unani Empire (U.E)|Unani]], the populace utilizes a modified version of the English script which was modified for both appearance and cultural reasons after the change to the digital lifestyle. Pictured above is the appearance of the script as seen on a [[Holographic Personal Computer#Hands|Unanian Holographic Keyboard]]
+
+[[Category:Languages (Unanian)]] <!--Place Content Above This Line-->

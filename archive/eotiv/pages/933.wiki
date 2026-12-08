@@ -1,0 +1,53 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:NumeryanFlag.png|300px]]
+|imagewidth   = 300
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Player
+|data1        = Killer Rin
+
+|label2       = Head of Government
+|data2        = [[Lynx Garim]], [[Za'keem Garim]]
+
+|label3       = Species
+|data3        = [[Human#Unanian Human|Human]], [[Fe'Juk]]
+
+|label4       = Inclination
+|data4        = Light
+
+|label5       = Population
+|data5        = 12.2 Billion [[Human#Unanian Humans|Humans]]<nowiki></nowiki><br />
+14.5 Billion [[Fe'Juk]]
+
+|label6       = Government
+|data6        = Dictatorship
+
+|label7       = Religion
+|data7        = [[Feron]], [[Atheism]]
+
+|label8       = Currency
+|data8        = [[Numeryan Credit]]
+
+|label9       = Primary Languages
+|data9        = [[English]], [[Frakion]]
+
+|label10       = Home World
+|data10        = 
+
+|label11       = Core Planets
+|data11        = 
+
+|label12       = Organizational Alliance
+|data12        = 
+
+|label13       = Trade Agreements
+|data13        = 
+
+}}
+
+[[Category:Empires]]

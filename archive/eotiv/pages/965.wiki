@@ -1,0 +1,28 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|Galaxy Map}}}
+
+|image        = [[File:CivilizationMap.png|400px]]
+|imagewidth   = 300
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = 
+|data1        = 
+}}
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|Galactic Threats}}}
+
+|image        = [[File:ThreatMap.png|400px]]
+|imagewidth   = 300
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = 
+|data1        = 
+}}
+
+==Legend==

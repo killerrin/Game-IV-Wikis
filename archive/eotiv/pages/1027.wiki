@@ -1,0 +1,38 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:PlanetVesna.jpg|300px]]
+|imagewidth = 300
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Planet Type
+|data1        = Desert World
+
+|label2       = Allegiance
+|data2        = [[Unanian Empire (U.E)]]
+
+|label3       = Founded
+|data3        = 2855[[Galactic Calendar|G.C]]
+
+|label4       = Population
+|data4        = 50 Million
+
+|label5       = Racial Percentile
+|data5        = 70% [[Human]]<br />30% [[Fe'Juk]]<br />0% [[Ventus]]<br />0% [[Saxcanae]]
+
+|label6       = Capital City
+|data6        = [[]]
+
+|label7       = Major Cities
+|data7        = [[]]
+}}
+
+==Known Events==
+* Anarian Ruins found on Planet on 2886{{GalacticCalendar}}
+
+
+[[Category:Celestial Bodies (Unanian)]] <!--Place Content Above This Line-->
+[[Category:Celestial Bodies]] <!--Place Content Above This Line-->

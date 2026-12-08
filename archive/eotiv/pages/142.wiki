@@ -1,0 +1,30 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Greatsword.jpg|200x250px]]
+
+
+}}
+The Pinnacle of Tanks among the New Covenant Armies, these tanks come from an old well tested model that has served well for the Milena that it has been in use. These tanks have been known to win entire battles on their, destroying weaker opposition with its multiple weapon systems and advanced targeting and other advanced features. It however is a slow vehicle, and should only be used in engagements where the enemy greatly outnumbers, or has a defense line that needs to be pushed through, as the Greatsword can take extreme amounts of damage before going down, anything short of an orbital weapon will not destroy it in one shot. It is segmented on the inside and its highly effect armor allows for superb damage control so nothing short of a Orbital weapon can guarantee instant destruction.
+== Weapons ==
+*Super Battle Cannon
+* Auto Cannon
+* Two Laser Cannon turrets
+* Three Twin-Linked Heavy Lances Turrets
+* Demolisher Cannon
+== Variants ==
+Several variants exist for a variety of roles, mostly for mounting huge weapons for destroying tough targets, with a single blow. Usually after shields of said target are down, if no shields are present it makes for an easy target.
+*Volcano Cannon Variant (Greatlance)
+*Plasma Blast Cannon Variant (Greataxe)
+*God Fist Artillery variant (Greathammer)
+<gallery caption="Variants" widths="100px" heights="100px" perrow="6">
+File:Greatlance.jpg ‎
+File:Greataxe.jpg
+File:God Fist Greatsword Variant.png
+</gallery>
+
+
+Other Variants exist for other rolls such as target suppression (Aerial), infantry destruction, and Urban Warfare. The possibilities are endless with this superb tank Chassis.

@@ -1,0 +1,48 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:ShadowCozach.png|300px]]
+|imagewidth   = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Allegiance
+|data1        = [[Unanian Empire (U.E)]]
+
+|label2       = Race
+|data2        = [[Artificial Intelligence#Personal AI's|Artificial Intelligence]]
+
+|label3       = Gender
+|data3        = Male
+
+|label4       = Born
+|data4        = 2845[[Galactic Calendar|G.C]] ({{Age|2845}})
+
+|label5       = Profession
+|data5        = 
+}}
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = Family
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Biological-Partner
+|data1        = [[Bryce Cozach]] 2849{{GalacticCalendar}}-2863{{GalacticCalendar}}
+
+|label2       = Current Partner
+|data2        = 
+}}
+
+==Backstory==
+Assigned to [[Bryce Cozach]] at the age of 6, Shadow quickly became one of his only friends with the two of them growing up on the desolate backwater of [[Unanian Empire (U.E)|Unanian Civilization]], on the planet of [[Plade]]. While growing up, Shadow worked to help keep Bryce alive and be a much needed member of his family.
+
+During Auroras teen years, Shadow worked to hack into insurrection builds to allow Bryce and [[Aurora Browne]], Bryces only other friend to sneak into insurrection complexes during the middle of the night, or when the opportunity was best, so they could gather intel, rescue victims whenever possible and steal supplies such as food, water and weapons so they could distribute them throughout the colony.
+
+==Seperation from Bryce==
+In 2863{{GalacticCalendar}}, Shadow was seperated from Bryce after Bryce and Aurora had fell into a trap set by the Insurrection. As part of this trap, Shadow was captured along with [[Aurora Browne]]
+
+[[Category:Characters (Unanian)]] <!--Place Content Above This Line-->

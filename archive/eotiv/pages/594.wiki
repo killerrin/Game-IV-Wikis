@@ -1,0 +1,28 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Nan_Taijan.png|300px]]
+|imagewidth = 10
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Name
+|data1        = Nan Taijan
+
+|label2       = Race
+|data2        = [[Demons|Demon]]
+
+|label3       = Age
+|data3        = Unknown
+
+|label4       = Inclination
+|data4        = Darkness
+
+|label5       = Personality
+|data5        = Power-hungry, cruel, sadistic, highly intelligent and highly aggressive
+
+|label6        = Rank/role
+|data6         = [[Arch-demon]]
+}} Nan Taijan was an arch-demon native the the [[Domain]] of [[Fareem]]. He had the form of a a large, metallic silver serpent with a blue symbol of dark power placed on the plate on his head. He was an extremely powerful magician, and a highly competent strategist. He is notorious for his invasion of the mortal world on the 9th of August 2056 [[G.C]], thus triggering what is known as [[The Tainted War]]. But just like nearly all demonic creatures of the Domain of Fareem, he was mortal, and he was slain in 2358[[G.C]] at [[The Battle of the Red Night]] by an unknown [[Guardian]].

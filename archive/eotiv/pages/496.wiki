@@ -1,0 +1,28 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:CCW]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Duration
+|data1        = July 19 2125 - December 29 2145[[Galactic Calendar | G.C]] (20yrs 7m 10d)
+
+|label2       = Participants
+|data2        = House of Vaisk, House of Chaxus
+
+|label3       = Position
+|data3        = Carissa and Aracino, [[Cusorea]]
+
+|label4       = Result
+|data4        = House of Vaisk victorious, abolishment of Crescanian monarchy, republic established
+
+|label5       = Casualties
+|data5        = 2,5 - 3,5 million
+
+}}
+[[Category:Military Conflicts]] <!--Place Content Above This Line-->
+[[Category:Crescanian Confederacy Conflicts]] <!--Place Content Above This Line-->

@@ -1,0 +1,46 @@
+Hey Rin if you find this, tell Tran that I can't get on Game-IV. I keep getting a blank page with the words "Can't find record in 'smf_sessions'. --[[User:Grif101|Grif101]] ([[User talk:Grif101|talk]]) 00:51, 13 October 2012 (MDT)
+
+Don't worry, I have been getting the same error, apparently there was a database error which corrupted the TZF site as well, he got that one back online so I sent him a message through there, if they're lucky he should have it fixed by tomorrow ^-^ --[[User:Killer rin|Killer rin]] ([[User talk:Killer rin|talk]]) 00:51, 13 October 2012 (MDT)
+
+If someone can contact Ragez please tell him that the Kaveni are NOT turtle people. -Wisekill1-
+
+I'unno, its always fun to have nicknames for species :P
+...Though I'm sure he got the message ^-^
+....Also remember to put in your signature by pressing the icon in the editor (it looks like a pen writing); you too Grif :P --[[User:Killer rin|Killer rin]] ([[User talk:Killer rin|talk]]) 04:06, 13 October 2012 (MDT)
+
+Ah ok, like this. --[[User:Wisekill1|Wisekill1]] ([[User talk:Wisekill1|talk]]) 08:36, 13 October 2012 (MDT)
+
+I've got the same problem. When do you think it'll be fixed?--[[User:Tobbs|Tobbs]] ([[User talk:Tobbs|talk]]) 08:51, 13 October 2012 (MDT)Tobbs
+
+No clue, I sent Tran a message so i'm hoping by the end of day today --[[User:Killer rin|Killer rin]] ([[User talk:Killer rin|talk]]) 14:02, 13 October 2012 (MDT)
+
+Well the server is back up, The site works again ^-^ --[[User:Killer rin|Killer rin]] ([[User talk:Killer rin|talk]]) 21:43, 13 October 2012 (MDT)
+
+Yay! I actually deleted my cookies to see if that would affect it, had the unfortunate side effect of deleting all my saved passwords too; but I expected that. --[[User:Ragez|Ragez]] ([[User talk:Ragez|talk]]) 21:43, 13 October 2012 (MDT)
+
+Great, I can't get on again. Someone message Tran again, the server needs fixing. This time it's just a simple message saying internet explorer can't display the web page, even though I don't have that problem anywhere else. --[[User:Grif101|Grif101]] ([[User talk:Grif101|talk]]) 01:27, 21 January 2013 (MDT)
+
+I messaged Tran, but it seems to be fixed now. I think all that happened was the server overloaded or the DNS wanted to re-propagate. --[[User:Killer rin|Killer rin]] ([[User talk:Killer rin|talk]]) 04:33, 22 January 2013 (MST)
+
+==July 2013 Outage==
+Can anyone else get on the website? Ok on my phone and can't tell if its just me or not.--[[User:Killer rin|Killer rin]] ([[User talk:Killer rin|talk]]) 11:52, 13 July 2013 (MDT)
+
+Nope, I can't get on the website either.. --[[User:Wisekill1|Wisekill1]] ([[User talk:Wisekill1|talk]]) 12:20, 13 July 2013 (MDT)
+
+Okay. We're going to have to try and contract Tran. --[[User:Killer rin|Killer rin]] ([[User talk:Killer rin|talk]]) 12:26, 13 July 2013 (MDT)
+
+Yeah, I can't get on either. --[[User:Ragez|Ragez]]
+
+Alright, I messaged Tran over steam. Hopefully he gets to it soon. I guess we will just have to find something to do in the meantime. If anyone wants to talk, add me on skype @ killer.rin --[[User:Killer rin|Killer rin]] ([[User talk:Killer rin|talk]])
+
+Tran just got back to me. The reason for the downtime is because the server is being upgraded. It should be back up by tomorrow :) --[[User:Killer rin|Killer rin]] ([[User talk:Killer rin|talk]])
+
+Still not seeing the site up. Hope it won't take too long. --[[User:Tobbs|Tobbs]] ([[User talk:Tobbs|talk]]
+
+Server blew up, this is what we get for not using Django--[[User:True Evangelion|True Evangelion]]([[User talk:True Evangelion|talk]])
+
+Actually, what happened was that the upgrade to the server failed, likely do to faulty parts. So until the new parts get in the server will be down. Tran said if everything went well it might be up by yesterday, but likely the parts haven't arrived yet. --[[User:Killer rin|Killer rin]] ([[User talk:Killer rin|talk]])
+
+It is up, at least temporarily. [[User:Mikethor007|Mikethor007]] ([[User talk:Mikethor007|talk]]) 13:06, 17 July 2013 (MDT)
+
+It seems to be fully up now. --[[User:Killer rin|Killer rin]] ([[User talk:Killer rin|talk]])

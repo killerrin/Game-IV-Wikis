@@ -1,0 +1,26 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Eotiv logo.png|200px]]
+|imagewidth   = 200
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Name
+|data1        = Empires of the IV
+
+|label2       = Link
+|data2        = [http://eotiv.wiki.killerrin.com eotiv.wiki.killerrin.com]
+
+|label3       = Founded
+|data3        = May 21, 2012‎ 
+
+|label4       = WikiId
+|data4        = eotiv
+}}
+
+== Empires of the IV ==
+[[Category:Wikis]]
+[[Category:Universe Wikis]]

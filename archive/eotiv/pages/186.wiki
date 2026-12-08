@@ -1,0 +1,29 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = 
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Race
+|data1        = Super Human
+
+|label2       = Age
+|data2        = 475 (200+ Warp Years)- Deceased
+
+|label3       = Gender
+|data3        = Male
+
+|label4       = Rank
+|data4        = ArchKnight Lord
+
+|label5       = Class
+|data5        = Paladin Crusader
+}}
+
+
+[[Category:New Covenant pages]] <!--Place Content Above This Line-->
+[[Category:New Covenant Characters]] <!--Place Content Above This Line-->

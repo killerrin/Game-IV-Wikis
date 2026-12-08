@@ -1,0 +1,52 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:TonyRoss.png|300px]]
+|imagewidth   = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Allegiance
+|data1        = [[Unanian Empire (U.E)]]
+
+|label2       = Race
+|data2        = [[Artificial Intelligence#Personal AI's|Artificial Intelligence]]
+
+|label3       = Gender
+|data3        = Male
+
+|label4       = Born
+|data4        = 2837[[Galactic Calendar|G.C]] ({{Age|2837}})
+
+|label5       = Profession
+|data5        = 
+}}
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = Family
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Biological-Partner
+|data1        = [[Kevin Ross]]
+}}
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = Stars Without Numbers Rollplay
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Character Sheet
+|data1        = [https://docs.google.com/spreadsheets/d/1OV4-zH6_0mRpSOcSLN_z_ItlTmXzGIj4iIpvgZLoXUU/edit#gid=1870391816 Google Docs]
+}}
+
+==Backstory==
+
+Tony Ross is the AI companion that was given to Kevin Ross at the age of six. As Kevin did not have very many friends, the two quickly grew attached to each other, treating each other as if they were siblings.
+
+
+[[Category:Characters (Unanian)]] <!--Place Content Above This Line-->

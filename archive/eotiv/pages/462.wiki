@@ -1,0 +1,5 @@
+The Mana Disruptor is a signal emitter which is used to jam the bodily systems which control mana flow within a biological or semi-biological organism. Initially developed by the Unani for crime enforcement purposes, it has found its way into the [[MIDAF]] for usage by squads on missions which they deem it may be useful. Usage of Mana Disruptors within the General Unani Military is restricted to top officials due to the price of the system and amount of training required to successfully operate the system.
+
+Mana Disruptors work through utilizing a series of emitters which are skinned to blend into the scenery around them. When the emitters are placed, they connect together and form a circular area of effect which the emitters cover. Within the area, the space is subjected to high frequency EM Waves which are specifically designed to search out and disable the Mana systems of a being.
+
+[[Category:Technology (Unanian)]]

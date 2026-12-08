@@ -1,0 +1,24 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Aak.jpg|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Began Implementation
+|data1        = 2002 [[Galactic Calendar]]
+
+|label2       = Symbol
+|data2        = A
+
+|label3       = Galactic Exchange Rate
+|data3        = 1.2
+}}
+The Crescanian Aak is the currency used in the [[Crescanian Confederacy (C.C) | Crescanian Confederacy]], and has roughly the same value on all Crescanian worlds. It is a mostly digital currency but still exists in the shape of coins and notes mostly for traditional reasons. It has roughly the same value as a modern-day US dollar.
+
+The Aak was introduced to Crescania in 2002[[Galactic Calendar|G.C]] to replace the ancient Vazmo, which had become near-worthless due to centuries of inflation, which together with the lack of an organized digital banking system, caused an enormous surplus of the currency to be printed over a long period of time. The new Aak came together with the new, long-sought digital banking, adding some measure of additional stability to the worth of the currency.
+
+But despite the advantages of a solely digital currency, the Crescanians felt that some sort of tradition needed to be upheld, and so the Aak also came as coins and notes. The Aak has been given a number of minor tweaks since its establishment. Today the Aak is worth a little more than half a [[Unanian Credit]] and a little less than three [[Edolasian Aera]]. 1 Aak is made up of 80 so-called Ramso, which in turn is made up of 80 Chazlí, though the Chazlí is never used nowadays due to its extremely low value.

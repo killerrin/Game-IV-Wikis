@@ -1,0 +1,30 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Jinkou.jpg]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = [[Domain]]
+|data1        = [[Fareem]]
+
+|label2       = Classification
+|data2        = Mammal (Canine)
+
+|label3       = Lifespan
+|data3        = 180+ Years
+
+|label4       = Height (average)
+|data4        = 300cm (male) 285cm (female)
+
+|label5       = Weight (average)
+|data5        = 190kg (male) 165kg (female)
+
+}} The Jinkou are a large, bipedal mammal species who inhabit the [[Jinkou Republic (J.R)|Jinkou Republic]]. They are native to the world of [[Ji'an]], along with the [[Tio'ca]] and the [[Vammar]]. They are a peaceful race, renowned for their pacifism and wisdom, and also for their art, music, their enormous and incredibly beautiful gardens, their ability to create advanced technologies while keeping nature fully intact, their great devotion their faith, as well as their bands of holy warriors of the church, like the [[Guardians]] and the [[Shiroi Tsume]]. They are the only known species in the galaxy that is not materialistic, meaning concepts such as greed and currency being non-existent, and as such, they put a greater priority to justice and each earning their own.
+
+Although the Jinkou are today very pacifistic and war-shunning, they were a largely military nation five hundred years ago during [[The Tainted War]] in which the entirety of the army was made up of warriors of the church. Although these holy warriors still exist, their roles are mainly symbolic, with Guardians serving as guards of holy places such as places of worship and great gardens. Some bands however, like the Shiroi Tsume, still serve in the army, mainly as special strike forces.
+
+[[Category: Species]] <!--Place Content Above This Line-->

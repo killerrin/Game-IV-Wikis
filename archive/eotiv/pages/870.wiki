@@ -1,0 +1,37 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Amaya.jpg]]
+|imagewidth = 10
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Name
+|data1        = Amaya
+
+|label2       = Race
+|data2        = Angelic
+
+|label3       = Age
+|data3        = ~127,000 years (Deceased)
+
+|label4       = Gender
+|data4        = Female
+
+|label5       = Inclination
+|data5        = Light
+
+|label6       = Personality
+|data6        = Just, honest, polite, and obsessed with freedom and liberty, and holds a great hatred towards oppression as well as all demonkind.
+
+|label7       = Title
+|data7        = Hand of Liberty
+
+|label8       = Main Weapon
+|data8        = Trident of light
+
+|label9       = Secondary Weapon
+|data9        = Magic
+}}

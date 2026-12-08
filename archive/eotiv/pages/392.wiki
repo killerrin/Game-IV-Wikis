@@ -1,0 +1,33 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Tethe'alla.png|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Planet Type
+|data1        = Terrestrial
+
+|label2       = Allegiance
+|data2        = [[The Kingdom of Edolas (T.K.O.E)]]
+
+|label3       = Population
+|data3        = 500 million
+
+|label4       = Racial Percentile
+|data4        = 70% [[Ventus]] <br /> 10% [[Human]]<br /> 5% [[Croiz]] <br /> 5% [[Saxcanae]]
+
+|label5       = Capital City
+|data5        = [[Meltokio]]
+
+|label6       = Major Cities
+|data6        = [[Ozette]], [[Sybak]], [[Exire]]
+
+}}
+
+[[Category:Edolas Pages]]  <!--Place Content Above This Line-->
+[[Category:Edolas Celestial Bodies]] <!--Place Content Above This Line-->
+[[Category:Celestial Bodies]] <!--Place Content Above This Line-->

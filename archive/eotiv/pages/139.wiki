@@ -1,0 +1,11 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Sky Fire Missile Artillery.jpg |200x250px]]
+
+
+}}
+This artillery system uses the Chimera Chassis as its transport. As an artillery system it is very adaptive for multiple roles, such as taking out key targets, or just bombarding infantry. It can fire different missiles and even load powerful anti-air missiles for taking down aerial targets.

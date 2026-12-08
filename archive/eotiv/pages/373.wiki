@@ -1,0 +1,22 @@
+
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Silonic Dragon.jpg|300px]]
+|imagewidth   = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Lifespan
+|data1        = 85+ Years
+
+|label2       = Biology
+|data2        = Silicon
+
+|label3       = Environment
+|data3        = Molten
+}}
+
+[[Category:Silonic Animals]] <!--Place Content Above This Line-->

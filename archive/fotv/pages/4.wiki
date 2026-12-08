@@ -1,0 +1,26 @@
+{{ombox
+| type = style
+| image = [[Image:Ambox warning yellow.svg|40x40px|alt=|link=]]
+| text =
+'''This template employs intricate features of template syntax.'''
+<div style="font-size:95%; padding-bottom:2px;">You are encouraged to familiarise yourself with its setup and [[m:Help:Parser function|parser functions]] before editing the template. If your edit causes unexpected problems, please [[Help:Reverting#Undo|undo]] it quickly, as this template may appear on a large number of pages.<br/>
+Remember that you can conduct experiments, and should test all improvements, in either the <span class="nowraplinks">{{#switch:
+{{#ifexist:{{FULLPAGENAME}}/sandbox     |sandbox     |
+{{#ifexist:{{FULLPAGENAME}}/Sandbox     |Sandbox     |
+{{#ifexist:{{FULLPAGENAME}}/test sandbox|test sandbox|
+{{#ifexist:{{FULLPAGENAME}}/Test sandbox|Test sandbox|
+{{#ifexist:{{FULLPAGENAME}}/test        |test        |
+{{#ifexist:{{FULLPAGENAME}}/Test        |Test        |
+}} }} }} }} }} }}
+ | sandbox      = [[Template:{{PAGENAME}}/sandbox     |local /sandbox          ]]
+ | Sandbox      = [[Template:{{PAGENAME}}/Sandbox     |local /Sandbox          ]]
+ | test sandbox = [[Template:{{PAGENAME}}/test sandbox|local /test sandbox     ]]
+ | Test sandbox = [[Template:{{PAGENAME}}/Test sandbox|local /Test sandbox     ]]
+ | test         = [[Template:{{PAGENAME}}/test        |local /test             ]]
+ | Test         = [[Template:{{PAGENAME}}/Test        |local /Test             ]]
+ | #default     = [[Template:Template sandbox         |general Template sandbox]]
+<!--ENDswitch-->}}</span> or your user space before changing anything here.</div>
+}}<includeonly>{{#ifeq: {{PAGENAME}} | {{BASEPAGENAME}} | [[Category:Intricate templates]] }}</includeonly><noinclude>
+{{Documentation}}
+<!-- Add categories and interwikis to the /doc subpage, not here! -->
+</noinclude>

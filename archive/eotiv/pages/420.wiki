@@ -1,0 +1,39 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Emma Watson.png|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Allegiance
+|data1        = [[Unani Empire (U.E)]]
+
+|label3       = Race
+|data3        = [[Human#Unani Humans|Human]]
+
+|label4       = Gender
+|data4        = Female
+
+|label5       = Born
+|data5        = 2834[[Galactic Calendar|G.C]] ({{Age|2834}})
+
+|label6       = Profession
+|data6        = [[EWall Enterprises|CEO and Head Architect of EWall Enterprises]] (2858[[Galactic Calendar|G.C]]-Current)
+
+|label7       = Religion
+|data7        = [[Christianity]]
+}}
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = Family
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = AI
+|data1        = [[Alina Watson]]
+}}
+[[Category:Characters (Unanian)]]

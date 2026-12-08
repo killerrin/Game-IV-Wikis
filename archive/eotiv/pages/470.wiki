@@ -1,0 +1,14 @@
+== Space ==
+=== Space stations ===
+=== Spaceships ===
+== Planetside ==
+=== Underground ===
+=== Above ground ===
+===== Hives =====
+[[File:Hive building.jpg]]
+
+This is a example of a Hive building (cut in half) each hive can be given a specific function or multiple functions (like the one in the example), but the general layout is always roughly the same.
+
+
+
+[[Category:Kaveni Empire Pages]]

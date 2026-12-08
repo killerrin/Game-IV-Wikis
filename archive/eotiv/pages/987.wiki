@@ -1,0 +1,45 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Tombe.png|300px]]
+|imagewidth = 300
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Planet Type
+|data1        = Desert
+
+|label2       = Allegiance
+|data2        = {{Empire|U.E}}
+
+|label3       = Founded
+|data3        = 2840[[Galactic Calendar|G.C]]
+
+|label4       = Population
+|data4        = 100 Thousand
+
+|label5       = Racial Percentile
+|data5        = 20% [[Human]]<br />79% [[Fe'Juk]]<br />1% [[Ventus]]<br />0% [[Saxcanae]]
+
+|label6       = Capital City
+|data6        = [[]]
+
+|label7       = Major Cities
+|data7        = [[]]
+}}
+
+Plade is a relatively new Colony sitting on the far outer reaches of the {{Empire|U.E}}. Due to the mixture of being as new as it is while sitting on the far outer reaches of Unanian Space, Plade is known as a haven for criminal activity within the Empire. 
+
+While the Unanian Empire is known for its unique stance to governance and sentient-rights, Plade sits as a bystander along with several other colonies which sit along the far outer reaches of space as a hot bed of criminal activity, this leading to a large bandit insurrection which has proved to be a hindrance to the Unanian Government in establishing proper governance in the region. Because of this, it is normal for citizens to fall in between the cracks of the law to survive. 
+
+Within the Unanian Empire, Plade is known to have the highest Orphan to Children to Populace ratio, sitting at 60%, something which the Unanian Government has been trying to solve with increased funding to local orphanages and increased work on improving the connection to the Galactic Network on Plade.
+
+==Insurrection==
+Due to Plades unique circumstances, it sits as a hotbed of criminal and insurrection activity. which has caused several problems to the people of Plade. The insurrection is known for kidnapping, killing and selling individuals off to slavery who don't agree with their ideologies. Stealing [[Artificial Intelligence|AI's]] to sell of to other organizations and civilizations, hoarding food and water and using their power to influence politics.
+
+Ever since its conception, the Unanian Empire has been trying to rid the planet of Insurrection, and while in recent years it has made headways, there is still plenty to go. 
+
+[[Category:Celestial Bodies (Unanian)]] <!--Place Content Above This Line-->
+[[Category:Celestial Bodies]] <!--Place Content Above This Line-->

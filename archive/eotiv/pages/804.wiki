@@ -1,0 +1,48 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Dread Wing Squad.jpg|205x405px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Organization
+|data1        = Dread Wing
+
+|label2       = Affiliates
+|data2        = New Covenant Special Forces
+
+|label3       = Species
+|data3        = [[Crusader Super Human|Super Human]]
+}}
+The Dread Wing is a Special tasks force that is made up of exceptional Crusaders from every Chapter of the Crusaders, they are not however in this group at the same time, Dread Wing is usually a single or a few squads at most. They are organized through the New Covenant Militaries higher Echelons, for Secret Operations that need not see the light of day or other tasks only this specialized force can accomplish.
+
+==Organization==
+The Dread Wing is usually a five man squad of Crusaders, each from a different Chapter of Crusaders. These Crusaders are selected for their specific skills whether it be ability to command, melee skill, Heavy weapons, Marksmanship, Stealth, piloting skills, Tech Lore and et cetera. Each member though is skilled in some way and typically they have multiple skills and fill a singular role for the team while also using their other skills in situations that require them.
+
+The Basic Roles members can fill follow:
+
+'''Tactical Crusader'''
+:The Tactical Crusader is the jack of all trades, but most typically they specialize is standard equipment, such as the Lance Assault Rifle and other weapons. They make use of grenades and mid to close range combat, and only resort to melee combat when necessary. They must be adaptable to any situation, and it is not uncommon for them to have other skills to use during an operation.
+Current Member: [[Regis Lyons|Captain Lyons]]; Also the Squad Commander and Pilot.
+
+'''Sniper/Scout'''
+:The Scout is the stealth expert of any squad, though they are not a full fledged Crusader, their skill is still on par with there graduated brothers. Scouts typically operate individually as stealth experts, using this ability to catch enemies unaware or get into positions for sniping which is a common role for the scout, though they can specialize in close stealth assaults, and sabotage or Information gathering.
+Current Member: [[Jerrod Bakker|Brother Bakker]]
+
+'''Heavy Weapons'''
+:Crusaders with a fondness for destruction often prefer heavy weapons, of the kind normal Humans couldn't hope to hold and fire on there own. They are single man weapon team, capable of laying down heavy weapons fire on a target with extreme prejudice. They can fill a few roles as fire support, Anti-Armor, and demolitions. If the Brother has earned a Crux Juggernaut, then they may use Juggernaut armor and become a mobile weapons platform, and increase their defenses at the price of speed.
+Current Member: [[William Corners|Sergeant Corners]]; He also has a Crux Juggernaut, enabling him to use Juggernaut Armor. 
+
+'''Melee Specialist'''
+:Crusaders who prefer the sport of close combat with Weapons are essential to any team, they are needed to counter enemy forces who partake in melee combat as well. More often though their skills are useful in rapidly closing distance with the enemy by using jumpacks or if they have Juggernaut armor, then teleporting into enemy formations. This serves to sow chaos, in the enemy ranks, giving their fellow Brothers a tactical advantage, and breaking through enemy defenses. These melee experts usually have their own weapon preferences, though are trained to make use of many types of weapons from Swords to Powerfists and so on.
+Current Member: [[Byrnjolf Skallagrimson|Forge-Tender Skallagrimson]]; He has recently attained the Crux Juggernaut for his Chapter.
+
+'''Support'''
+:The Support class is the most variable in the team as the Crusader who fill this position may come from multiple backgrounds and prefer varying weapon types. Commonly either a Crusader Battle-Priest or Ordained Psyker , or a Techno-Crusader and these two types fill the support role each with varying means. Battle-Priests or Ordained Psykers bring the awe inspiring and terrifying powers of the Warp to Battle, affecting the minds of enemies, burning enemies in empryean fire and lightning, and bolstering their allies in battle. Techno-Crusaders typically bring superior tech to the field and their own innovations or rediscovered technologies, they can boost their squads weapon damage output by giving them custom modifications, or grant shielding for the whole squad among various other benefits from deploy-able turrets and other items. Currently a Crusader Ordained Psyker has this position.
+Current Member: [[Charon Uzziel|Brother Ordained Uzziel]]
+
+ In Progress
+[[Category:New Covenant pages]] <!--Place Content Above This Line-->

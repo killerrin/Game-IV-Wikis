@@ -1,0 +1,54 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[image:Sergeant William Corners.jpg|thumb]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Race
+|data1        = Super Human (Crusader)
+
+|label2       = Age
+|data2        = 185
+
+|label3       = Gender
+|data3        = Male
+
+|label4       = Profession
+|data4        = Crusader Annihilator
+
+|label5       =Chapter
+|data5        =Scorpio
+
+|label6       = Class
+|data6        = Heavy Weapons Specialist
+}}
+William  Corners is a Decorated Veteran and Heavy Weapons specialist, and a Owner of a Crux Juggernaut. His prestige within his chapter had earned him a place within the [[Dread Wing]].
+
+
+==Description==
+William Usually is never seen without his Helmet on, preferring to have his entire suit on at all times. However for those who have seen his face, would know he is rather tan, showing that he descended from peoples of the Desert Planets of the New Covenant. His Irises are red, like those of his ancestors, and he has a scar along the left side of his jaw, a reminder of the importance of Helmets.
+
+===Armor Description===
+The Armor of the Scorpio Chapter is typically black and gold, with the symbol of a Red Scorpion in a white circle on one shoulder. The new Armor he exchanges it for is no different except that he replaces his gold with silver of the Dread Wing. His juggernaut armor possess the same color scheme.
+
+
+====Equipment====
+
+*PCa-44 "Purgator" - Corners Model is actually a Solus Model Upgraded with the Purgator Features.
+*RC Mk V Assault Cannon - Only used when wearing Juggernaut Armor, too heavy without it.
+*Juggernaut Armor - Baldur Model
+*DBF Generator - The Deploy-able Bubble Field generates an energy field that reduces or stops incoming fire, while allowing on to fire from within the safety of the field, it is useless in melee combat. This Item is typically used by High Ranking Officers within the New Covenant Guardsmen, how Corners came to posses this is unknown.
+* He may Elect to use any other Heavy Weapon Available to the Crusaders, depending on the situation.
+
+===Personality===
+William is as Robust as his weapon, when he isn't being quite, he spouts hate for his enemies like the firing of his weapon. He revels in the destruction his weapons bring, and loves talking of battle and war. He frequently contests in drinking games with Byrnjolf, whom shares in his love of battle.
+
+==History==
+ In Progress
+
+[[Category:New Covenant pages]] <!--Place Content Above This Line-->
+[[Category:New Covenant Characters]] <!--Place Content Above This Line-->

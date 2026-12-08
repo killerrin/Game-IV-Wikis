@@ -1,0 +1,9 @@
+{{#switch: {{{1}}}|
+T.D.S = [[The Dark Serpents (T.D.S)]]|
+O = [[Orsicar]]|
+R = [[Requiem]]|
+T.S = [[The Shadows (T.S)]]|
+S.E = [[Silonic Empire (S.E)]]|
+
+To use, simply insert the code <nowiki>{{Threat|ThreatCode}}</nowiki> and you will receive a link directly to the threat page
+Ex: <nowiki>{{Threat|S.E}}</nowiki>}}

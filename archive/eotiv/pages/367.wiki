@@ -1,0 +1,18 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Cylonia.jpg|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Planet Type
+|data1        = Volcanic
+
+|label2       = Allegiance
+|data2        = [[Silonic Empire (S.E)]]
+}}
+
+[[Category:Silonic Celestial Bodies]] <!--Place Content Above This Line-->

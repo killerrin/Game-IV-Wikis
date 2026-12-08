@@ -1,0 +1,53 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Oron.png|300px]]
+|imagewidth = 300
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Star
+|data21       = [[Kalia System]]
+
+|label2       = Planet Type
+|data2        = Terrestrial
+
+|label3       = Allegiance
+|data3        = [[Unanian Empire (U.E)]]
+
+|label4       = Population
+|data4        = 14.4 Billion
+
+|label5       = Racial Percentile
+|data5        = 58% [[Fe'Juk]]<br />39% [[Human]]<br />2.98% [[Ventus]]<br />0.02% [[Saxcanae]]
+
+|label6       = Capital City
+|data6        = [[Oni]]
+
+|label7       = Major Cities
+|data7        = [[Oni]], [[Maryl]], [[Soun]]
+
+|label8       = Other Important Cities
+|data8        = 
+
+|label9       = Moons
+|data9        = 
+}}
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|Statistics}}}
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Day Length
+|data1        = 28 Hours
+}}
+
+Oron is the birthplace of the Unanian Ki'Jan and one of the twin-homeworlds of the [[Unanian Empire]] residing within the [[Kalia System]].
+
+
+[[Category:Celestial Bodies (Unanian)]] <!--Place Content Above This Line-->
+[[Category:Celestial Bodies]] <!--Place Content Above This Line-->

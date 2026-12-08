@@ -1,0 +1,32 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:AIocity.png|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Allegiance
+|data1        = [[Unani Empire (U.E)]]
+
+|label2       = Location
+|data2        = [[Galactic Network]]
+
+|label3       = Population
+|data3        = 900+ Billion 
+
+|label4       = Racial Percentile
+|data4        = 100% [[AI]]
+}}
+AIocity, pronounced as "Eh-ocity" is a series of worlds located within the Unanian Galactic Network for the habitation of living, and abandoned [[Artificial Intelligence|Artificial Intelligences]]. Initially starting as a single world, the world was designed and created after the [[Unanian-AI Treaty]] was signed into Unanian Law which recognized [[Artificial Intelligence#Personal AI|Personal AIs]] as independent sentient beings. To help with the immersion and to allow AIs the feeling of being alive, the City designers worked to simulate the Living World as much as possible, this being done through the vast collections and understandings of the sciences.
+
+== Simulation ==
+The AIocity simulation, as with most thing that run within the Galactic Network, is self sufficient requiring little to no outside interference. In AIocity, each world contains its own set of statistics which allows each world to be different from one another. Each world is given its own statistics which contains everything from its size to the composition of atmosphere to the distance from its virtual sun to the age of the world. All of this which goes together into the simulation to create the world and its environment. Using the given statistics, each world calculates and generates climate zones, gravity, temperatures and landscapes and then populates the world with animals from Unanian databases.
+
+== Biological Visitation ==
+Upon completion of AIocity, Unanian HPCs were upgraded to allow Unanian Citizens the ability to connect into AIocity by using their HPCs as a mechanism of overriding the brains central nervous system to allow communication with AIocity. When a biological being connects into AIocity, their avatars take the form of their bodies and they are able to move around and interact with the world like normal. When within AIocity, biological beings follow Unanian Laws with repercussions for breaking laws ranging anywhere from a warning to a fine to a revoking of the ability to connect into AIocity.
+
+
+[[Category:Cities (Unanian)]]

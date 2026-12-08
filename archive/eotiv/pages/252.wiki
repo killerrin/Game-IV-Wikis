@@ -1,0 +1,39 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = 
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Race
+|data1        = Human
+
+|label2       = Age
+|data2        = 27
+
+|label3       = Gender
+|data3        = Male
+
+|label4       = Rank
+|data4        = Savant Technologica
+
+|label5       = Class
+|data5        = Techno-Savant
+}}
+James Vicariis is a Techno-Savant, a rare type of Person with a gift for understanding technology on a natural level, and he is they only Techno-Savant currently that is not affected by Autism like so many others, so He is functional. He Worked on a Secret station on Arcturus, but has been reassigned after the Warp Crystal Project was completed.
+
+He Currently travels independently, but is on assignment for the Church.
+
+=== Equipment ===
+*Dragon Scale Power Armor
+*Techno-Savant Robes
+*4 Mechandrites (Tentacle like robotic arms)
+*Rift Staff
+*Custom Artisan Plasma Pistol (Superior cooling)
+
+
+[[Category:New Covenant pages]] <!--Place Content Above This Line-->
+[[Category:New Covenant Characters]] <!--Place Content Above This Line-->

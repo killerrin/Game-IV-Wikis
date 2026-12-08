@@ -1,0 +1,21 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:.jpg]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Origins
+|data1        = Extra-Galactic
+
+|label2       = 
+|data2        = 
+
+|label3       = 
+|data3        = 
+}}
+
+[[Category:Player Threats|Shadows (T.S)]] <!--Place Content Above This Line-->

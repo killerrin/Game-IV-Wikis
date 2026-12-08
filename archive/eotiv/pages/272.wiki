@@ -1,0 +1,31 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Dae.jpg|300px]]
+|imagewidth = 300
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Planet Type
+|data1        = Terrestrial
+
+|label2       = Allegiance
+|data2        = [[Unani Empire (U.E)]]
+
+|label3       = Population
+|data3        = 9 Billion
+
+|label4       = Racial Percentile
+|data4        = 95.999% [[Saxcanae]]<br />2% [[Human]]<br />2% [[Fe'Juk]]<br />0.001% [[Ventus]]
+
+|label5       = Capital City
+|data5        = -- To Be Determined --
+
+|label6       = Major Cities
+|data6        = -- To Be Determined --
+}}
+
+[[Category:Celestial Bodies (Unanian)]] <!--Place Content Above This Line-->
+[[Category:Celestial Bodies]] <!--Place Content Above This Line-->

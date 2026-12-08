@@ -1,0 +1,26 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Aeromaster.jpg]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Element
+|data1        = Wind
+}}
+
+The Aeromaster is the second-most common of the Unatro classifications, accounting for a little over a quarter of the Unatro Classified populace. The Aeromasters abilities revolve around the manipulation of local air flows to create powerful blasts of wind which can be used in a variety of ways.
+
+==Abilities==
+*Advanced Levitation - Utilizing wind, Aeromasters can make themselves or other people levitate at much higher altitudes and fly  at greater speeds than [[Unatro Common]]
+*Advanced Object Manipulation - Utilizing the power of wind, Aeromasters can move objects at a futhrer distance and higher speeds than [[Unatro Common]]
+
+==Military Abilities==
+*Wind Wall - Utilizing wind, Aeromasters can create a wall of wind which throws projectiles off course, push aside melee or block lasers.
+*Pressure Wave - Aeromasters can summon a large wall of wind which can push many people or objects away at once.
+*Air Vortex - Aeromasters can summon a small, yet strong vortex of wind which can suck people or objects into its core.
+
+[[Category:Unatro Classifications]]

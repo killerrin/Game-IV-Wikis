@@ -1,0 +1,17 @@
+The Kaveni Empire Fighter branch or KES for short is one of the four branches of the [[Kaveni military]].
+
+The [[KEF-Dagger]] is the most advanced of the fighters used by the [[Kaveni Empire (K.E.E) | Kaveni Empire]].
+
+==Divisional Levels==
+
+===Patrols===
+A patrol is four fighters. Light cruisers often carry a patrol of light fighters.
+===Squadrons===
+A squadron is five patrols. (20 fighters). A converted cruiser-carrier has this as it's complement.
+===Wings===
+A wing is four squadrons. (80 fighters). A dedicated carrier usually fields a wing of fighters.
+===Groups===
+A group is four wings. (320 fighters). Dreadnaught carriers have a group.
+===Division===
+A division is between four and six groups.
+[[Category:Kaveni Military Pages]]

@@ -1,0 +1,13 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Judge and Jury Mobile Artillery emplacement.png|200x250px]]
+
+
+}}
+The Judge and Jury is a heavier mobile Artillery piece. It mounts two judgement cannons, making for unparalleled artillery firepower merely by being able to put out more firepower. It is also more heavily armored and the chassis it larger than the standard judgement artillery. These are most often used in defensive positions where there isn't as much need for their mobility.
+
+Their increased armor however makes it far easier for these tanks to move to find a position on the battlefield to fire from.

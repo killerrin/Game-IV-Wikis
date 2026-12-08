@@ -1,0 +1,30 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:XLS.jpg|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Type
+|data1        = [[Plasma Weaponry | Plasma rifle]]
+
+|label2       = Place of Origin
+|data2        = [[Crescanian Confederacy (C.C) | Crescanian Confederacy]]
+
+|label3       = Used by
+|data3        = [[Crescanian Confederacy (C.C) | Crescanian Confederacy]]
+
+|label4       = In service
+|data4        = 2839[[Galactic Calendar | G.C]]-present
+
+|label5       = Designed
+|data5        = 2837[[Galactic Calendar | G.C]]
+
+|label6       = Numbers built
+|data6        = Classified
+
+}}
+The XLS Assault Rifle is the standard plasma rifle in all parts of the Crescanian military, and is believed to be the most mass-produced rifle in the galaxy, even though their exact numbers are classified. It is considered to have set the standards for Crescanian assault rifles, making use of the standard magazine holding 100 plasma capsules, and has the standard construction in which the [[Nogava reactor]] is placed right above the grip. It is also known as one of the most feared guns in the galaxy due to it splashing the plasma on hostiles, which causes much more pain than a ballistic bullet, and taking longer to damage any vital organs. All Crescanian plasma weapons do this but the XLS is by far the most encountered model.

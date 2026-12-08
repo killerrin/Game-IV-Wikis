@@ -1,0 +1,13 @@
+
+* navigation
+** http://www.killerrin.com |Killerrin Studios
+** http://wiki.killerrin.com/ |Wiki Hub
+** mainpage|mainpage-description
+** recentchanges-url|recentchanges
+** randompage-url|randompage
+* Help
+** Help:Contents|Wiki Help
+** helppage|help-mediawiki
+* SEARCH
+* TOOLBOX
+* LANGUAGES

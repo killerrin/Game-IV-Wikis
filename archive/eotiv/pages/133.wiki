@@ -1,0 +1,15 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Wing Clipper Anti-Air Mobile Platform.jpg|200x250px]]
+
+
+}}
+This is a modification for the Chimera APC Chassis, and is geared towards anti-air support using a powerful Flak Cannon that can make short work of air born craft of any shape, the Flak itself being naturally good at taking down shields by overwhelming them with multiple impacts and spread that makes it near impossible to avoid damage from a close shot.
+
+In numbers these can provide an effective area of denial zone for enemy air support  and force enemies to the ground where superior Tanks make short work of downed craft by providing a wall of fire.
+
+Current developments are looking into using this as anti-infantry for airborne small units, but with the aforementioned tactics it might not be needed.

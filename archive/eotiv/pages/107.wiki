@@ -1,0 +1,51 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+|above        = {{{name|{{PAGENAME}}}}}
+|image        = [[File:UnatroVal.png|200px]]
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+|data1        = The fully developed symbol of the Unatro Val
+}}
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+|image        = [[File:UndevelopedUnatroVal.png|200px]]
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+|data1        = The undeveloped symbol of the Unatro Val
+}}
+The Unatro Val, or Unatro for short is a [[Unanian Genetic Modification]] that enables the user to gain psychical abilities through energy manipulation. A concept once before only seen in Unanian fantasy and fiction stories. Much like the [[Holographic Personal Computer|H.P.C]]; It is mandated by the [[Unani Empire (U.E)|Unanian Government]] that every citizen is augmented with one at birth. 
+
+==Medical Procedure==
+===The Implant===
+The Unatro genetic alteration is implanted into the individual through a patch and aerosol immunization system. At birth, the doctor will place two patches on the back of each hand followed by placing the individual into an aerosol immunization chamber while they will breath in the Unatro Immunization -in addition to the other mandatory Unanian immunizations- over the course of several minutes. 
+
+Upon genetic alteration, The Unatro Val will then begin to transfer specific genetic instructions through the bloodstream to alter an [[Geis#Empty Genome|Empty Genome]] which was left over from the Anari [[Geis Walker Project]] and had been found within both [[Human#Unani Humans|Unani-Human]] and [[Fe'Juk|Unani-Fe'Juk]] DNA.
+ 
+===Development===
+
+When the immunizations and patches have been first given, the only thing that you would notice is the undeveloped Unatro mark on the back of the hand. Throughout the first two years of life, the body will continue to follow the DNA alterations which were made to develop a new organ which is held within the rib-cage under the lungs and heart. To connect the new organ to the rest of the body, when the body has completed the organ, a new bodily wiring system similar to the nervous system will begin to grow. 
+
+By the time that the individual reaches their fifth year of age; the new Unatro system, which connects the individual limbs to the Unatro Organ, will have finished its biological development. This allows the energy to flow freely throughout the body. When the Unatro System has been completed, the symbols on the back of each hand will fully unlock showing the entirety of the symbol. This visual cue is used to determine when a child is fully able to use their Unatro abilities.
+
+===Side Effects===
+The only known side effect is that the patch permanently imprints the symbol of the Anari [[Geis Walker Project]] onto the back of each hand. It isn't known why this happens considering the genome isn't instructed to do this upon genetic alteration. The Mark is a solid black color which varies in transparency depending on the person.
+
+==Unatro Mana==
+Unlike Normal types of [[Mana]], Unatro Energy is one of the few forms that is able to be regenerated with rest. But due to being aligned with light, is considered the weakest form of mana. This isn't to say that a Unatro Energy can't beat another type of Mana user, but instead that it takes a higher skilled user to be able to.
+
+===Common Unatro Abilities===
+Unatro Energy has a few common [[Mana#Spells|Spells]] that mostly everyone can cast, these spells are considered low rank and everyone is trained in how to do these within the [[Unani Education System]]
+* Energy Ball
+* Levitation
+* Push/Pull
+* Basic Healing
+* Unatro Shielding
+
+===Unatro Classifications===
+:For more information visit: [[:Category:Unatro Classifications|Unatro Classifications]]
+
+Unatro Classifications are special Unatro Ability groups which grant the user unique abilities not able to be used by the general populace or those of a differing Unatro Classification. Only roughly 17% of the Unanian Populace is known to have an Unatro Classification with roughly 36% of the entire Unatro Classifications populace living with the [[Academian Islands]] on the Unanian Homeworld of [[Tyril]] as part of the [[Academian Islands#Unatro Classifications Program|Unatro Classifications Program]].
+
+The most common Unatro Classification is related to the manipulation of electromagnetic electricity, the classification named [[Electromaster]] and is currently the most known ability due to its commonness. Because of the mysterious nature of Unatro Classifications, it is a major field of study within the Unanian Empire. The [[Laboratory of Unatro Sciences]] works closely with the [[Laboratory of Anari Sciences]] due to the utilization of the [[Gies Walker Project#DNA|Gies Walker]] DNA Sequences.
+
+===...===
+[[Category:Technology (Unanian)]]
+[[Category:Unatro Classifications]]

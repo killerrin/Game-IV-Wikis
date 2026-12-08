@@ -1,0 +1,41 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Hihnorac.jpg]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Time Period
+|data1        = February 7 {{GalacticCalendar|Game Start}}
+
+|label2       = Powers
+|data2        = {{Empire|U.E}}, {{Empire|C.C}}
+
+|label3       = Outcome
+|data3        = Crescanian withdrawal; Crescanian tactical failure
+
+|label4       = Casualties
+|data4        = Unani Empire: 514 soldiers and 3478 civilians killed, 899 soldiers and 109 civilians injured
+Crescanian Confederacy: 602 killed, 1094 injured
+}} 
+
+The Hihnorac Incident was a military clash between the {{Empire|U.E}} and {{Empire|C.C}} fought on board the Unanian colony ship [[The Hihnorac|Hihnorac]]. The conflict sparkled the [[Unani-Crescanian First Contact War]] and was the war's only conflict.
+
+The conflict began when the Hihnorac, a large Unanian colony ship transporting Unanian citizens and colony building materials, had a severe error within it's FTL-core on the journey to a [[Hihnorac|new world]] to begin colonization. With the error being severe enough, the Hihnorac was forced out of FTL-travel into an unknown location on the 6th of February {{GalacticCalendar|Game Start}} to make repairs. Upon the exit of FTL, the ship suddenly found itself on the border of Crescanian space, and was soon noticed by a passing Crescanian fleet led by Admiral [[Kira Waalt]]. As the ship was intruding on Crescanian space, the Crescanian fleet forbade the Hihnorac from leaving the area, announcing that they would open fire if the Hihnorac fired up its FTL core after it had been repaired. 
+
+Admiral Waalt was then given orders by the [[Gu'ush]] to obtain the Hihnorac's travel history and coordinate list which would enable the Crescanians to triangulate the ships origins, presumed to be the [[Tyril|Unanian homeworld]], as well as find other coordinates important to the Unanians. Once they had obtained this information, the Crescanians intended to launch an invasion of the Unanian Empire in an attempt to conquer and annex it.
+
+To get to this conclusion, the Crescanians sent a dignitary to the Hihnorac to speak to the captain, [[Rory Mame]] under the guise of establishing proper diplomatic relations and negotiation of a safe exit out of Crescanian space, while in truth it was to trick the captain into giving the Crescanians the Hihnorac's travel history. The attempt failed, and the following night, the Crescanians instead sent a spy on board the Hihnorac in an attempt to steal the travel history directly from the ship's navigation computer. This also failed, as the spy was discovered by [[Rory Mame]] and was killed.
+
+The next morning, Admiral Waalt spoke with the Gu'ush, and was commanded to obtain the information needed in whatever means necessary, as being the Gu'ush's daughter, Waalt would bring shame upon her father through failure. Waalt was furious that the Unanians had made a fool out of her in front of her father, who was the Gu'ush no less, and ordered the Hihnorac to be boarded and all its crew slaughtered, civilians included, seemingly forgetting or taking no note of such an order conflicting with Crescanian regulations and code of honour.
+
+Hours later, on the 7th of February, a force of 10,000 soldiers of the Crescanian [[Hano ki Kalatenu da Crescaniei|HKC]] boarded the Hihnorac in a surprise attack, opening fire on military and civilians alike aboard the ship. Unprepared for the Unanians [[Unatro Val]] abilities, they immediately met heavy resistance and soon started taking heavy casualties. Crescanian forces eventually managed to make their way to the Hihnorac command bridge, only to find out that all flight and coordinate data had been removed from the bridge computer and was being carried by the ship captain within his neural implants. The Crescanians made several attempts to capture the ship captain, all of which failed.
+
+The battle lasted three hours, before the Gu'ush found out what orders Kira Waalt had given her soldiers. The Gu'ush immediately called off the attack and commanded all soldiers to return to the Crescanian fleet, and to allow the Hihnorac to exit Crescanian space. Since Crescanian doctrine says that soldiers are supposed to follow all orders without question, they hold no responsibility for following the orders given, and it is instead the officer who gave the order who shall be punished. Thus, Waalt was arrested, cuffed, and handed over to the Unanians, following a traditional Crescanian punishment for officers giving the order to kill civilians, and has long been thought equal to a death sentence. Waalt was spared, however, and instead sent back to the Crescanians in an attempt by the Unanians to improve Unani-Crescanian relations to help end the war.
+
+[[Category:Crescanian Confederacy Conflicts]] <!--Place Content Above This Line-->
+[[Category:Unanian Empire Conflicts]] <!--Place Content Above This Line-->
+[[Category:Military Conflicts]] <!--Place Content Above This Line-->

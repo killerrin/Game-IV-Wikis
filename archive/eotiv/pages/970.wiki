@@ -1,0 +1,58 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Government
+|data1        = Political, Military, Economic Alliance
+
+|label2       = Member-States
+|data2        = 11+ Factions
+
+|label3       = Motto
+|data3        = ...
+
+|label4       = Species
+|data4        = [[Human]], [[Ventus]], [[Croiz]], [[Kerackian]], [[Fe'Juk]]
+
+|label5       = Inclination
+|data5        = Multi-Inclination
+
+|label6       = Population
+|data6        = 20+ Billion
+
+|label7       = Religion
+|data7        = Multireligious
+
+|label8       = Primary Languages
+|data8        = Multilingual
+
+|label9       = Capital
+|data9        = [[Neutralis]]
+}}
+
+The Independent Systems was formed in 2864[[G.C]] in the aftermath of the [[Shadow War]] as a group of small colonies which wanted independence from their home empires, mainly due to growing annoyance of being ignored or in some cases, abandoned by their home empires during the Shadow War. The Independent Systems was founded under the guise of an organization whos sole purpose is to facilitate group military protection to help enforce their independence, economic trade and political ties on a limited scale.
+
+While some Factions had left their empires out of growing disgust of their empires, or are actively opposed of by their home empires, others such as those originating from the {{Empire|U.E}} had left on relatively good terms and continue to facilitate trade and other services back and fourth with their home empires.
+
+Being a group of independent states, the each faction within the Independent Systems self-govern themselves with most of them controlling less than two colonies, some only having a single city and have no political will or coordination to expand or control more.
+
+== Factions ==
+: [[Cromwell Republic]]
+: [[State of Hera]]
+: [[Republic of Sihnon]]
+: [[Boston]]
+: [[Syra]]
+: [[Andalus]]
+: [[Narahe Federation]]
+: [[Republic of Teck]]
+: [[Xerathi Union]]
+: [[Erladarlan]]
+: [[New Efferon]]
+
+[[Category:Empires]] <!--Place Content Above This Line-->
+[[Category:Alliance Organizations]] <!--Place Content Above This Line-->
+[[Category:Independent Systems Pages]] <!--Place Content Above This Line-->

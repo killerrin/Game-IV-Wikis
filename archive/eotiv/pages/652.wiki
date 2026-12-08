@@ -1,0 +1,28 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Jormungand.jpg]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Allegiance
+|data1        = [[Independent Systems (T.I.S)|Syran Independent Systems]]
+
+|label2       = Race
+|data2        = [[Ventus]]
+
+|label4       = Gender
+|data4        = Female
+
+|label5       = Born
+|data5        = 1968 [[BDW/ADW|ADW]] (28)
+
+|label6       = Profession
+|data6        = Arms Dealer for [[Hekmatyr Armaments]] (1999[[ADW/BDW|ADW]]-Current)
+
+}}
+
+[[Category:Characters (Independent Systems)]]

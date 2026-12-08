@@ -1,0 +1,22 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:UnanianMilitary.jpg|300px]]
+|imagewidth   = 300
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = [[Unanian Fleet Master|Fleet Master]]
+|data1        = [[Flynn Rivera]]
+
+|label2       = Headquarters
+|data2        = [[Aloveria]], [[Tyril]]
+
+|label3       = Branch
+|data3        = Military
+}}
+
+[[Category:Government (Unanian)|Government]] <!--Place Content Above This Line-->
+[[Category:Military (Unanian)|Military]] <!--Place Content Above This Line-->

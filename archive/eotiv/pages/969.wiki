@@ -1,0 +1,27 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:.jpg|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Began Implementation
+|data1        = 0 {{GalacticCalendar}}
+
+|label2       = Type
+|data2        = Motto
+
+|label3       = How to Say
+|data3        = "Unanian Innovation!"
+
+}}
+
+Unanian Innovation is the official Motto of the {{Empire|U.E}}. The motto, created as a way to bring [[Human]] and [[Fe'Juk]] closer together under a singular banner of Constant, Unified Advancement. While the motto was originally meant to be a temporary saying used in marketing by the government as the races grew closer together, due to the major success of the motto in empowering the populace and bringing them close together, it was made the official motto of the Unanian Empire in 25{{GalacticCalendar}}
+
+==Modern Usage==
+While at its core, "Unanian Innovation!" is all about pushing ones personal boundaries to constantly advance and improve, Modern usage has added to it a praise to the Unanian Way of Life which puts Technological Advancement and the well being of its people as the highest priorities. Because the Unanian Empire tends to have technology several years to decades ahead of the other known [[:Category:Empires|Empires]], it is seen as a message of pride to the Unanian People.
+
+[[Category:Sayings (Unanian)]]

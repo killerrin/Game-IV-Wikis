@@ -1,0 +1,18 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Era.jpeg|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = City Type
+|data1        = Capital City
+
+|label2       = Allegiance
+|data2        = [[The Kingdom of Edolas (T.K.O.E)]]
+}}
+
+[[Category:Edolas Pages]]

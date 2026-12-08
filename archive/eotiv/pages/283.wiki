@@ -1,0 +1,22 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Dragon.jpg]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = [[Domain]]
+|data1        = [[Isira]]
+
+|label2       = Classification
+|data2        = Reptile
+
+|label3       = Lifespan
+|data3        = 1000+ Years
+}}
+
+[[Category:Edolas Pages]]
+[[Category: Species]] <!--Place Content Above This Line-->

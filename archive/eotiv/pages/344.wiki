@@ -1,0 +1,16 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Realm_of_Light.jpeg|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Alignment
+|data1        = Light
+
+|label2       = Denizens
+|data2        =  [[The Kingdom of Edolas (T.K.O.E)|The Kingdom of Edolas]], [[Crescanian Confederacy (C.C) | The Crescanian Confederacy]], [[Unani Empire (U.E) | The Unani Empire]], [[Empire of Caelum (E.O.C)|The Empire of Caelum]], [[Kurgan Empire (K.E)|Kurgan Empire]], [[The New Covenant (T.N.C)|New Covenant]], [[United Systems Commonwealth (U.S.C)|United Systems Commonwealth]], [[Bridgend Commune (B.C)|Bridgend Commune]], [[Imperium of Romulus (I.O.R)|The Imperium of Romulus]], [[Jinkou Republic (J.R)|The Jinkou Republic]], [[The Shadows (T.S)|The Shadows]], [[Silonics (S)|The Silonics]]
+}}

@@ -1,0 +1,29 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:WW3Logo.jpg]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Time Period
+|data1        = ...
+
+|label2       = Alliances
+|data2        = ...
+
+|label3       = Winner
+|data3        = Stalemate
+
+|label4       = Outcome
+|data4        = Treaty of Geneva
+}}
+
+World War 3 was the final war fought on a global scale on Earth. The war was fought between the United States of America, the European Union, the United Commonwealth, Israel and the Russian Federation, People's Republic of China, North Korea, Iran, Syria and Egypt. The war lasted six months, and though shorter than the previous two world wars, was the most devastating. The war however eventually paved the way to the creation of the United Sol Government and the Confederate Systems of Earth.
+
+== Prologue ==
+
+[[Category:United Sol Government Conflicts]] <!--Place Content Above This Line-->
+[[Category:Military Conflicts]] <!--Place Content Above This Line-->

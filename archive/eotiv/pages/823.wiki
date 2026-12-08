@@ -1,0 +1,54 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[image:Forge-Tender Byrnjolf Skallagrimson.jpg|thumb]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Race
+|data1        = Super Human (Crusader)
+
+|label2       = Age
+|data2        = 190
+
+|label3       = Gender
+|data3        = Male
+
+|label4       = Profession
+|data4        = Crusader Annihilator
+
+|label5       =Chapter
+|data5        =Fenrisian Knights
+
+|label6       = Class
+|data6        = Assault Specialist
+}}
+Byrjolf Skallgrimson is an Assault Crusader of the Fenrisian Knights, and his skill with a Hammer in the Forge and in Battle earned him a place
+in the [[Dread Wing]].
+
+==Description==
+Byrnjolf stands at 7' 2" and has long Orange Red hair, and facial hair. He has slightly pointed ears and larger than normal canines, giving him wolfish features. This is due to the Gene Seed of his chapter, which has unusual mutations causing some to suffer a kind of Lycanthropy. In a few cases this is quite literal, as they can suffer transformations into a more bestial  Humanoid form in certain circumstances. This causes the New Covenant to keep checks on the chapter, and others chapters with similar conditions, however they proved themselves fully loyal and so this monitoring has waxed in present times.
+
+===Armor Description===
+Fenrisian Power Armor is typically Light Blue with Yellow Pauldrons, and their symbol is Fenrir the Wolf. Wolf pelts and skulls are common adornments to Fenrisian Armor. His New Dread WIng Armor retains one Pauldron with his Chapter insignia and he also adorns his armor with a Wolf pelt, both on his Standard Power Armor and his Juggernaut Armor.
+
+
+====Equipment====
+
+*Fenris Thunder Hammer- Byrnjolf's prized Thunder hammer and weapon of choice.
+*PmP-QF45 - His Sidearm is the more modern quick fire Plasma Gun with the Overcharge Feature.
+*Turbo Jump-Pack - As an Assault Crusader the Jump-Pack is essential in combat
+* Fury Bombs - For Sabotage of Heavy Armored Vehicles, or fortifications
+*Optional Juggernaut armor  along with Storm Shield
+
+===Personality===
+Byrnjolf is a jovial spirit who enjoys the thrills of battles as well as the taste of mead and ale like most of his chapter. However he has a somewhat bestial personality in combat, as his feral wolfish side seems most prevalent during battle. He has come to befriend William as they both share a boastful spirit especially in battle.
+
+==History==
+ In Progress
+
+[[Category:New Covenant pages]] <!--Place Content Above This Line-->
+[[Category:New Covenant Characters]] <!--Place Content Above This Line-->

@@ -1,0 +1,24 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Kalia.jpg|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Star Classification
+|data1        = Type: G
+
+|label2       = Terrestrial Worlds
+|data2        = [[Ac'cha]], [[]], [[]]
+
+|label3       = Gas Giants
+|data3        = 1
+
+}}
+
+[[Category:Unanian Home Sector]] <!--Place Content Above This Line-->
+[[Category:Celestial Bodies (Unanian)]] <!--Place Content Above This Line-->
+[[Category:Celestial Bodies]] <!--Place Content Above This Line-->

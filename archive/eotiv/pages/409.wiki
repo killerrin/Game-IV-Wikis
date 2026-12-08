@@ -1,0 +1,29 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Avatar of the Grimm.jpg|400x176px]]
+|imagewidth = 75
+
+}}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[[Category:Grimm Legion Pages]] <!--Place Content Above This Line-->

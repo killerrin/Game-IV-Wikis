@@ -1,0 +1,23 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:UnaniCreditz.jpg|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Began Implementation
+|data1        = -95{{GalacticCalendar}}
+
+|label2       = Symbol
+|data2        = cR
+
+|label3       = Galactic Exchange Rate
+|data3        = 2.13
+}}
+
+The Unanian Credit is the official currency of the [[Unani Empire (U.E) |Unani Empire]]. The Credit was developed by the Unani Mint and is a fully digital currency which is integrated within the users [[Holographic Personal Computer|HPC]]
+
+[[Category:Unanian Pages]] <!--Place Content Above This Line-->

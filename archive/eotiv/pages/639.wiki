@@ -1,0 +1,22 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Began Implementation
+|data1        = 2475 [[Galactic Calendar]]
+
+|label2       = Symbol
+|data2        = IC
+
+|label3       = Galactic Exchange Rate
+|data3        = 0.95
+}}
+
+The Interstellar Credits is the name of the currency currently used in the Kaveni Empire, their predecessor: The National Credits were implanted a year after the founding of the Kaveni Empire. Although coins still exist they are more of a collectors item. In everyday use all transaction are made using their digital form. By law every citizen of the Kaveni Empire is required to carry their Credit Chit with them at all times outside of their own living or working space.
+When the Kaveni Empire established its first extra solar colony the name changed from National Credits to Interstellar Credits.
+
+
+[[Category:Kaveni Empire Pages]]

@@ -1,0 +1,73 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|image        = [[File:ArcadionianFlag.jpg|300px]]
+|imagewidth = 100
+
+|label1       = Player
+|data1        = Killer Rin
+
+|label2       = Leaders
+|data2        = [[Arcio Macello]]
+
+|label3       = Species
+|data3        = [[Ki'Jan]]
+
+|label4       = Primary Languages
+|data4        = [[Kishja]]
+
+|label5       = Civilization Traits
+|data5        = .
+* Imperialist (3% Naval Construction Bonus) 
+* Scientist (5% Scanning/Research Equipment)
+* Explorer (15%+ FTL Bonus, 2% Travel Tech)
+
+|label6      = Population
+|data6       = 20 Billion
+
+|label7       = Government
+|data7        = Unified Imperial, Democratic Socialist
+
+|label8       = Economy
+|label8       = Free Market Capitalism, Government provided essential services
+
+|label9       = Currency
+|data9        = [[Arcadonian Credit]]
+
+|label10       = Religion
+|data10        = None
+
+|label11      = Homeworld
+|data11       = [[Hydros]]
+
+|label12       = Colonies
+|data12        = [[Vargas]], [[Leticia]], [[Salacia]]
+
+}}
+
+==History==
+
+==Government==
+Unified Imperial Government running under a Democratic Socialism system.
+
+==Economy==
+Free Market Capitalism with heavy regulation. Government provides essential services
+
+==Military==
+Compared to other imperialistic societies, The Arcadonian Empire maintains a larger than average military. The main reason for this is to allow them to fulfill their nations goal of colonizing and protecting the oceans of the galaxy. Although the second most reason is to protect the water on their planets since large amounts free-standing liquid water is a rarity in the galaxy and since their species requires it to live, they feel they must protect it at all costs.
+===Defence===
+Defence is provided by the navy. The Arcadonian Empire utilize Ground-to-Orbit and Orbital Cannons to protect themselves
+
+==Territory==
+
+==Society==
+In the Arcadonian Empire they put a heavy emphasis on the scientific fields, the society wanting to advance as fast as possible so they can travel to the stars and colonize other worlds with completely different ocean ecosystems. Being a society who was born in the waters, the Ki'Jan are a society which does everything possible to ensure that the oceans are safe and clean for use. If they find an ocean being treated poorly, the society tends to get angry and will do everything in their attempt to help the ocean, even if it means declaring war.
+
+
+
+[[Category:Factions]] <!--Place Content Above This Line-->
+[[Category:Arcadonian Empire Pages]]

@@ -1,0 +1,21 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Anari.jpg]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = [[Domain]]
+|data1        = [[Feron]]
+
+|label2       = Classification
+|data2        = Mammal
+
+|label3       = Lifespan
+|data3        = Unknown
+}}
+
+[[Category:Anarian Races]] <!--Place Content Above This Line-->

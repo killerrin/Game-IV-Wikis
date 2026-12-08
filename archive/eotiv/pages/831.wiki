@@ -1,0 +1,19 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Zarlzel.jpg|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Planet Type
+|data1        = Terrestrial
+
+|label2       = Allegiance
+|data2        = [[Crescanian Confederacy (C.C) | Crescanian Confederacy]]
+}}
+Zarlzel is an icy world located within deep [[Crescanian Confederacy (C.C)|Crescanian]] space and is one of Crescania's oldest colonies. The world is mostly enveloped by massive blizzards that often grow to global scales, and has little support for great amounts of flora, which has caused life on this planet to evolve to be tough and mainly predatory. Even though it is too cold even for the Croiz to live comfortably, it was recognized as having strategical and economical value, as Zarlzel's soil contains very high amounts of natural gas, iron, silver and gold. It is nowadays also a large base for Crescanian fleet, further securing Crescanian dominance in the sector.
+
+[[Category:Crescania Pages]]

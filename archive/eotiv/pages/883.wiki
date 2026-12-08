@@ -1,0 +1,38 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:YumiHoshira.png|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Allegiance
+|data1        = [[Unanian Empire (U.E)]]
+
+|label2       = Race
+|data2        = [[Artificial Intelligence#Personal AI's|Artificial Intelligence]]
+
+|label3       = Gender
+|data3        = Female
+
+|label4       = Born
+|data4        = 2858[[Galactic Calendar|G.C]] (8)
+
+|label5       = Profession
+|data5        = Student
+}}
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = Family
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Biological Partner
+|data1        = [[Emi Kyon]] (Deceased)
+
+|label2       = Unofficial Mother
+|data2        = [[Kelly Hoshira]]
+}}

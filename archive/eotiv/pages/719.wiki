@@ -1,0 +1,30 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Mars.png|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Planet Type
+|data1        = Terrestrial
+
+|label2       = Allegiance
+|data2        = [[United Systems Commonwealth (U.S.C)]] (Formerly [[United Sol Government|U.S.G]])
+
+|label3       = Population
+|data3        = 0 (6 Billion before [[Silonic Invasion]])
+
+|label4       = Racial Percentile
+|data4        = N/A (Formerly 100% [[Human]])
+
+|label5       = Capital City
+|data5        = [[New Hope]]
+
+|label6       = Major Cities
+|data6        = [[New Hope]]
+}}
+
+[[Category:Celestial Bodies]] <!--Place Content Above This Line-->

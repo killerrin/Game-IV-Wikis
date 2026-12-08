@@ -1,0 +1,28 @@
+site_name: Game IV Wiki Archives
+docs_dir: .wiki-preview/docs
+site_dir: .wiki-preview/site
+dev_addr: 127.0.0.1:8000
+use_directory_urls: false
+theme:
+  name: mkdocs
+  navigation_depth: 1
+nav:
+  - Archive: index.md
+  - Wiki Hub: home/index.md
+  - Empires of the IV: eotiv/index.md
+  - Frontier - The Void: fotv/index.md
+  - Conversion report: conversion-report.md
+plugins:
+  - search
+markdown_extensions:
+  - attr_list
+  - md_in_html
+  - sane_lists
+extra_css:
+  - archive.css
+validation:
+  nav:
+    omitted_files: ignore
+  links:
+    not_found: warn
+    anchors: ignore

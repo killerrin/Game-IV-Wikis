@@ -1,0 +1,3 @@
+To add to the category Silonic Characters, insert the text: <nowiki>[[Category:Silonic Animals]] <!--Place Content Above This Line--></nowiki> at the bottom of your page
+
+[[Category:Silonic Pages|Animals]] <!--Place Content Above This Line-->

@@ -1,0 +1,37 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Rendhilo.jpg]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Allegiance
+|data1        = [[Unani Empire (U.E)]]
+
+|label3       = Race
+|data3        = [[Artificial Intelligence#Personal AI's|Artificial Intelligence]]
+
+|label4       = Gender
+|data4        = Male
+
+|label5       = Born
+|data5        = 2829[[Galactic Calendar|G.C]] ({{Age|2829}})
+
+|label6       = Profession
+|data6        = [[Radient Garden]] Scientist (2864[[Galactic Calendar|G.C]]-Current)
+}}
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = Family
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Biological Partner
+|data1        = [[Hi'lo Joom]]
+}}
+
+[[Category:Characters (Unanian)]]

@@ -1,0 +1,55 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[image:Brother Jerrod Bakker.jpg|thumb]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Race
+|data1        = Super Human (Crusader)
+
+|label2       = Age
+|data2        = 118
+
+|label3       = Gender
+|data3        = Male
+
+|label4       = Profession
+|data4        = Crusader Squire
+
+|label5       =Chapter
+|data5        =Crimson Seraphs
+
+|label6       = Class
+|data6        = Scout, Sniper Assassin
+}}
+Brother Bakker is a Scout of the Crimson Seraphs, and an Accomplished Sniper and Stealth expert. His prowess gained him a spot within the Dread Wing of the New Covenant Special Forces.
+
+
+==Description==
+Jerrod has has cropped Light Brown hair and Blue eyes. He has a defined jaw and a small scar under his left eye. He stands at around 6" 10' on the shorter side of Crusaders, while still tall to most others especially normal Humans. He has the Physique appropriate to his skills, and all the advantages of Crusader Anatomy.
+
+
+===Armor Description===
+Typically his Scout Armor is a Mixture of Ceramic Armors and Titanium, making it much lighter than full Crusader power armor, as it is not power armor but armor Plating. The Armor contains a cloaking system, while not extremely advanced it is extremely useful in field operations and positioning for sniping, and more than sufficient in stealth operations. His armor is typically crimson red with the symbol of his chapter on one of his pauldrons, and he has a cloak for concealing himself among foliage when not depending on his cloaking system. Withing the Dread Wing his Armor is replaced with an equivalent recolored for the Dread Wing.
+
+
+====Equipment====
+
+*SR-45S w/ Variable Ammuntion and Multi-Spectrum Scope and Mind-Link
+*Fury Bombs or Krak Grenades for Sabotage
+*Needle Pistol, for quick kills at close range
+*Crusader Standard Issue Combat Knife
+*HFS Cloak - Standard Issue for Scouts for use in tandem with traditional stealth training and techniques
+
+===Personality===
+Jerrod is not an easy person to figure out, as he doesn't make much more than facial expressions apparent due to the fact he is actually mute. Only the Brother Ordained Charon knows him best, but that is only because he has peered into his mind, and communicates with him through that medium. Jerrod can be snarky and serious at times though his snark is left to his own thoughts, that the group only ever hears if Charon mind links the squad during operations.
+
+==History==
+ In Progress
+
+[[Category:New Covenant pages]] <!--Place Content Above This Line-->
+[[Category:New Covenant Characters]] <!--Place Content Above This Line-->

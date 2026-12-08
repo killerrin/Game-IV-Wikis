@@ -1,0 +1,28 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Cusorea.jpg|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Planet Type
+|data1        = Terrestrial
+
+|label2       = Allegiance
+|data2        = [[Crescanian Confederacy (C.C)]]
+
+|label3       = Population
+|data3        = 29.8 Billion
+
+|label4       = Racial Percentile
+|data4        = 88.1% [[Croiz]]<br />3.92% [[Kerackian]]<br />2.134% [[Aascanan]]<br />2.1% [[Salchissan]]<br />1.746% [[Haká]]<br />1.34% [[Ventus]]<br />0.66% [[Human]]
+
+|label5       = Capital City
+|data5        = [[Scakazie]]
+
+|label6       = Major Cities
+|data6        = [[Scakazie]], [[Kelshin]], [[Setta]], [[Grazá]], [[Késa]], [[Nez Aro]], [[Villanueva]], [[Kirsinan]]
+}}

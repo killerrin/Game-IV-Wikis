@@ -1,0 +1,3 @@
+To include in category, include <nowiki>[[Category:Vindari Hierarchy Pages]]</nowiki> in the article
+
+[[Category:Empire Pages]]

@@ -1,0 +1,69 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Centaurus.jpg]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Player
+|data1        = DARKLORDSHATNER
+
+|label2       = Leaders
+|data2        = [[Emperor Baldwin VI]]
+
+|label3       = Species
+|data3        = [[Human]], [[Dryadales]]
+
+|label4       = Inclination
+|data4        = --To Be Determined--
+
+|label5       = Population
+|data5        = 28 Billion Humans, 12 Billion Dryadales
+
+|label6       = Government
+|data6        = Constitutional Monarchy
+
+|label7       = Religion
+|data7        = Various Religions
+
+|label8       = Currency
+|data8        = Imperialis Libras (Imperial Pound)
+
+|label9       = Primary Languages
+|data9        = English Latin
+
+|label10       = Home World
+|data10        = [[Centaurus]]
+
+|label11       = Core Planets
+|data11        = [[Centaurus]] Elyssia Dartanyun Nova Europa Tolonius VII Celticia
+
+|label12       = Organizational Alliance
+|data12        = --To Be Determined--
+
+|label13       = Trade Agreements
+|data13        = --To Be Determined--
+
+|label14       = Motto
+|data14        = victores semper
+}}
+
+The Imperium of Romulus is a Aristocratic Constitutional Monarchy. The Imperium of Romulus is ending its centuries of isolation, and once again turning its attention to galactic affairs. Not much is known of the Imperium's past between the Fall of Earth and the first founding of the Imperium under Romulus I. Under [[Romulus I]] and the last 17 Emperor's, the Imperium has grown from a small independent colony to an empire encompassing 178 worlds and two species. The people of the Imperium have a strong sense of collective honour and duty towards the empire and less individualism than other empires. With its strong military, economic strength and willingness to use whatever means necessary to keep the Imperium safe and gain glory for the empire, the Imperium has proven itself to be a force to be reckoned with. The Imperium is an interesting amalgamation of the Old Earth cultures and values of the Roman Empire and Imperial Russia, along with a strong sense of superiority over the other empires. Years ago the Imperium encountered a peaceful race of an elven race called the [[Dryadales]]. They were subsequently conquered and enslaved by the superior forces of the Imperium, where to this day they toil and work without rest for the Imperiums citizens. The [[Croiz]] have found this starkingly similar to their history with past races, but despises the Imperium's sense of superiority.
+
+== History ==
+
+== Culture ==
+
+== Society ==
+
+== Military ==
+
+== Territory ==
+
+== Technology ==
+ 
+
+[[Category:Empires]] <!--Place Content Above This Line-->

@@ -1,0 +1,32 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Kekoti.jpg|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = [[Domain]]
+|data1        = [[Ramadas]]
+
+|label2       = Classification
+|data2        = Insectoid
+
+|label3       = Lifespan
+|data3        = Maximum lifespan unknown; average Kekoti lives for circa 50 years before being killed
+
+|label4       = Height (average)
+|data4        = 280cm (male) 200cm (female)
+
+|label5       = Weight (average)
+|data5        = 450kg (male) 230kg (female)
+}} "They are monsters. Ruthless, relentless, violent and cruel beyond words."
+-Dr. William Hawke, Commonwealth xenobiologist.
+
+The Kekoti are a large insectoid species native to the planet of [[Quarli]]. They are the only native species of the [[The Oraka Dominion (T.O.D)|Oraka Dominion]]. The Kekoti are known for being very aggressive and extremely hostile towards every species in the known galaxy. Their culture is largely based on slavery, domination and war. The males are tall, heavily armoured and the most aggressive of the genders. They make up the entirety of the army, and their only role in the species is to kill and to fertilize eggs. The females are smaller, with much thinner shells, and are not nearly as aggressive or dangerous. Their role is to lay eggs and feed the young.
+
+Kekoti are unlike other insect species in that they do not have queens, and the males are larger than the females. Neither do they work in any kind of hive mind, but all work individually towards their own goals. They also do not have mandibles, but have similar jaw structures like the ones of most species, and can therefore speak languages which most species can pronounce. They are also counted as the largest sentient species in the galaxy, normally reaching up to a height equal to the [[Jinkou]], but appears to grow throughout their entire lives, with [[Qa'ran the Red]] being the oldest and largest at an age of 223 and a height of 6,5 metres. It is unknown how large a Kekoti can become, as their maximal lifespan is also unknown.
+
+[[Category: Species]] <!--Place Content Above This Line-->

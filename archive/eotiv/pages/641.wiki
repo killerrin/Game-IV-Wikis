@@ -1,0 +1,32 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Azua.jpg|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Planet Type
+|data1        = Terrestrial
+
+|label2       = Allegiance
+|data2        = [[Kaveni Empire (K.E.E) | Kaveni Empire]]
+
+|label3       = Population
+|data3        = 8.1 Billion
+
+|label4       = Racial Percentile
+|data4        = 99.5% [[Kaveni]] <br /> 0.5% [[Croiz]]
+
+|label5       = Capital City
+|data5        = [[...]]
+
+|label6       = Major Cities
+|data6        = [[New Yama]]
+}}
+The planet Azua is located in the [[Sula system]]
+
+[[Category:Kaveni Empire Locations]]
+[[Category:Celestial Bodies]]

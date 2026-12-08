@@ -1,0 +1,3 @@
+To add to the category Unanian Cities, insert the text: <nowiki>[[Category:Unanian Cities]] <!--Place Content Above This Line--></nowiki> at the bottom of your page
+
+[[Category:Unani Pages|Cities]] <!--Place Content Above This Line-->

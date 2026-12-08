@@ -1,0 +1,35 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Sal'Dero.png|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Planet Type
+|data1        = Terrestrial
+
+|label2       = Allegiance
+|data2        = {{Empire|U.E}}
+
+|label3       = Founded
+|data3        = 1132{{GalacticCalendar}} (pre-insurrection)
+2232[[Galactic Calendar|G.C]] (post-insurrection)
+
+|label4       = Population
+|data4        = 6 Billion
+
+|label5       = Racial Percentile
+|data5        = 75% [[Fe'Juk]]<br />23.999% [[Human]]<br />1% [[Ventus]]<br />0.001% [[Saxcanae]]
+
+|label6       = Capital City
+|data6        = -To Be Determined-
+
+|label7       = Major Cities
+|data7        = -To Be Determined-
+}}
+
+[[Category:Celestial Bodies (Unanian)]] <!--Place Content Above This Line-->
+[[Category:Celestial Bodies]] <!--Place Content Above This Line-->

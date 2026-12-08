@@ -1,0 +1,18 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Samaritan Light Tank.jpg|200x250px]]
+
+
+}}
+An older economic model of tank, it has a very powerful engine and is capable of great speeds. It however is lightly armored and is really only capable of protecting against standard infantry firearms. It however is perfect for urban warfare where enclosed cities and small streets  al least prevent heavier weapons from being brought by the enemies and its weapons can be used for street sweeping.
+
+== Usable Weapons ==
+* Heavy Lance
+* Auto Cannon
+* Heavy Flamer
+* Multi-Laser
+* Multi-Fury

@@ -1,0 +1,28 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = 
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Race
+|data1        = Human
+
+|label2       = Age
+|data2        = 102 (+1000 Warp Years)
+
+|label3       = Gender
+|data3        = Male
+
+|label4       = Rank
+|data4        = Pope
+
+|label5       = Class
+|data5        = High Magus Psyker
+}}
+
+[[Category:New Covenant pages]] <!--Place Content Above This Line-->
+[[Category:New Covenant Characters]] <!--Place Content Above This Line-->

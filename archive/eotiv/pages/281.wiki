@@ -1,0 +1,36 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Sie'umJero.jpg]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Allegiance
+|data1        = [[Unani Empire (U.E)]]
+
+|label3       = Race
+|data3        = [[Fe'Juk]]
+
+|label4       = Gender
+|data4        = Male
+
+|label5       = Born
+|data5        = 2825[[Galactic Calendar|G.C]] ({{Age|2825}})
+
+|label6       = Profession
+|data6        = Director of Fe'Juk Scientists Association
+}}
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = Family
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = AI
+|data1        = 
+}}
+[[Category:Characters (Unanian)]]

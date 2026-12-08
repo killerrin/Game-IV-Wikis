@@ -1,0 +1,38 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:CCW]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Duration
+|data1        = September 9 2861 - August 15 2865[[Galactic Calendar | G.C]] (3yrs 11m 6d)
+
+|label2       = Participants
+|data2        = [[Crescanian Confederacy (C.C) | Crescanian Confederacy]], [[The Kingdom of Edolas (T.K.O.E) | Kingdom of Edolas]], [[Unani Empire (U.E) | Unani Empire]], Crescanian Liberation Army
+
+|label3       = Position
+|data3        = [[Cusorea]], [[Keracka]], [[Aascan]], [[Éberség]], [[Zarlzel]] and 30 other Crescanian worlds, as well as several uncharted and unnamed asteroids and worlds.
+
+|label4       = Outcome
+|data4        = Crescanian government victory, destruction of the Crescanian Liberation Army, CLA leader Tasí Tayect driven into exile
+
+|label5       = Casualties
+|data5        = Crescanian Confederacy: 5,600 dead, 13,200 wounded, 47 captured
+Kingdom of Edolas: 17 dead, 6 wounded
+
+Unani Empire: 28 dead, 39 wounded
+
+CLA: 1,6 million dead, 500,000 wounded, 1,200 captured
+
+}}
+
+The Crescanian Civil War was a an armed conflict that raged across the majority of the [[Crescanian Confederacy (C.C) | Crescanian Confederacy]] between 2861 and 2865 [[Galactic Calendar | G.C]]. The conflict started when former Crescanian military commander [[Tasí Tayect]] managed to break a power of 2,4 million soldiers from the Crescanian military, forming the Crescanian Liberation Army, and launched attacks on several government colonies simultaneously. The goal of the rebellion was to overthrow the [[Gu'ush]], who was branded a warmongering tyrant by the CLA, and thus end the Vaisk dynasty and replacing it with a Tayect dynasty with Tasí Tayect taking the throne. The rebel force could however simply not contend with the overwhelming numbers, resources and firepower of the government forces along with its allies. 
+
+The CLA aimed at growing their numbers by at least ten times by establishing hidden bases in the territories of the Crescanian Confederacy, the [[Unani Empire (U.E) | Unani Empire]] and the [[The Kingdom of Edolas (T.K.O.E) | Kingdom of Edolas]] and from there enable troops to strike with surprise at their goals as well as feed anti-government propaganda into the respective empires' media streams by hijacking media channels. However, some of these bases were discovered in Edolasian territory, to which Edolas responded with sending teams of [[Brain Chargers]] to take out the rebels and gather further intelligence. The operations were successful, and the locations of the remaining bases were discovered, leading to the destruction of each one. With their bases destroyed and most of their forces wiped out, the CLA were all but defeated, and the Crescanian government has stated that the civil war has ended, and now they are simply hunting the remainders of the CLA, among them Tayect and his closest men.
+
+[[Category:Military Conflicts]] <!--Place Content Above This Line-->
+[[Category:Crescanian Confederacy Conflicts]] <!--Place Content Above This Line-->

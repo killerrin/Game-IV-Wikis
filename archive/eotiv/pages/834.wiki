@@ -1,0 +1,29 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Ja'far.jpg|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Allegiance
+|data1        = [[No Name]]
+
+|label3       = Race
+|data3        = [[Ventus]]
+
+|label4       = Gender
+|data4        = Male
+
+|label5       = Born
+|data5        = 1970[[BDW/ADW|ADW]] (30)
+
+|label6       = Profession
+|data6        = Assassin/Spy (1990[[ADW/BDW|ADW]]-Current)
+}}
+
+[[Category:Edolas Characters]]
+[[Category:Edolas Pages]]
+[[Category:Characters (Independent Systems)]]

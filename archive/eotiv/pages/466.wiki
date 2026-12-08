@@ -1,0 +1,28 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Vido.jpg]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Allegiance
+|data1        = [[Kingdom of Nh'Koseni (K.O.N) | Kingdom of Nh'Koseni]]
+
+|label3       = Race
+|data3        = [[Iko]]
+
+|label4       = Gender
+|data4        = Male
+
+|label5       = Born
+|data5        = 2830[[Galactic Calendar|G.C]] (35)
+
+|label6       = Profession
+|data6        = King (2853[[Galactic Calendar|G.C]]-Current)
+}}
+
+[[Category:Kingdom of Nh'Koseni Characters]] <!--Place Content Above This Line-->
+Aerilan Vido is the current king of the [[Kingdom of Nh'Koseni (K.O.N) | Kingdom of Nh'Koseni]] as Vido IX, and the seventh king of the Aerilan dynasty. He is known to be a man with a very strong personality and even stronger ambitions. At heart he is kind and caring of those around him, but he is also determined to see his kingdom rise to greater glory through galactic expansion, and he is unforgiving against anyone who attempts to hinder him by force. Vido tries hard to ensure his people is well, law is upheld, and people are treated with justice while at the same time keeping the kingdom's nobility from enriching themselves at the cost of the people. He is very much the opposite of the arrogant and selfish nobleman stereotype. This has made him loved by the people but hated by many of his own nobles.

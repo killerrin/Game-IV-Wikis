@@ -1,0 +1,18 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:UnanianMilitary.jpg|300px]]
+|imagewidth   = 300
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Current
+|data1        = [[Flynn Rivera]]
+
+|label2       = Second in Command
+|data2        = [[Erin Galia]]
+}}
+
+[[Category:Military (Unanian)|Fleet Master]] <!--Place Content Above This Line-->

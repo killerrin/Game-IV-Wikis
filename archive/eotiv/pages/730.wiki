@@ -1,0 +1,122 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:R.E.N.png|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+|label1       = Type
+|data1        = Outer-Space Naval Military Force
+
+|label2       = Allegiance
+|data2        = [[The Kingdom of Edolas (T.K.O.E)]]
+
+|label3       = Branch
+|data3        = [[Royal Edolas Military]]
+
+|label4       = Garrisons
+|data4        = [[Extalia]]<br />[[Exsphere]]<br />[[New Damascus]]<br />
+
+|label5       = Wars
+|data5        = [[Dark Brotherhood Wars]], [[First Shadow War]], [[Crescanian Civil War]], [[Requiem Wars]]
+
+|label6       = Commander
+|data6        = [[Shibungi|Supreme Commander Shibungi]]
+}}
+The Edolas Royal Navy is a branch of the Edolas Military responsible solely for naval operations; its roles include ship-to-ship combat, orbital bombardment, the deployment of fighters and bombers and the method of delivery for the Royal Edolas Army. The Edolas Royal Navy fields thousands of warships, most being able to carry fighters, dropships, ground troops and vehicles; and is among the most technologically advanced navies in the galaxy.
+
+==Background==
+
+The Royal Edolas Navy or R.E.N was created almost immediately after the ability to travel at sub-light speeds to the habitable worlds of Sylvarant, Tethe'alla, and Tenroujima were developed. Originally, it's purpose was to ensure safety from the threat of pirate attacks and [[The Dark Brotherhood|Dark Brotherhood]] assaults; but soon after, as Edoas developed [[Slipspace]] engines capable of traversing the galaxy, it's mission changed to mass exploration of nearby systems for colonisation and resources and to search the galaxy for other sentient life.
+
+The development of these ships were paralleled by the development of weapons for these ships, as the secret purpose of the navy was nothing other than to prepare for the inevitable arrival of the Demon King. Nearly all of the technologies were developed using blueprints left behind by the [[Anari]], but the blueprints were often incomplete; forcing Edolas scientists to 'fill in the gap' in regards to several examples of technologies such as the Slipspace Drive and the Baryon Cannon. Eventually, the R.E.N was built into a formidable naval force; still keeping its public mission, but always preparing for its secret one.
+
+==Warships of the R.E.N==
+
+===Corvettes===
+
+[[File:Black_Crow.JPG|thumb| Black Crow-Class Corvettes]]
+
+[[File:Shibih.jpg|thumb| Shibih-Class Stealth Corvettes]]
+
+[[File:Sleipnir.png|thumb| Sleipnir-Class Frigates]]
+
+[[File:Trident.png|thumb| Trident-Class Destroyers]]
+
+[[File:Kintetsu.jpg|thumb| Kintetsu-Class Cruisers]]
+
+[[File:Kuroyami.jpg|thumb| Kuroyami-Class Stealth Cruisers]]
+
+[[File:Genesis.jpg|thumb| Genesis-Class Battlecruisers]]
+
+[[File:Logres.jpeg|thumb| Logres-Class Battleships]]
+
+[[File:Indignation.png|thumb| Indignation-Class Super Battleships]]
+
+[[File:Behemoth.png|thumb|Behemoth-Class Carriers]]
+
+[[File:Bios.jpg|thumb| Bios-Class Supercarriers]]
+
+[[File:Umbra.jpg|thumb| Umbra-Class Dreadnoughts]]
+
+[[File:Septentrion.jpg|thumb| Septentrion-Class Super Dreadnoughts]]
+
+[[File:Etherion.png|thumb| Etherion-Class Ultra Dreadnought]]
+
+[[File:Hammer_of_Dawn.jpg|thumb| Hammer of Dawn-Class Orbital Bombardent/Defense Satellites]]
+
+[[File:ODR.jpg|thumb| Orbital Defence Railguns]]
+
+[[File:Damocles.png|thumb| Damocles-Class Orbital Devastation Satellites]]
+
+'''Black Crow-Class Corvettes'''
+
+'''Shibih-Class Stealth Corvettes'''
+
+===Frigates===
+
+'''Sleipnir-Class Frigates'''
+
+===Destroyers===
+
+'''Trident-Class Destroyers'''
+
+===Cruisers===
+
+'''Kintetsu-Class Cruisers'''
+
+'''Kuroyami-Class Stealth Cruisers'''
+
+===Battlecruisers===
+
+'''Genesis-Class Battlecruisers'''
+
+===Battleships===
+
+'''Logres-Class Battleships'''
+
+'''Indignation-Class Super Battleships'''
+
+===Carriers===
+
+'''Behemoth-Class Carriers'''
+
+'''Bios-Class Supercarriers'''
+
+===Dreadnoughts===
+
+'''Umbra-Class Dreadnoughts'''
+
+'''Septentrion-Class Super-Dreadnoughts'''
+
+'''Etherion-Class Ultra-Dreadnought'''
+
+===Space Stations===
+
+'''Hammer of Dawn-Class Orbital Bombardent/Defense Satellites'''
+
+'''Orbital Defence Railguns'''
+
+'''Damocles-Class Orbital Devastation Satellites'''

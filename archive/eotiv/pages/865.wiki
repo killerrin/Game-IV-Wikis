@@ -1,0 +1,37 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Ieno.jpg]]
+|imagewidth = 10
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Name
+|data1        = Ieno
+
+|label2       = Race
+|data2        = Angelic
+
+|label3       = Age
+|data3        = ~25,000 years
+
+|label4       = Gender
+|data4        = Male
+
+|label5       = Inclination
+|data5        = Light
+
+|label6       = Personality
+|data6        = Wrathful, unforgiving, and aggressive, but just, and polite to those whom treat him with respect. No sense of humour.
+
+|label7       = Title
+|data7        = Hand of Judgement
+
+|label8       = Main Weapon
+|data8        = Greatsword of light
+
+|label9       = Secondary Weapon
+|data9        = Fists
+}}

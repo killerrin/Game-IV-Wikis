@@ -1,0 +1,34 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Sylvarant.jpeg|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Planet Type
+|data1        = Terrestrial
+
+|label2       = Allegiance
+|data2        = [[The Kingdom of Edolas (T.K.O.E)]]
+
+|label3       = Population
+|data3        = 500 million
+
+|label4       = Racial Percentile
+|data4        = 80% [[Ventus]] <br /> 5% [[Human]]<br /> 10% [[Croiz]] <br /> 5% [[Fe'Juk]]
+
+|label5       = Capital City
+|data5        = [[Iselia]]
+
+|label6       = Major Cities
+|data6        = [[Asgard]], [[Luin]], [[Palmacosta]]
+
+}}
+
+
+[[Category:Edolas Pages]]  <!--Place Content Above This Line-->
+[[Category:Edolas Celestial Bodies]] <!--Place Content Above This Line-->
+[[Category:Celestial Bodies]] <!--Place Content Above This Line-->

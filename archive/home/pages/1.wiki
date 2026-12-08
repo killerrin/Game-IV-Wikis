@@ -1,0 +1,35 @@
+[[File:killerrinstudioslogo.png|link=http://www.killerrin.com|250px|center]]
+
+== Killerrin Studios - Wiki Hub ([[:Category:Wikis|All Wikis]])==
+
+=== Home ===
+{| class="wikitable"
+|-
+! [[wiki.killerrin.com|Wiki Hub]]
+|-
+| [[File:Wiki Hub logo.png|thumb|link=http://wiki.killerrin.com|center]] [http://wiki.killerrin.com wiki.killerrin.com]
+|-
+| [[wiki.killerrin.com|Details]]
+|}
+
+=== Universe Wikis ([[:Category:Universe Wikis|All Universe Wikis]])===
+
+{| class="wikitable"
+|-
+! [[eotiv.wiki.killerrin.com|Empires of the IV]] !! [[fotv.wiki.killerrin.com|Frontier - The Void]]
+|-
+| [[File:Eotiv logo.png|thumb|link=http://eotiv.wiki.killerrin.com|center]] [http://eotiv.wiki.killerrin.com eotiv.wiki.killerrin.com] || [[File:Fotv logo.png|thumb|link=http://fotv.wiki.killerrin.com|center]] [http://fotv.wiki.killerrin.com fotv.wiki.killerrin.com]
+|- 
+| [[eotiv.wiki.killerrin.com|Details]] || [[fotv.wiki.killerrin.com|Details]]
+|}
+
+=== Developer ([[:Category:Developer Wikis|All Developer Wikis]])===
+
+{| class="wikitable"
+|-
+! [[template.wiki.killerrin.com|Wiki Template]]
+|-
+| [[File:Template logo.png|thumb|link=http://template.wiki.killerrin.com|center]] [http://template.wiki.killerrin.com template.wiki.killerrin.com]
+|-
+| [[template.wiki.killerrin.com|Details]]
+|}

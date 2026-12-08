@@ -1,0 +1,52 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Ji'an.jpg]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Player
+|data1        = Ragez
+
+|label2       = Leaders
+|data2        = [[Akifusa Kurama]], [[Aiko Ashima]], [[Akihika Yotomo]], [[Jisar Gou]], [[Maka Shironeko]], [[Nagisa Katase]], [[Asuna Aeiji]], [[Kurusu Orimura]], [[Karyuudo Akatsuki]].
+
+|label3       = Species
+|data3        = [[Jinkou]], [[Vammar]], [[Tio'ca]]
+
+|label4       = Inclination
+|data4        = Light
+
+|label5       = Population
+|data5        = 14 billion
+
+|label6       = Government
+|data6        = Council republic
+
+|label7       = Religion
+|data7        = [[Followers of the Godess]]
+
+|label8       = Currency
+|data8        = None
+
+|label9       = Primary Languages
+|data9        = [[Jinkou Japanese]]
+
+|label10       = Home World
+|data10        = [[Ji'an]]
+
+|label11       = Core Planets
+|data11        = [[Ji'an]], [[Sorametsu]], [[Rorohama]], [[Zamishima]], [[Hoko]]
+
+|label12       = Organizational Alliance
+|data12        = [[Tio'ca Collective (T.C) | Tio'ca Collective]], [[Vammar Federation (V.F) | Vammar Federation]]
+
+|label13       = Trade Agreements
+|data13        = [[Tio'ca Collective (T.C) | Tio'ca Collective]], [[Vammar Federation (V.F) | Vammar Federation]]
+}}
+
+
+[[Category:Empires]] <!--Place Content Above This Line-->

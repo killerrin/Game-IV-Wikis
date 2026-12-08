@@ -1,0 +1,27 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Demon_King.png|400px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Allegiance
+|data1        = [[Requiem]]
+
+|label2       = Race
+|data2        = [[Ventus]]
+
+|label4       = Gender
+|data4        = Male
+
+|label5       = Born
+|data5        = 30[[BDW/ADW|BDW]] (2040)
+
+|label6       = Profession
+|data6        = Leader of Requiem (1[[ADW/BDW|BDW]]-Current)
+}}
+
+[[Category:Edolas Characters]] [[Category:Edolas Pages]]

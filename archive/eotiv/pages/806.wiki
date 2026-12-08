@@ -1,0 +1,60 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[image:Captain Lyons.jpg|thumb]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Race
+|data1        = Super Human (Crusader)
+
+|label2       = Age
+|data2        = 125
+
+|label3       = Gender
+|data3        = Male
+
+|label4       = Profession
+|data4        = Crusader Captain
+
+|label5       =Chapter
+|data5        =Night Angels
+
+|label6       = Class
+|data6        = Tactical Crusader, Crusader Pilot/Driver
+}}
+Regis Lyons is a  Commander and accomplished soldier, and rather young for a Commander within his Chapter. He currently serves within the [[Dread Wing]], having been selected for his exceptional skill as a marksmen with his Javelin as well as his tactical expertise. He saw service in Dread wing towards the end of the 500 year war against Caesar's forces,now however he is being deployed with his squad to New Israel for currently unknown reasons.
+
+
+==Description==
+Regis Lyons is young Crusader, he is around 7' flat in height and muscled like any Crusader. He has a fair complexion, and a deep Yellow Blonde hair and Emerald green eyes. His strong Jaw gives him the look of a natural leader, and he is clean cut and shaven. He has additional modifications beyond a normal Crusader, having an Adamantium infused Skeleton, and micro fiber reinforced musculature. 
+
+
+===Armor Description===
+His Standard Armor is Purple and Gold and has the markings of his rank, he also has Purity seals on his armor and weapons. This is the armor he wears within his own Chapter of Crusaders, however in the Dread wing his armor is replaced with Black Power armor with a Silver colored Left Pauldron and Arm, only the Right Pauldron retains his Chapters Insignia. 
+
+====Equipment====
+Being specialized as a Tactical Crusader, he has a large Selection of equipment he is trained for however he usually only uses the following.
+*Javelin Laser Rifle "Hyperion" Model
+*Adamantium Mantle, a Cape made of Adamantium Fibers, drastically increases protection from weapons fire and other attacks.
+*Frag and Krak Grenades
+*Officers Relic Chainsword
+*Lance Pistol
+*Optional Jump Pack
+
+He may equip other weapons as well, for differing operations, but he usually prefers His Javelin Battle Rifle.
+
+===Personality===
+Regis is a tough and sympathetic person, he can be very warm and sociable as a person, when on the field though he is an inspiring personality who is able to get people to follow him. He shows extreme bravery in difficult situations, and maintains his strength of moral fiber and faith even after witnessing terrible horrors that would break a lesser man, and he even retains his kindness instead of succumbing to the the hardening personalities most Crusaders have.
+
+==History==
+Regis Lyons came from the Noble Lyons Family of New Jordan, a world consumed by Demonic forces of the Warp in the 500 Year War against Caesars Legions, and was a notably intelligent,and charismatic child. He was picked by the Night Angels Chapter, and the Noble Family was Honored to have their Youngest join the esteemed Chapter. He was trained on the Night Angels Chapter World Fordreg III, a World known for its strange Biosphere and its Eternal Night. As he was trained in the Grounds near the Chapters Fortress, and was found to be an exceptional leader among his young peers, making friends quickly and helping his fellow youths in their training. He impressed many and was found to be correctly selected as his genes would suffice for melding with the Chapter Gene-Seed.
+
+He developed as a young man and survived his transformation into a Crusader, where he then pass training and mental conditioning and became a Squire Chapter Scout. He quickly graduated after only 5 years as a Scout for the Chapter and Earned his Armor to become a full Battle Brother at only the Age of 35, a record within the Chapter. His Graduation however was met with Tragedy as the War with Caesar Began and the New Covenant had reentered into the Warp Dimension of their Origin. This war would lead to him attaining the rank of a Captain within the Chapter, and eventually his Service within the [[Dread Wing]].
+
+
+[[Category:New Covenant pages]] <!--Place Content Above This Line-->
+[[Category:New Covenant Characters]] <!--Place Content Above This Line-->

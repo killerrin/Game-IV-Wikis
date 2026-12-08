@@ -1,0 +1,58 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Elevator15Novel.png|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Published
+|data1        = 2014
+
+|label2       = Author
+|data2        = Andrew Godfroy
+}}
+
+==Factions==
+* {{Empire|U.E}}
+* {{Empire|N.E}}
+
+==Locations==
+===Star Systems===
+* [[Kalia System]]
+
+===Planets===
+* [[Tyril]]
+
+===Cities===
+* [[Academian Islands]]
+* [[AIocity]]
+
+===Places===
+* [[Elevator 15]]
+* [[Academian Islands]] [[Enforcement HQ]]
+
+==Organizations==
+* [[Academian Islands]] [[Enforcement]]
+
+==Characters==
+===Biological===
+* [[Kaiden Younge]]
+* [[Sophia Younge]]
+* [[Damien Younge]]
+* [[Piero Lemary]]
+* [[Lynx Garim]]
+* [[Za'keem Garim]]
+* [[Emily Waveryn]]
+* [[Tor’eem Jar]]
+
+=== Artificial===
+* [[Theo Younge]]
+* [[Carrie Younge]]
+* [[Art Younge]]
+* [[Eva]]
+
+[[Category:Expanded Universe]]
+[[Category:Books]]

@@ -1,0 +1,25 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Raider All Terrain Assault Vehicle.jpg|200x250px]]
+
+}}
+The Raider is a light vehicle used by the Guard as a reconnaissance and fast attack vehicle, it is used in light engagements and scouting, as well as urban warfare, It's heavier variant can equip heavy weapons such as twin-linked Laser cannons and Twin linked auto cannons, which can turn it into a light tank or vehicle hunter.
+
+It sees common use in patrols and scouting, and can be dropped off from dropships. It can have a crew of three, driver, passenger and gunner.
+
+== Equipment ==
+It can equip one of the following as its weapons
+* Heavy Flamer
+* Grenade Launcher
+* Heavy Lance Gun
+* Twin Linked Plasma Guns
+
+The Heavier Variant can equip the following
+* Twin Linked Laser Cannons
+* Twin Linked Auto Cannons
+
+[[File:Raider All Terrain Assault Vehicle Heavy Version.jpg|200x250px]]

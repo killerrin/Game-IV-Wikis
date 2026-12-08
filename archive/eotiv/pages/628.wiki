@@ -1,0 +1,29 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Cargeffians.jpg]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = [[Domain]]
+|data1        = Unknown
+
+|label2       = Classification
+|data2        = Mammal (Primate)
+
+|label3       = Lifespan
+|data3        = Unknown
+
+|label4       = Height (average)
+|data4        = 260cm (male) 240cm (female)
+
+|label5       = Weight (average)
+|data5        = 600kg (male) 470kg (female)
+}} The Cargeffians were a large, bipedal mammal species native to the lush garden world of [[Cargeffi]]. They lived in a very simple tribal society, with most cultures based on aggression and domination. They were discovered by the [[Croiz]] in 2861 [[Galactic Calendar|G.C]]. At first contact by a Croiz scouting party, the Cargeffians turned aggressive and demanded the Croiz to submit to their local clan chief. Being proud as their race were, the Croiz refused, and were consequently slaughtered by the Cargeffian tribesmen. In the resulting [[Crescanian Confederacy (C.C)|Crescanian]] invasion only four days later, the Cargeffians were driven to complete extinction after a six-month war of extermination.
+
+No concrete data was ever gathered about the Cargeffians, but they were described by Crescanian [[Hano ki Kalatenu da Crescaniei|HKC]] soldiers as large mammals with thick, gray hide, two arms, two legs, two eyes and a large mouth with four sharp fangs and dozens of crunching teeth, showing that they were most likely an omnivorous species. Crescanian medical reports tell of some bire marks on soldiers who lost parts of their armour in battle and were then bitten by a Cargeffian. These wounds were almost immediately infected, hinting that the Cargeffians had a large bacterial fauna in their saliva, as other wounds were not infected nearly as fast. 90% of these infections ended in death for the afflicted victim, as Crescanian medicine had not developed any means to combat this alien bacteria. This bacteria is still a problem for the Croiz who have now colonized Cargeffi, but not nearly in the same extent as when the Cargeffians were in existence.
+
+[[Category: Species]] <!--Place Content Above This Line-->

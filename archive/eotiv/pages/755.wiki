@@ -1,0 +1,41 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Blackmountain-emblem.jpg|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Trades
+|data1        = Arms manufacturing, armor manufacturing, hired guns, private security, smuggling, drug manufacturing, slave trafficking, hazard containment, assassination
+
+|label2       = Allegiance
+|data2        = Money
+
+|label3       = Founder
+|data3        = Selalom Marrack
+
+|label4       = Founded
+|data4        = 2823 [[Galactic Calendar | G.C]]
+
+|label5       = Size
+|data5        = 10,000 operatives, 350,000 employees
+
+}} ''"With all my years of experience in this business, there's one good advice I can give you: don't mess with Blackmountain. You'd be surprised at how much they really know about you." -Xarxes Viocola''
+
+Blackmountain Industries a privately funded [[Salchissan]] armor and arms manufacturer, security company and mercenary corporation, created in 2823 by billionaire Selalom Marrack, and has its main base of operations in the city of Kermaro on [[Salchissa]]. 51% of the company is currently owned by Vejarek Marrack, the grandson of Selalom Marrack, with the remaining 49% owned by various shareholders. It is officially under the complete control of the Crescanian government, but like most corporations like them, Blackmountain acts very independently from Crescanian influence, and even conduct in operations classed as illegal in Crescanian space. It is the by far largest and most powerful Salchissan mercenary company, with over 360,000 employees, 10,000 of them being soldiers, guards and agents. It deals in just about any sort of business, be it smuggling, trafficking, guard duty or counter-terrorism. Blackmountain soldiers are the most numerous and among the best trained among all the mercenary companies, making them a real military force within itself, even though it is still more or less in the [[Crescanian Confederacy (C.C)|Crescanian]] Government's leash. Blackmountain is well-known for being quick and efficient in their work, and has such gotten the most attention from the government as well as private contractors. Blackmountain soldiers are the most commonly seen mercenary in the Crescanian military.
+
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|Blackmountain Industries mercenaries}}}
+
+|image        = [[File:Blackmountain.jpg|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+}}
+
+[[Category:Corporations]] <!--Place Content Above This Line-->

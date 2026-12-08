@@ -1,0 +1,21 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = City Type
+|data1        = Twin city
+
+|label2       = Founded by
+|data2        = [[Kaveni Empire (K.E.E) | Kaveni Empire]]
+
+|label3       = Allegiance
+|data3        = [[Kaveni Empire (K.E.E) | Kaveni Empire]]
+}}
+The city of New Yama is named after the ancient city of [[Yama]].
+
+The cities of New Yama and [[Hirea]] were both attacked during the [[Requiem raid of Hoa]]
+
+[[Category:Kaveni Empire Locations]]

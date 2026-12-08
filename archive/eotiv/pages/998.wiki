@@ -1,0 +1,69 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:KevinRoss.png|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Allegiance
+|data1        = [[Unanian Empire (U.E)]]
+
+|label3       = Race
+|data3        = [[Human#Unanian Humans|Human]]
+
+|label4       = Gender
+|data4        = Male
+
+|label5       = Born
+|data5        = 2837[[Galactic Calendar|G.C]] ({{Age|2837}})
+
+|label6       = Homeworld
+|data6        = [[Hihnorac]] Space Station
+
+|label7       = Profession
+|data7        = [[MIDAF Xulu]] (2866[[Galactic Calendar|G.C]]-Current)
+
+|label8       = Unatro Classification
+|data8        = [[Electromaster]]
+}}
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = Family
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = AI
+|data1        = [[Tony Ross]]
+}}
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = Stars Without Numbers Rollplay
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Character Sheet
+|data1        = [https://docs.google.com/spreadsheets/d/1OV4-zH6_0mRpSOcSLN_z_ItlTmXzGIj4iIpvgZLoXUU/edit#gid=1442651286 Google Docs]
+}}
+
+== Backstory ==
+
+Kevin Ross was born on [[Hihnorac]]. He did not have many friends, as he mostly kept to himself. At the age of 17, he moved to a nearby orbital station in search of work. During this time, Kevin developed an interest in weaponry and [[MIDAF]]. Five years later, he enlisted into the MIDAF academy, where he spent the next four years expanding his knowledge of weapons, tactics, and proper firing methods. After graduating from the academy, he stayed at home for another 3 months before enlisting into [[MIDAF]].
+
+==Appearance==
+
+Male, 5'8'', 90Kg
+
+Green Eyes, Black Hair
+
+Medium-length hair parted to the side
+
+Goatee
+
+Casual Wear: White pants with a black shirt with blue stripes
+
+[[Category:Characters (Unanian)]]

@@ -1,0 +1,24 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Aquamaster .jpg]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Element
+|data1        = Water
+}}
+
+The Aquamaster is the third-most common of the Unatro classifications, accounting for a little under a quarter of the Unatro Classified populace. The Aquamasters abilities revolve around the manipulation of moisture in the air to gather large quantities of liquid which can be used in a variety of ways.
+
+==Abilities==
+*Aqua Manipulation - The user can manipulate liquid to create any kind of simple or complex object they wish which they can throw around or manipulate as needed.
+*Aqua Wall - The user can create a wall of liquid which they can use to lessen or stop harm to themselves or others.
+
+==Military Abilities==
+*Aqua Vortex - Aquamasters can summon a small, yet strong vortex of liquid which can suck people or objects into its core.
+
+[[Category:Unatro Classifications]]

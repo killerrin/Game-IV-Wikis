@@ -1,0 +1,19 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Aascan.png|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Planet Type
+|data1        = Terrestrial
+
+|label2       = Allegiance
+|data2        = [[Crescanian Confederacy (C.C) | Crescanian Confederacy]]
+}}
+
+[[Category:Crescania Pages]]
+Aascan, or H'rán'mrák'hà, is the homeworld of the [[Aascanan | Aascanans]] and a colony of the [[Crescanian Confederacy (C.C) | Crescanian Confederacy]]. It is a relatively cold garden world with degrees lying only a few degrees beneath average [[Earth]] temperature. It is made up of 64% water and has a single enormous continent. It is one of Crescania's older colonies and is a very popular destination for Croiz tourists, as the planet is well-known to have a comfortably chilly climate for Croiz but lacks the countless dangers that the Croiz homeworld [[Cusorea]] has, like giant predators. The planet is also known to hold enormous amounts of natural gases as well as large quantities of iron and copper ore, making the planet also a valuable source of strategic resources.

@@ -1,0 +1,29 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:K-9.jpg|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Type
+|data1        = [[Plasma Weaponry | Plasma rifle]]
+
+|label2       = Place of Origin
+|data2        = [[Crescanian Confederacy (C.C) | Crescanian Confederacy]]
+
+|label3       = Used by
+|data3        = [[Crescanian Confederacy (C.C) | Crescanian Confederacy]]
+
+|label4       = In service
+|data4        = 2856[[Galactic Calendar | G.C]]-present
+
+|label5       = Designed
+|data5        = 2855[[Galactic Calendar | G.C]]
+
+|label6       = Numbers built
+|data6        = Classified
+
+}} The K-9 Assault Rifle is the weapon of choice for the Crescanian [[Legionnaires]], and is known to be a very modifiable weapon, with all interchangeable parts coloured black, and all of which can easily be switched out even in the middle of battle. It uses the standard Crescanian plasma capsule magazine, holding room for 100 capsules, and it also uses the standard [[Nogava reactor]]. The rifle is popularly called a "Bulldog" by Human soldiers, mainly because it's serial number is K-9, and also because it is known as "the gun that bites" due to the severe burns it causes.

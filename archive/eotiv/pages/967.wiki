@@ -1,0 +1,23 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:UnanianElectionsAgency.jpg|300px]]
+|imagewidth   = 300
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Director
+|data1        = [[]]
+
+|label2       = Headquarters
+|data2        = [[Aloveria]]
+
+|label3       = Branch
+|data3        = Elections
+}}
+
+The Unanian Elections Agency is in charge of handling all matters related to [[Unanian Election|Unanian Elections]]
+
+[[Category:Government (Unanian)|Elections Agency]] <!--Place Content Above This Line-->

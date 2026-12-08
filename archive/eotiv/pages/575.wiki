@@ -1,0 +1,37 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Sabrac.jpg|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Allegiance
+|data1        = [[No Name]]
+
+|label3       = Race
+|data3        = [[Ventus]]
+
+|label4       = Gender
+|data4        = Male
+
+|label5       = Born
+|data5        = 1965[[BDW/ADW|ADW]] (35)
+
+|label6       = Profession
+|data6        = Assassin/Spy (1985[[ADW/BDW|ADW]]-Current)
+}}
+''"Having great power doesn't change anything. I simply go through life, accept missions, and kill targets. I am capable of defeating everything. I have worked for this; and as such this simply is the power I possess."'' -Sabrac
+
+Sabrac was a Gravity Child born to two unknown parents in [[Saudia]], an Inner Colony of the [[The Kingdom of Edolas (T.K.O.E)|Kingdom of Edolas]]. His early childhood is a mystery, but was known to be an unhappy one; as both he and his parents were recorded to have absolutely no objection to his inclusion in the [[Brain Chargers|Brain Charger Program]]; forever throwing away his true first name and deleting almost all records of his last name. He trained within the program until he was ten years old, overachieving at every physical and mental task his instructors gave him; but it was soon proven that Sabrac was incapable of working together with the other Brain Chargers, and was therefore passed onto a different stage of the Gravity Children program; [[No Name]].
+
+In No Name, Sabrac was given several tests to prove if he was capable of becoming an assassin/spy. He excelled in all of them, his natural ability and Brain Charger training making the tests seem like cakewalk to him. And so, he was accepted into No Name; to become a member of their invisible order and eliminate all 'unreachable' threats to Edolas both foreign and domestic. The training the nameless organization gave him was difficult and harsh, comprising of multiple physical, mental, and psychological tests to bring out his full potential. He could hide in the shadows, could use active camouflage effectively, could leap from building to building effortlessly, and could even hide in plain sight; and at the same time, he could strike his targets like lightning, win almost any straight battle no matter the opponent, assassinate his targets flawlessly, and eliminate any witnesses to the assassination.
+
+Over time, he was granted his own weapon; as was customary of No Name. Two High-Oscillation MASER Vibroblades, shaped like short swords; but it wasn't enough for Sabrac, who needed even more powerful weapons to become the ultimate assassin. And so he developed his own poison, using his academic skill and knowledge from his mentors; Stigma. The poison worked by preventing hemostasis via interfering with virtually all steps of the process; preventing blood clotting and thereby making it impossible to heal any wounds once inflicted. Sabrac created a specialized system that injected Stigma into his blades on command, allowing it to infuse targets with Stigma in gas form into the enemy's bloodstream once a wound is created due to the extreme heat created by the Vibroblades. Due to the specialized qualities of the poison and the fact that it enters the blood in gas form, Stigma is virtually untraceable; leaving no trace in the victim's undeniably doomed body once infused. Sabrac uses Stigma in many different ways, but this is by far his most favorite way to utilize it.
+
+Sabrac is given his orders directly from [[Saix]], and is the most efficient and skilled assassin in the entirety of No Name. He has never once failed to assassinate a target, and has never once been caught spying on an enemy. His kill count is unknown, but many assume it to be in the high hundreds; only Saix has the true number. His prowess as an assassin makes him the most utilized agent in the entirety of No Name, always being given high-risk assignments and dangerous targets. His face is always hidden, even to the Council; and even upon request by said Council; adding to his mystique. Currently, he resides on the Commonwealth world of [[New Earth]], spying on Commonwealth society poised as an average member of it.
+
+[[Category:Edolas Characters]] [[Category:Edolas Pages]]
+<!--Place Content Above This Line-->

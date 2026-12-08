@@ -1,0 +1,29 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Nero.jpg|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Allegiance
+|data1        = [[Blackmountain Industries]]
+
+|label3       = Race
+|data3        = [[Salchissan]]
+
+|label4       = Gender
+|data4        = Male
+
+|label5       = Born
+|data5        = 2841[[Galactic Calendar|G.C]] (45)
+
+|label6       = Profession
+|data6        = Mercenary, arms smuggler
+}} Jako Kaiones, more commonly known as Nero, is a Salchissan mercenary employed among the high ranks of the [[Blackmountain Industries]] mercenary company, and is the one in charge of Blackmountain's involvement in the galactic black market. Ruthless, greedy and cruel, Nero is one of the most feared men in the galactic underworld, more due to his intimidating charisma and his cruelty than to his power. Nero enjoys bullying the powerful in the knowledge that his position with Blackmountain protects him from retaliation.
+
+Jako was born on an unspecified location on the planet [[Salchissa]] in 2841, and joined the world of thugs and hired guns very early, taking work as a bouncer for a local nightclub in his early twenties, and worked as a bodyguard a few years later. Later on he joined the Blackmountain Industries, where his ruthlessness and effectiveness drawing the attention of his superiors, and he soon found himself quickly climbing the career ladder. However, after having attacked a Crescanian government supply truck falsely believed to belong to a criminal organisation, Jako was hunted by Crescanian authorities. His skills and prestige in the company saved him from being turned over and abandoned, as Blackmountain instead faked his death and sent him off the planet to serve in Blackmountain's illegal branch in the black market, taking the name Nero as his new alias.
+
+[[Category:Crescanian Confederacy Characters]] <!--Place Content Above This Line-->

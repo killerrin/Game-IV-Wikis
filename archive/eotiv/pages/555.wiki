@@ -1,0 +1,55 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:TerasFlag.jpg|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Restrictions
+|data1        = (To Be Determined)
+
+|label2       = Leaders
+|data2        = [[Harec Rion]]
+
+|label3       = Species
+|data3        = [[Terassa]], [[Dregs]]
+
+|label4       = Inclination
+|data4        = Twilight
+
+|label5       = Population
+|data5        = 1 Billion
+
+|label6       = Government
+|data6        = Kingdom
+
+|label7       = Religion
+|data7        = [[Feron]]
+
+|label8       = Currency
+|data8        = Copper Coins
+
+|label9       = Primary Languages
+|data9        = [[Xio]], [[Latin]]
+
+|label10       = Home World
+|data10        = [[Zamma]]
+
+|label11       = Core Planets
+|data11        = 
+
+|label12       = Organizational Alliance
+|data12        = Disabled
+
+|label13       = Trade Agreements
+|data13        = Disabled
+}}
+
+
+== History ==
+
+[[Category:Empires]] <!--Place Content Above This Line-->
+[[Category:Teras Pages]] <!--Place Content Above This Line-->

@@ -1,0 +1,49 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Ae'RionRef.png|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Allegiance
+|data1        = [[Unanian Empire (U.E)]]
+
+|label3       = Race
+|data3        = [[Fe'Juk]]
+
+|label4       = Gender
+|data4        = Male
+
+|label5       = Born
+|data5        = 2838[[Galactic Calendar|G.C]] ({{Age|2838}})
+
+|label6       = Homeworld
+|data6        = [[Mie]]
+
+|label7       = Profession
+|data7        = [[Daybreak Corporation]] (2853[[Galactic Calendar|G.C]]-2862[[Galactic Calendar|G.C]])
+
+|label8       = Unatro Classification
+|data8        = [[Unatro Common]]
+}}
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = Family
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = AI
+|data1        = [[]]
+}}
+
+==Career==
+Ae'Rion joined [[Daybreak Corporation]] at the age of 15 and became a skilled pilot.   when he was 19 he was assigned to teach a rookie named [[De'Lila Vért]].   this lasted about a year but the two became good friends and met up when they could to share stories.
+
+==Missing In Action==
+In 2862[[Galactic Calendar|G.C]] on a trip to the remote planet [[Plade]] Ae'Rion was overtaken by bandits hired by [[Frontier Corporation]].   He sent a distress message back home but has not been heard from since.   Thanks to a vision [[De'Lila Vért|De'Lila]] knows he is alive but nothing more.
+
+[[Category:Characters (Unanian)]]

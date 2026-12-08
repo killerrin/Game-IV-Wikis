@@ -1,0 +1,34 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:D-17 Drone.jpg|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Type
+|data1        = Other
+
+|label2       = Place of Origin
+|data2        = [[Kaveni Empire (K.E.E) | Kaveni Empire]]
+
+|label3       = Used by
+|data3        = [[Kaveni Empire (K.E.E) | Kaveni Empire]]
+
+|label4       = In service
+|data4        = 2860[[Galactic Calendar | G.C]]-present
+
+|label5       = Designed
+|data5        = 2858[[Galactic Calendar | G.C]]
+
+
+}}
+The D-17 Drone is a small military drone used by the [[Kaveni Empire Army]] and the [[Kaveni Empire Commandos]] the drone has sensors that automatically updates the [[HUD]] of all nearby soldiers. When deployed he connects to a nearby military control post using [[Quantum Entanglement Communication]] from there AI's are given control over multiple drones. There are multiple versions of the D-17 drone, the standard version uses small anti infantry [[Laser Weaponry]]. The heavy version carries anti vehicle weapons and a bunker buster bomb, The [[Kaveni Empire Commandos]] can request custom drones with different weapons. However all version carry the [[HUD]] updating sensors and a anti personnel self destruct function.
+
+The Drone weights about 10 kilos and can be carried folded up and carried on the back of a soldier. 
+
+
+
+[[Category:Kaveni Military Pages]]

@@ -1,0 +1,57 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:MIDAFLogo.jpg|300px]]
+|imagewidth   = 300
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Governing Agency
+|data1        = [[MIDAF Alliance]]
+
+|label2       = Squad Count
+|data2        = 1527
+
+|label3       = 
+|data3        = 
+
+|label4       = 
+|data4        = 
+
+|label5       = 
+|data5        = 
+
+|label6       = 
+|data6        = 
+
+|label7       = 
+|data7        = 
+
+|label8       = Top Listed Squad
+|data8        = [[MIDAF Delta|Delta]]
+
+|label9       = Top Unlisted Squad
+|data9        = [[MIDAF Ghost|Ghost]]
+}}
+
+"M.I.D.A.F" or "Magical Infantry Defense and Assault Force" is the special forces division within the [[Unanian Empire (U.E)|Unanian Empire]] Military. A MIDAF Squad operates as a sort of military sanctioned militia which under extreme circumstances can be ordered around by the [[MIDAF Alliance]]. In normal day to day activities MIDAF Squads have their own assets in the form of currency, ships, equipment and personnel.
+
+Members of the Unanian MIDAF are offered top of the line weaponry, ships and technology and are often used as the first round of Field Testing for new or prototype equipment. Being a form of governmental militia, MIDAF Squads can be hired by regular citizens, corporations or governments for temporary protection through the MIDAF Alliance
+
+==History==
+==Generic Squad Structure==
+While MIDAF Squads may operate on an equal basis, according to Unanian Military Policy, MIDAF Squads are required to contain a Leader and Sub Leader chosen among its members. These two roles are in charge of the teams Assets and decide on missions the team is to go on. They are the ones which maintain contact with the MIDAF Alliance.
+
+In terms of size, MIDAF Squads can be as large or small as the squad wants to be and can contain any combat roles or capabilities which the team wants to support.
+
+==Permutations==
+===MIDAF S===
+The Spectral Division is the most secretive and specialized branches of the Unanian MIDAF, handled by a separate sub-division within the MIDAF Alliance. Due to its classification and secrecy levels, only a small few actually know of the permutations existence. When it comes to training, squads within the spectral division are given the highest training available 
+====Differences====
+Squads within the Spectral Division are kept on a tighter administrative grip than those of regular MIDAF Squads. Squads are unlisted from the Main MIDAF Alliances database with missions completed obfuscated to remove all traces of teams involvement. Instead of fighting for missions which is the normal for regular MIDAF Squads, those within the Spectral Division are personally handed missions crafted to their teams capabilities. In addition, when carrying out missions, Spectral Squads are given more of a degree of flexibility in how they fulfill their mission. For example while a MIDAF Squad has to complete mission parameters to a key to be rewarded, a Spectral Squad can deviate mission parameters based on information available and be perfectly fine.
+
+==Notable Operations==
+
+[[Category:Military (Unanian)]] <!--Place Content Above This Line-->

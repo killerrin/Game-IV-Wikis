@@ -1,0 +1,69 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:IR Flag.png|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Player
+|data1        = Tobbs
+
+|label13      = Traits
+|data13       = Scientist (+5%/pg military research)
+Explorer (may reroll FTL rolls) (+2%/pg FTL research)
+
+Peacekeeper (+3%/pg naval research) (-5 influence with neutral powers)
+
+|label2       = Capital
+|data2        = [[Ao Minim]]
+
+|label3       = Dominant languages
+|data3        = [[Rehl]] (Administrative language)
+[[Vangan]]
+
+[[Rejahi]]
+
+[[Puln]]
+
+|label4       = Species
+|data4        = [[Iko]]
+
+|label5       = Ethnic groups
+|data5        = 17,25% [[Vinshin]]
+12,39% [[Hong]]
+
+10,99% [[Takstu]]
+
+8,82% [[Bjezha]]
+
+50,55% Other
+
+|label6       = Demonym
+|data6        = Iko, Republican
+
+|label7       = Government
+|data7        = Federal consensual constitutional republic
+
+|label8       = Legistlature
+|data8        = [[Republican Senate]]
+
+|label9       = Population
+|data9        = 10,355,620,311
+
+|label10       = Currency
+|data10        = [[Amana]]
+
+|label11       = Home World
+|data11        = [[San Mondi]]
+
+|label12       = Colonies
+|data12        = [[Ano Ngorani]]
+[[Harzun]]
+}}
+
+
+[[Category:Factions]] <!--Place Content Above This Line-->
+[[Category:Iko Republic Pages]]

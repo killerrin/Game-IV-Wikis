@@ -1,0 +1,15 @@
+
+* navigation
+** http://www.killerrin.com |Killerrin Studios
+** http://wiki.killerrin.com/ |Wiki Hub
+** http://game-iv.com/index.php?topic=151.0 |Game Page
+** portal-url|portal
+** currentevents-url|currentevents
+** recentchanges-url|recentchanges
+** randompage-url|randompage
+* Help
+** Help:Contents|Wiki Help
+** helppage|help-mediawiki
+* SEARCH
+* TOOLBOX
+* LANGUAGES

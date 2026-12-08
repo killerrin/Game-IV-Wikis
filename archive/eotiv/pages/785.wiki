@@ -1,0 +1,31 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Helionis-flag.png|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Trades
+|data1        = Spaceship manufacturing, shipping
+
+|label2       = Allegiance
+|data2        = Money
+
+|label3       = Founder
+|data3        = [[Newe Balu]]
+
+|label4       = Founded
+|data4        = 2812 [[Galactic Calendar | G.C]]
+
+|label5       = Size
+|data5        = Circa 9500 employees
+
+}}
+
+The Helionis corporation was founded by [[Newe Balu]] in 2812 [[Galactic Calendar | G.C]].
+
+
+[[Category:Corporations]]

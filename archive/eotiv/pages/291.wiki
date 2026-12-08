@@ -1,0 +1,44 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Viocola_emblem.png|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Trades
+|data1        = Light arms manufacturing, armor manufacturing, hired guns, private security
+
+|label2       = Allegiance
+|data2        = Money
+
+|label3       = Founder
+|data3        = Xarxes Viocola
+
+|label4       = Founded
+|data4        = 2830 [[Galactic Calendar | G.C]]
+
+|label5       = Size
+|data5        = Circa 1800 operatives, 3600 employees
+
+}}
+
+Viocola Corporations is a privately funded [[Salchissan]] armor and light arms manufacturer, security company and mercenary corporation, created in 2830 by billionaire tycoon Xarxes Viocola, and has its main base of operations in the metropolis of Valthorne on [[Salchissa]]. It is a multi-role company, dealing both in counter-terrorism, military escort, hazard-containment, as well as trading light weaponry and explosives. VC operatives are considered some of the most disciplined and highly trained mercenaries available in the [[Crescanian Confederacy (C.C) | Crescanian Confederacy]] as well as one of the most well-equipped. Despite this, Viocola Corporations rarely receive government contracts, mostly due to their ruthless reputation, as well as hard competition from other major mercenary bands, such as [[Blackmountain Industries]] and the [[Scarlet Dawn]].
+
+Due to making an using their own weapons and armor, the Viocola have, unlike most companies like them, become completely economically independent, and have even founded private colonies, both military training and recruitment grounds, enormous industrial complexes as well as civilian settlements, where the company has full charge of security. Most people shun privately founded colonies, since even though the government keeps them in a leash, the corporations in charge more often than not get full monopoly on everything on the colony, be it weapons, homes, or food and water.
+
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|Viocola Corporations mercenary}}}
+
+|image        = [[File:Viocola Corporations.jpg|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+}}
+
+[[Category:Corporations]] <!--Place Content Above This Line-->

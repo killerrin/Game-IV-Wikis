@@ -1,0 +1,81 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:BryceCozach.png|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Allegiance
+|data1        = [[Unanian Empire (U.E)]]
+
+|label3       = Race
+|data3        = [[Human#Unani Humans|Human]]
+
+|label4       = Gender
+|data4        = Male
+
+|label5       = Born
+|data5        = 2845[[Galactic Calendar|G.C]] ({{Age|2845}})
+
+|label6       = Homeworld
+|data6        = [[Plade]]
+
+|label7       = Profession
+|data7        = [[MIDAF Xulu]] (2866[[Galactic Calendar|G.C]]-Current)
+
+|label8       = Unatro Classification
+|data8        = [[Aeromaster]]
+}}
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = Family
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = AI
+|data1        = [[Shadow Cozach]] 2845{{GalacticCalendar}}-2863{{GalacticCalendar}}
+[[Rushika Browne]] 2863{{GalacticCalendar}} - Current
+}}
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = Stars Without Numbers Rollplay
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Character Sheet
+|data1        = [https://docs.google.com/spreadsheets/d/1OV4-zH6_0mRpSOcSLN_z_ItlTmXzGIj4iIpvgZLoXUU/edit#gid=80387475 Google Docs]
+}}
+
+== Backstory ==
+Bryce doesn't know who his parents are as he has been an orphan as long as he can remembers and has been living off of the desolate sands of [[Plade]], a desert planet on the outer rim where crime is pretty normal to survive. He learned very quickly under these harsh conditions how to survive most horrors people wouldn't even began to comprehend. He later joined the [[MIDAF]] because he felt that these skills he acquired could be used to help regular people in need. He wanted to be the hero that he never had as a child so that others may have hope.
+Bryce only ever had two friends. His AI [[Rushika Browne]], which he acquired at age 6, and his best friend [[Aurora Browne]]. 
+
+While living on [[Plade]] from the ages of 1-12 he got along with nobody and did not want anything to do with anybody but then something happened. He met a female named Aurora. She was only two years older than him by the looks of her documents. They became close friends and started almost a mini rebellion on [[Plade]]. They stole from the bandits and gave back to the people of [[Plade]]. But something happened. One day when Bryce was 18 the bandits found out where Bryce and Aurora had been hiding out and took Aurora and Bryce barely escaped with his life. Although Bryce doesn't know if Aurora is alive or dead he does know that the Bandit plague is still at large in [[Plade]]. This is the main reason why he joined [[MIDAF]], to save [[Plade]] and possibly his best friend Aurora if she still yet lives. 
+
+
+==Appearance==
+Caucasian Male, 6ft Tall, 120Kg
+
+American Ethnicity
+
+Blue Eyes
+
+Buzzed, Black Hair
+
+Stubble Beard, Mustache
+
+Dragon Tattoo Circling arm
+
+Voice: Average Male
+
+Casual Wear: White T-shirt, Black Shorts
+
+Favourite Color: Green
+
+
+[[Category:Characters (Unanian)]]

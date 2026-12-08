@@ -1,0 +1,33 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Ghost.png|300px]]
+|imagewidth   = 300
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Base of Operations
+|data1        = [[Mie]]
+
+|label2       = Total Members
+|data2        = 7
+
+|label3       = Team AI
+|data3        = [[Shadow]]
+
+|label4       = Team Leader
+|data4        = [[Kaiden Younge]]
+}}
+
+== Members ==
+* Shadow, Ghost 0 (Team AI)
+* [[Kaiden Younge]], Ghost 1 (Team Leader)
+* Tyler, Ghost 2
+* Jose, Ghost 3
+* Sarah, Ghost 4
+* Carrie, Ghost 5
+* Lorry, Ghost 6
+
+[[Category:MIDAF Squads|Ghost]] <!--Place Content Above This Line-->

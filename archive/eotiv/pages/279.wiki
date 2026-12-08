@@ -1,0 +1,36 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Hi'loJoom.jpg]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Allegiance
+|data1        = [[Unani Empire (U.E)]]
+
+|label3       = Race
+|data3        = [[Fe'Juk]]
+
+|label4       = Gender
+|data4        = Male
+
+|label5       = Born
+|data5        = 2829[[Galactic Calendar|G.C]] - 2865[[Galactic Calendar|G.C]]
+
+|label6       = Profession
+|data6        = [[Radient Garden]] Fe'Juk Station Coordinator (2864[[Galactic Calendar|G.C]] - 2865[[Galactic Calendar|G.C]])
+}}
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = Family
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = AI
+|data1        = [[Rend Hi'lo]]
+}}
+[[Category:Characters (Unanian)]]

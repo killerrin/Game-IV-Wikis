@@ -1,0 +1,21 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:TerraManipulator.jpg]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Element
+|data1        = Earth
+}}
+
+The Terra Manipulator is a rarity of the Unatro classifications, only holding a small handful of the Unatro Classified populace. The Terra Manipulator abilities revolve around the manipulation of the earth to create through powerful electric fields which can be used in a variety of dangerous ways. Because of the danger, Terra Manipulators are only trained in their skills if they enter into the [[Unanian Military]]
+
+==Military Abilities==
+*Earth Manipulation - Utilizing the earth, Terra Manipulators can manipulate rock to create simple or complex objects which they can throw around or manipulate as needed
+*Terra Wall - Utilizing the earth, Terra Manipulators can create a wall of earth which can protect the user or others.
+
+[[Category:Unatro Classifications]]

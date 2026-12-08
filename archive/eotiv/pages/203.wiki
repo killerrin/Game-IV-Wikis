@@ -1,0 +1,40 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:KellyHoshira.png|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Allegiance
+|data1        = [[Unani Empire (U.E)]]
+
+|label2       = Race
+|data2        = [[Artificial Intelligence#Personal AI's|Artificial Intelligence]]
+
+|label3       = Gender
+|data3        = Female
+
+|label4       = Born
+|data4        = 2834[[Galactic Calendar|G.C]] ({{Age|2834}})
+
+|label5       = Profession
+|data5        = Part Time, AIocity Central-Syndicate Children's Home (2858[[Galactic Calendar|G.C]]-Current)
+}}
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = Family
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Biological-Partner
+|data1        = [[Rin Hoshira]]
+
+|label2       = Unofficial Daughter
+|data2        = [[Yumi Hoshira]]
+}}
+
+[[Category:Characters (Unanian)]] <!--Place Content Above This Line-->

@@ -1,0 +1,37 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:TerryMarian.png|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Allegiance
+|data1        = [[Unanian Empire (U.E)]]
+
+|label3       = Race
+|data3        = [[Human#Unanian Humans|Human]]
+
+|label4       = Gender
+|data4        = Male
+
+|label5       = Born
+|data5        = 2832[[Galactic Calendar|G.C]] ({{Age|2832}})
+
+|label6       = Profession
+|data6        = [[Anarian Union (A.U)|Anarian]] Archaeologist (2850[[Galactic Calendar|G.C]]-Current)
+}}
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = Family
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = AI
+|data1        = [[]]
+}}
+
+[[Category:Characters (Unanian)]] <!--Place Content Above This Line-->

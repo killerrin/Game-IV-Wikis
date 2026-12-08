@@ -1,0 +1,43 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Mie.png|300px]]
+|imagewidth = 300
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Planet Type
+|data1        = Terrestrial
+
+|label2       = Allegiance
+|data2        = {{Empire|U.E}}
+
+|label3       = Founded
+|data3        = 1132{{GalacticCalendar}} (pre-insurrection)
+2326[[Galactic Calendar|G.C]] (post-insurrection)
+
+|label4       = Population
+|data4        = 4 Billion
+
+|label5       = Racial Percentile
+|data5        = 84% [[Fe'Juk]]<br />13% [[Human]]<br />2.999% [[Ventus]]<br />0.001% [[Saxcanae]]
+
+|label6       = Capital City
+|data6        = [[]]
+
+|label7       = Major Cities
+|data7        = [[]]
+}}
+
+Founded in 2526[[Galactic Calendar|G.C]], Mie is home to a primarily [[Fe'Juk]] population. Within the Unanian Empire, Mie is known as a high traffic jump point within the Mid-Colonies connecting the Inner Colonies to both the Mid and Outer Colonies alike. Due to this important fact, the local economy has been able to take off and thrive in ways similar to that of an inner colony. Being a purely tropical planet, Mie has earned its reputation as a popular tourist destination for those looking to get away from their worlds.
+
+==Military==
+With Mie being a popular jump point due to its location in proximity to the other colonies, the Unanian Military has been working extensively to increase defenses within the system ranging from AI Drones to the System Wide Defense Platforms to Defensive Satellites to Ground Based defensive stations. As of 2866[[Galactic Calendar|G.C]] Mie is home to 86 Orbital and System Wide Defensive Platforms, ~1 Million Ground Forces, ~100,000 Drones, ~100,000 Defensive Satellites and depending on System Traffic anywhere from ~450+ Military Classed Ships.
+
+Due to its location, Mie has become a popular location for squads within the [[MIDAF|Unanian MIDAF]] to set up their bases of operation. So far the Colony itself has managed to pull in three of the top [[:Category:MIDAF Squads|MIDAF Squads]], [[MIDAF Delta|Delta]], [[MIDAF Alpha|Alpha]] and [[MIDAF Oloni|Oloni]].
+
+
+[[Category:Celestial Bodies (Unanian)]] <!--Place Content Above This Line-->
+[[Category:Celestial Bodies]] <!--Place Content Above This Line-->

@@ -1,0 +1,34 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Ki'Jan.jpg]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Classification
+|data1        = Amphibious 
+
+|label2       = Lifespan
+|data2        = 130+ Years
+
+|label3       = Race Trait
+|data3        = .
+* Completely incompatible with arid environments
+}}
+
+The Ki'Jan is the main species of the [[Arcadonian Empire (A.E)|Arcadonian Empire]]. They take the look of amphibious humanoid beings which are able to breathe both above and below the water. Due to the habitat on their home planet, their characteristics make them take the look and feel of a rubbery creature ranging between the colors of green, blue, and purple. The hands and feet of the Ki'Jan are webbed to allow for ease of navigation on both land and sea. The average lifespan of a Ki'Jan is between 130 years.
+
+All Ki'Jan's possess the power of Telepathy, something which allows them to communicate with each other or read the minds of other sentient beings.
+
+The Ki'Jan have also shown some ability to control Electromagnetic Manipulation to a small degree, although this power is only available to the upper echelons of society and is due to a genetic mutation which hasn't been assimilated to the general public due to still being in the early stages of being researched.
+
+==Race Trait==
+The Ki'Jan are completely incompatible with arid environments and require wetsuits when going to these places. The reason for this is that it can be considered extremely dangerous and in most cases lethal for a Ki'Kan to have its body dry up completely.
+
+==Diet==
+The diet of the Ki'Jan consists of plants, nuts, fruits, insects and other small aquatic creatures. 
+
+[[Category: Species]]

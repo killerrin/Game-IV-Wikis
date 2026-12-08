@@ -1,0 +1,34 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:KyrieRion.png|200px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Allegiance
+|data1        = [[Kingdom of Teras (K.O.T)]]
+
+|label3       = Race
+|data3        = [[Terassa]]
+
+|label4       = Gender
+|data4        = Male
+
+|label5       = Born
+|data5        = 2858[[Galactic Calendar|G.C]] (8)
+
+|label6       = Religion
+|data6        = [[Feron]]
+
+|label7       = Family
+|data7        = [[Harec Rion]] (Father)
+<nowiki></nowiki>[[Vine Rion]] (Mother)
+
+|label8       = Profession
+|data8        = [[Student]] (2862[[Galactic Calendar|G.C]]-Current)
+}}
+
+[[Category:Teras Characters]] <!--Place Content Above This Line-->

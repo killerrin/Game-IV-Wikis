@@ -1,0 +1,21 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:1000px-V2 slog.png|200px]]
+
+|label1 = Weapon Type
+|data1 = Doomsday, Missile
+
+|label2 = Empire
+|data2 = Caelum
+}}
+
+== History ==
+The V-2 Mass retaliation weapon is a ballistic missile developed in secret at Caelum. No one in the Entente or HDC know about its existence currently, for the reason that Caelum may be seen as suspicious developing super-weapon after super-weapon. Most of the technology is in fact human. The missile can be controlled from the launching ship or the [[ADFX-02 Morgan]].
+
+== Info ==
+
+The type of Ballistic missile it is is a MIRV(Multiple Independently targetable Reentry Vehicle) missile. Each missile carries 8 - 12 warheads, being capable of wiping out many metropolitan areas. Even if intercepted in the air, the massive explosion will still cause some damage to the area. Not many exist, being less than 100, as they are expensive to produce. However, Caelum is researching more efficient ways to produce them.

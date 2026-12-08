@@ -1,0 +1,4 @@
+To add to the category Unani Characters, insert the text: <nowiki>[[Category:New Covenant Characters]] <!--Place Content Above This Line--></nowiki> at the bottom of your page
+
+[[Category:Player Characters]] <!--Place Content Above This Line-->
+[[Category:New Covenant pages]] <!--Place Content Above This Line-->

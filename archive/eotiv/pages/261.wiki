@@ -1,0 +1,32 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Extalia.jpg|300px]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Planet Type
+|data1        = Terrestrial
+
+|label2       = Allegiance
+|data2        = [[The Kingdom of Edolas (T.K.O.E)]]
+
+|label3       = Population
+|data3        = 8.1 Billion
+
+|label4       = Racial Percentile
+|data4        = 75% [[Ventus]] <br /> 9% [[Human]]<br /> 8% [[Croiz]] <br /> 5% [[Fe'Juk]] <br /> 1.25% [[Saxcanae]] <br /> 0.75% [[Aascanan]] <br /> 0.58% [[Salchissan]] <br /> 0.42% [[Kerackian]]
+
+|label5       = Capital City
+|data5        = [[Era]]
+
+|label6       = Major Cities
+|data6        = [[Era]], [[Qudis]], [[New Tokyo]], [[Pendragon]], [[Eldin]], [[Skyloft]], [[Ordon]], [[Magnolia]]
+}}
+
+[[Category:Edolas Pages]]  <!--Place Content Above This Line-->
+[[Category:Edolas Celestial Bodies]] <!--Place Content Above This Line-->
+[[Category:Celestial Bodies]] <!--Place Content Above This Line-->

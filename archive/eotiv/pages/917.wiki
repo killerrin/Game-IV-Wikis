@@ -1,0 +1,26 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:UEEOCFirstContactWar.jpg]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Time Period
+|data1        = 2863{{GalacticCalendar}}-2864[[G.C]]
+
+|label2       = Powers
+|data2        = {{Empire|U.E}}, {{Empire|E.O.C}}
+
+|label3       = Outcome
+|data3        = De Jure White peace; later on formation of [[The Entente]]
+}} 
+
+The Unanian-Caelum First Contact War was a short military conflict between the {{Empire|U.E}} and the {{Empire|E.O.C}}. The war was one of Unanian Counter-Aggression caused by Caelums unknowing invasion of [[Tyril]] and destruction of Unanian facilities on it's own homeworld. On the Unanian side, the goal of the war was one of defence after having been provoked. The war ended with [[The Kingdom of Edolas (T.K.O.E)|Edolasian]] interference, in which they persuaded both sides to sign a peace treaty, followed by a non-aggression pact, which after a time evolved into an alliance. Due to the way the war ended, the Unanian Empire still holds grudge against the {{Empire|E.O.C}} who has refused to apologize nor pay for damages incurred by the {{Empire|U.E}} after the initial invasion.
+
+[[Category:First Contact]] <!--Place Content Above This Line-->
+[[Category:Empire of Caelum Conflicts]] <!--Place Content Above This Line-->
+[[Category:Unanian Empire Conflicts]] <!--Place Content Above This Line-->
+[[Category:Military Conflicts]] <!--Place Content Above This Line-->

@@ -1,0 +1,29 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Terassa.png|200px]]
+|imagewidth   = 100
+|caption      = Adult
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = [[Domain]]
+|data1        = [[Feron]]
+
+|label2       = Classification
+|data2        = Mammalian Plantae
+
+|label3       = Lifespan
+|data3        = 100+ Years
+}}
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|image        = [[File:TerassaChild.png|200px]]
+|imagewidth   = 100
+|caption      = Child
+}}
+[[Category:Teras Races]]
+[[Category: Species]] <!--Place Content Above This Line-->

@@ -1,0 +1,31 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Loritos.jpg]]
+|imagewidth = 100
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Allegiance
+|data1        = [[Crescanian Confederacy (C.C)]]
+
+|label3       = Race
+|data3        = [[Croiz]]
+
+|label4       = Gender
+|data4        = Male
+
+|label5       = Born
+|data5        = 2815[[Galactic Calendar|G.C]]
+
+|label6       =Died
+|data6        = 2863[[Galactic Calendar|G.C]] (48)
+
+|label7       = Profession
+|data7        = Admiral (2842[[Galactic Calendar|G.C]]-2863)
+}}
+Loritos was the [[Crescanian Confederacy (C.C)|Crescanian]] admiral who led the fleet that initially made first contact with the [[The Kingdom of Edolas (T.K.O.E)|Kingdom of Edolas]]. He sealed the Crescanian-Edolasian alliance by using [[Oblivion]] to clash with [[Sky King Ragez]]'s own [[Keyblade]], in accordance to Edolasian tradition. Loritos was however immediately obsessed with Oblivion, as his mind was too weak to resist the temptation of the blade's power. Instead of taking Oblivion to the [[Gu'ush]] as he was instructed, he instead attempted to flee with it himself and not even inform the Gu'ush of the blade's existence. This was made clear when the Sky King visited Cusorea for the first time to meet the Gu'ush, and the Gu'ush told him he had not heard of any blade. Having made himself guilty of treason in accordance to Crescanian law, Loritos was arrested by Crescanian military before he could take a ship off-world, and he was brought in front of the Gu'ush himself. It seemed, however, that Oblivion had already corrupted the admiral's mind and reduced him to a growling beast. Upon being stripped of his rank and sentenced to death, Loritos lunged towards the Gu'ush in rage, but was immediately shot and killed by a sniper.
+
+[[Category:Crescanian Confederacy Characters]] <!--Place Content Above This Line-->

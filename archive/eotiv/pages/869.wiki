@@ -1,0 +1,37 @@
+{{Infobox
+|bodystyle    = border-spacing: 2px 5px;
+
+|above        = {{{name|{{PAGENAME}}}}}
+
+|image        = [[File:Phrethionix.jpg]]
+|imagewidth = 10
+
+|headerstyle  = background: {{{color|#DEDEE2}}}; color: {{{color text|#000}}};
+
+|label1       = Name
+|data1        = Phrethionix
+
+|label2       = Race
+|data2        = Angelic
+
+|label3       = Age
+|data3        = ~562,000 years
+
+|label4       = Gender
+|data4        = Male
+
+|label5       = Inclination
+|data5        = Light
+
+|label6       = Personality
+|data6        = Wise, polite and completely honest, but has a minor sense of superiority.
+
+|label7       = Title
+|data7        = Hand of Truth
+
+|label8       = Main Weapon
+|data8        = Magic
+
+|label9       = Secondary Weapon
+|data9        = Fists
+}}
