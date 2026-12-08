@@ -30,6 +30,12 @@ Generated Markdown and copies of the uploads are in `.wiki-preview/docs/`, the s
 
 Run `.\.venv\Scripts\python.exe -m unittest discover -s tests` to regenerate the Markdown and check representative archive content.
 
+## Publish with GitHub Pages
+
+In the repository settings, select **Pages → Build and deployment → Source → GitHub Actions**. Publishing from a private personal repository requires GitHub Pro, and the resulting Pages site is public.
+
+Once the workflow is on the default branch, open **Actions → Publish wiki archive → Run workflow** and select that branch. The workflow uses the Pages URL to build links for the project path, runs a strict MkDocs build, and deploys only `.wiki-preview/site/`. The deployment logs link to the site. Repeat the manual run to publish later changes.
+
 ## Conversion coverage
 
 - The preview uses the latest exported revisions of Main, File, Help, and Category pages and nonempty discussions. Category membership comes from the manifests, including categories that had members but no stored page.

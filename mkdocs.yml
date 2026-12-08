@@ -1,4 +1,5 @@
 site_name: Game IV Wiki Archives
+site_url: !ENV [MKDOCS_SITE_URL, null]
 docs_dir: .wiki-preview/docs
 site_dir: .wiki-preview/site
 dev_addr: 127.0.0.1:8000
