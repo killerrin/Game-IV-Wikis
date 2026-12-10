@@ -5,7 +5,9 @@
 
 {% block site_name %}
 <a class="atlas-skip" href="#archive-main">Skip to content</a>
-<a class="navbar-brand" href="{{ nav.homepage.url|url }}" aria-label="Game IV Wiki Archives">Game IV</a>
+<a class="navbar-brand" href="{{ nav.homepage.url|url }}">
+  <img src="{{ 'img/game-iv-logo.png'|url }}" alt="Game IV Wiki Archives" width="200" height="100">
+</a>
 {% endblock %}
 
 {% block site_nav %}
@@ -41,7 +43,7 @@
       <p>A read-only archive of three science-fantasy wikis.</p>
     </div>
   </header>
-  <nav class="atlas-wikis" aria-label="Browse the Game IV wikis">
+  <nav class="atlas-wikis" aria-label="Browse the Game IV archives">
     <a class="atlas-wiki" href="{{ 'eotiv/index.html'|url }}">
       <img src="{{ 'eotiv/assets/uploads/f/f9/CivilizationMap.png'|url }}" alt="" loading="lazy">
       <div class="atlas-wiki-copy">
@@ -57,6 +59,7 @@
       </div>
     </a>
     <a class="atlas-hub-link" href="{{ 'home/index.html'|url }}">Wiki Hub <span aria-hidden="true">→</span></a>
+    <a class="atlas-hub-link" href="https://killerrin.github.io/Game-IV-Forum/">Archived Forum <span aria-hidden="true">→</span></a>
   </nav>
 </main>
 {% else %}

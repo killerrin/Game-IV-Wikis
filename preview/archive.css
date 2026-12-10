@@ -38,11 +38,15 @@ body > .container,
 }
 
 .navbar .navbar-brand {
-  color: var(--atlas-ink);
-  font-size: 1.38rem;
-  font-weight: 750;
-  letter-spacing: -0.03em;
   margin-right: clamp(1rem, 3vw, 2.75rem);
+  padding-block: 0;
+}
+
+.navbar-brand img {
+  display: block;
+  width: auto;
+  height: 2.75rem;
+  filter: brightness(0) invert(1);
 }
 
 .navbar .nav-link {
